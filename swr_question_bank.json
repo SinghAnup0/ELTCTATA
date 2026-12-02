@@ -1,0 +1,2140 @@
+{
+  "title": "ELTC TATANAGAR • SWR & GENERAL RULES",
+  "subtitle": "Complete Interactive Question Bank (MCQs, Fill in the Blanks & Descriptive Q&A)",
+  "mcqs": [
+    {
+      "id": 1,
+      "q_en": "For Piloting a train, which has stopped after passing the reception stop signal, the authority is",
+      "q_hi": "यदि किसी कारण से किसी स्टेशन पर गाड़ी को पायलट इन करना पड़े, जो कि रिसेप्शन स्टॉप सिग्नल को पार करके खड़ी हो, तो उसे मिलेगा",
+      "options": [
+        "T-369 (3b)",
+        "T-369 (1)",
+        "T/510",
+        "None of these"
+      ],
+      "answer": 2,
+      "verified": "T/510 (Pilot-in Memo)",
+      "marked": "T/510",
+      "ref": "G&SR 5.10 / SER SWR"
+    },
+    {
+      "id": 2,
+      "q_en": "If a colour light Home Signal is showing Yellow with Green light constantly, Loco Pilot will",
+      "q_hi": "यदि कलर लाईट होम सिग्नल पीला एवं हरा साथ-साथ दिखाता है तो चालक",
+      "options": [
+        "Treat the signal as defective and equivalent to danger",
+        "Follow Yellow aspect",
+        "Follow green aspect as it is most convenient",
+        "Proceed with caution"
+      ],
+      "answer": 0,
+      "verified": "Treat the signal as defective and equivalent to danger",
+      "marked": "Treat defective / danger",
+      "ref": "G&SR 3.74 / 3.77"
+    },
+    {
+      "id": 3,
+      "q_en": "The speed of the 2nd train while working on total interruption of all communication on D/Line Abs will be",
+      "q_hi": "यदि पूर्ण ब्लॉक पद्धति के अंतर्गत दोहरी लाइन खंड पर पूर्ण संचार व्यवस्था भंग हो जाए तो द्वितीय गाड़ी की गति होगी",
+      "options": [
+        "15/10 KMPH",
+        "25/10 KMPH",
+        "Normal",
+        "10 KMPH"
+      ],
+      "answer": 2,
+      "verified": "Normal (Booked Speed)",
+      "marked": "Normal",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 4,
+      "q_en": "When the engine is pushing a material train and B/van is not leading, the speed of the train not exceed",
+      "q_hi": "जब कोई इंजन मैटेरियल ट्रेन को धकेल रहा हो तथा ब्रेकवेन भी आगे न हो तो इस ट्रेन की गति होगी",
+      "options": [
+        "8 KMPH",
+        "16 KMPH",
+        "25 KMPH",
+        "10 KMPH"
+      ],
+      "answer": 0,
+      "verified": "8 KMPH",
+      "marked": "8 KMPH",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 5,
+      "q_en": "The ART must dispatched after sounding of hooter by night within",
+      "q_hi": "रात के समय ART दुर्घटना रवाना होनी चाहिए हूटर के बजने के कितने भीतर",
+      "options": [
+        "30 Min",
+        "45 Min",
+        "25 Min",
+        "20 Min"
+      ],
+      "answer": 1,
+      "verified": "45 Min (Night) / 30 Min (Day)",
+      "marked": "45 Min",
+      "ref": "SER Disaster Mgmt Manual"
+    },
+    {
+      "id": 6,
+      "q_en": "Normal aspect of fixed stop signal except Auto signal is",
+      "q_hi": "स्वचालित सिग्नल को छोड़कर सामान्य सिग्नलों का सामान्य आस्पेक्ट होता है",
+      "options": [
+        "Proceed",
+        "Stop",
+        "Most restrictive aspect",
+        "Caution"
+      ],
+      "answer": 1,
+      "verified": "Stop (Danger)",
+      "marked": "Stop",
+      "ref": "G&SR 3.07 / 3.08"
+    },
+    {
+      "id": 7,
+      "q_en": "Block overlap is kept for",
+      "q_hi": "ब्लॉक ओवरलैप को रखा जाता है",
+      "options": [
+        "Granting line clear for a train",
+        "Taking off the home signal",
+        "Taking off the last stop signal",
+        "Shunting"
+      ],
+      "answer": 0,
+      "verified": "Granting line clear for a train",
+      "marked": "Granting line clear for a train",
+      "ref": "G&SR 3.40 / SER Block Working"
+    },
+    {
+      "id": 8,
+      "q_en": "When the gross weight of the wagon is more than ___ tonnes empty/load handle should be kept at loaded position",
+      "q_hi": "जब किसी डिब्बे का कुल वजन ___ टन से अधिक रहता है तब एम्प्टी/लोड हैण्डल को लोड पोजीशन में रखा जाता है",
+      "options": [
+        "40 tonnes",
+        "70 tonnes",
+        "60 tonnes",
+        "42.5 tonnes"
+      ],
+      "answer": 3,
+      "verified": "42.5 tonnes",
+      "marked": "42.5 tonnes",
+      "ref": "Wagon Maint. Manual"
+    },
+    {
+      "id": 9,
+      "q_en": "Minimum equipments of signals of a Class \"B\" station MOMA is",
+      "q_hi": "क्लास 'बी' स्टेशन पर मोमा में न्यूनतम सिग्नल होते हैं",
+      "options": [
+        "Home & Starter",
+        "Distant, Home",
+        "Distant, Home, Starter",
+        "Distant, Outer, Home"
+      ],
+      "answer": 2,
+      "verified": "Distant, Home, Starter",
+      "marked": "Distant, Home, Starter",
+      "ref": "G&SR 3.25 / SEM"
+    },
+    {
+      "id": 10,
+      "q_en": "If a train with valid BPC is stabled at a TXR point between 12 to 24 hours then",
+      "q_hi": "यदि वैध बीपीसी वाली गाड़ी टीएक्सआर बिंदु पर 12 से 24 घंटे तक स्टेबल रहती है तो",
+      "options": [
+        "GDR check is required",
+        "TXR will issue a fresh BPC",
+        "GDR check without brake power % required",
+        "None of these"
+      ],
+      "answer": 2,
+      "verified": "GDR check without brake power % required",
+      "marked": "GDR check without brake power %",
+      "ref": "IRCA Rules / JPO"
+    },
+    {
+      "id": 11,
+      "q_en": "During night, when Horn is defective the speed of Train will be",
+      "q_hi": "रात को हार्न खराब होने पर गाड़ी की गति होगी",
+      "options": [
+        "30 KMPH",
+        "50 KMPH",
+        "40 KMPH",
+        "25 KMPH"
+      ],
+      "answer": 3,
+      "verified": "25 KMPH (to clear block)",
+      "marked": "25 KMPH",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 12,
+      "q_en": "Speed of a \"B\" class ODC is",
+      "q_hi": "बी' क्लास ओ.डी.सी. की स्पीड है",
+      "options": [
+        "25/15 KMPH",
+        "40/15 KMPH",
+        "Sectional (as per esc)",
+        "75 KMPH"
+      ],
+      "answer": 1,
+      "verified": "40 km/h (Day) / 15 km/h (Turnout/Night)",
+      "marked": "40/15 KMPH",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 13,
+      "q_en": "Fixed signal shall not be used until they have been approved by",
+      "q_hi": "स्थावर सिग्नल तबतक प्रयोग में नहीं लाये जा सकते हैं जब तक कि स्वीकृत न की जाय",
+      "options": [
+        "CSO",
+        "CSTE",
+        "CRS",
+        "DRM"
+      ],
+      "answer": 2,
+      "verified": "CRS (Commissioner of Railway Safety)",
+      "marked": "CRS",
+      "ref": "G&SR 3.26"
+    },
+    {
+      "id": 14,
+      "q_en": "Non block station is provided with",
+      "q_hi": "नॉन ब्लॉक स्टेशन में लगे रहते हैं",
+      "options": [
+        "Home & starter",
+        "Distant & Home",
+        "PK board",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "PK board",
+      "marked": "PK board",
+      "ref": "Station Classification Manual"
+    },
+    {
+      "id": 15,
+      "q_en": "Whistle to be sounded from RWL board is",
+      "q_hi": "RWL बोर्ड से सिटी बजाई जानी चाहिए",
+      "options": [
+        "Intermittent",
+        "Continuous",
+        "Long",
+        "Short"
+      ],
+      "answer": 1,
+      "verified": "Continuous",
+      "marked": "Continuous",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 16,
+      "q_en": "Normal aspect of inner distant signal is",
+      "q_hi": "आंतरिक डिस्टेंट सिग्नल का सामान्य आस्पेक्ट है",
+      "options": [
+        "Proceed",
+        "Caution",
+        "Attention",
+        "Stop"
+      ],
+      "answer": 1,
+      "verified": "Caution",
+      "marked": "Caution",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 17,
+      "q_en": "Normal aspect of repeating signal is",
+      "q_hi": "रिपीटिंग सिग्नल का सामान्य आस्पेक्ट है",
+      "options": [
+        "One Yellow",
+        "Red",
+        "Green",
+        "Two Yellow"
+      ],
+      "answer": 0,
+      "verified": "One Yellow (Caution)",
+      "marked": "One Yellow",
+      "ref": "G&SR 3.11"
+    },
+    {
+      "id": 18,
+      "q_en": "To admit a train running on wrong line on Double line auto system, the authority will be",
+      "q_hi": "ऑटो सेक्शन में गलत लाइन से गाड़ी को स्टेशन में लेने के लिये दी जाने वाली ऑथोरिटी",
+      "options": [
+        "T/369(3b)",
+        "T/509",
+        "T/511",
+        "T/D 912"
+      ],
+      "answer": 1,
+      "verified": "T/509",
+      "marked": "T/509",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 19,
+      "q_en": "Fouling not clear whistle code is",
+      "q_hi": "फाउलिंग साफ न हुआ हो का व्हिसिल कोड है",
+      "options": [
+        "00 _ _",
+        "_ _ 00",
+        "0 00",
+        "_ _ _"
+      ],
+      "answer": 1,
+      "verified": "_ _ 00 (Two long, two short)",
+      "marked": "_ _ 00",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 20,
+      "q_en": "The maximum life of detonator manufactured after 2015 is",
+      "q_hi": "2015 के बाद निर्मित डेटोनेटर का अधिकतम जीवनकाल है",
+      "options": [
+        "5 Yrs",
+        "7 Yrs",
+        "8 Yrs",
+        "10 Yrs"
+      ],
+      "answer": 2,
+      "verified": "8 Yrs (5 yrs base + 3 yearly tests)",
+      "marked": "8 Yrs",
+      "ref": "G&SR 3.64 / SER Amdt"
+    },
+    {
+      "id": 21,
+      "q_en": "W/L' Board shall be provided at",
+      "q_hi": "W/L' बोर्ड लगाया जाता है",
+      "options": [
+        "Manned level crossing gate",
+        "Unmanned level crossing gate",
+        "Both",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Both (Manned & Unmanned LC gates at 600m)",
+      "marked": "Both",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 22,
+      "q_en": "Speed of train over a turnout with 8 1/2 curve if curve switch is not provided",
+      "q_hi": "1 इन 8 1/2 टर्नआउट पर यदि कर्व स्विच नहीं लगा हो तो गाड़ी की गति होगी",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "30 KMPH",
+        "8 KMPH"
+      ],
+      "answer": 0,
+      "verified": "10 KMPH",
+      "marked": "10 KMPH",
+      "ref": "Permanent Way Manual"
+    },
+    {
+      "id": 23,
+      "q_en": "Caution indicator provided at a distance before 'T' marker is",
+      "q_hi": "कॉशन इंडिकेटर 'T' मार्कर से कितनी दूरी पर लगाया जाता है",
+      "options": [
+        "1200 M",
+        "800 M",
+        "1400 M",
+        "600 M"
+      ],
+      "answer": 1,
+      "verified": "800 M",
+      "marked": "800 M",
+      "ref": "G&SR Engineering Indicators"
+    },
+    {
+      "id": 24,
+      "q_en": "The prescribed form No. for shunting Authority is",
+      "q_hi": "शंटिंग अथॉरिटी का निर्धारित फॉर्म नंबर है",
+      "options": [
+        "T/A 912",
+        "T/409",
+        "T/806",
+        "T/511"
+      ],
+      "answer": 2,
+      "verified": "T/806",
+      "marked": "T/806",
+      "ref": "G&SR 5.14"
+    },
+    {
+      "id": 25,
+      "q_en": "Gate stop signal is showing danger & letter 'A' is illuminated in Auto section indicates",
+      "q_hi": "ऑटो सेक्शन में यदि गेट स्टॉप सिग्नल लाल हो और 'A' मार्कर जल रहा हो तो क्या दर्शाता है",
+      "options": [
+        "The gate is closed and section is occupied",
+        "The gate is Open and section is occupied",
+        "The Gate is Closed and section is clear",
+        "None of the above"
+      ],
+      "answer": 0,
+      "verified": "The gate is closed and section is occupied",
+      "marked": "Gate closed, section occupied",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 26,
+      "q_en": "Speed of train when a rail closure of 5.5 mtrs is inserted will be",
+      "q_hi": "जब 5.5 मीटर का रेल क्लोजर लगाया गया हो गाड़ी की गति होगी",
+      "options": [
+        "15 KMPH",
+        "20 KMPH",
+        "30 KMPH",
+        "Normal"
+      ],
+      "answer": 1,
+      "verified": "20 KMPH",
+      "marked": "20 KMPH",
+      "ref": "Permanent Way Manual"
+    },
+    {
+      "id": 27,
+      "q_en": "Speed of 'C' class ODC at night",
+      "q_hi": "सी' क्लास ओडीसी की रात में गति होगी",
+      "options": [
+        "08 KMPH",
+        "15 KMPH",
+        "20 KMPH",
+        "Night restriction (Prohibited)"
+      ],
+      "answer": 3,
+      "verified": "Night restriction (Prohibited at night)",
+      "marked": "Night restriction",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 28,
+      "q_en": "Passenger warning board is provided for",
+      "q_hi": "पैसेंजर वार्निंग बोर्ड लगाया जाता है",
+      "options": [
+        "Passenger trains only",
+        "High speed goods train also",
+        "Goods train whose speed is 50 to 72 KMPH",
+        "None of these"
+      ],
+      "answer": 1,
+      "verified": "High speed goods train also",
+      "marked": "High speed goods train also",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 29,
+      "q_en": "Running train means",
+      "q_hi": "रनिंग ट्रेन का मतलब है",
+      "options": [
+        "A train running with maximum speed but stopped at station",
+        "A train which is started under authority to proceed and not completed journey",
+        "None of these",
+        "Stabled train"
+      ],
+      "answer": 1,
+      "verified": "A train which is started under the authority to proceed and has not completed its journey",
+      "marked": "Started under authority",
+      "ref": "G&SR 1.02"
+    },
+    {
+      "id": 30,
+      "q_en": "If a train held up at first stop signal without apparent cause, ALP will proceed to station after",
+      "q_hi": "यदि कोई गाड़ी किसी प्रथम रोक सिग्नल पर बिना किसी कारण से खड़ी हो तो सहायक चालक स्टेशन को कितनी देर में जाएगा",
+      "options": [
+        "5 minutes",
+        "10 minutes",
+        "15 minutes",
+        "20 minutes"
+      ],
+      "answer": 2,
+      "verified": "15 minutes",
+      "marked": "15 minutes",
+      "ref": "G&SR 4.44"
+    },
+    {
+      "id": 31,
+      "q_en": "Patrol or search light vehicle with one or more wagon in front of engine, max speed will be",
+      "q_hi": "पेट्रोल या सर्चलाईट गाड़ी में जब इंजन के सामने एक या एक से अधिक वैगन लगे हों तो अधिकतम गति",
+      "options": [
+        "25 KMPH",
+        "40 KMPH",
+        "50 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 1,
+      "verified": "40 KMPH",
+      "marked": "40 KMPH",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 32,
+      "q_en": "Speed of train attached with crane on main line is",
+      "q_hi": "क्रेन युक्त गाड़ी की गति मेन लाईन पर होगी",
+      "options": [
+        "25 KMPH",
+        "40 KMPH",
+        "Normal",
+        "50 KMPH"
+      ],
+      "answer": 1,
+      "verified": "40 KMPH",
+      "marked": "40 KMPH",
+      "ref": "Crane Safety Rules"
+    },
+    {
+      "id": 33,
+      "q_en": "Speed of train with IBS at 'ON' & Telephone is working but total interruption",
+      "q_hi": "ट्रेन की गति होगी जब IBS लाल में पास करें, आईबीएस टेलीफोन काम कर रहा हो लेकिन पूर्ण संचार भंग हो",
+      "options": [
+        "15/8 KMPH",
+        "25/10 KMPH",
+        "15/10 KMPH",
+        "Normal"
+      ],
+      "answer": 0,
+      "verified": "15/8 KMPH",
+      "marked": "15/8 KMPH",
+      "ref": "G&SR 3.75"
+    },
+    {
+      "id": 34,
+      "q_en": "Normally not more than persons other than engine crew shall travel in the cab",
+      "q_hi": "कैब में इंजन क्रू को छोड़कर सामान्यतः इससे अधिक आदमी नहीं होने चाहिए",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "verified": "5 persons",
+      "marked": "5",
+      "ref": "G&SR 4.22"
+    },
+    {
+      "id": 35,
+      "q_en": "Percentage of Brake power of a goods train in Ghat section",
+      "q_hi": "घाट सेक्शन में मालगाड़ी की ब्रेक शक्ति होनी चाहिए",
+      "options": [
+        "85%",
+        "90%",
+        "95%",
+        "100%"
+      ],
+      "answer": 1,
+      "verified": "90%",
+      "marked": "90%",
+      "ref": "SER Ghat Rules"
+    },
+    {
+      "id": 36,
+      "q_en": "The minimum vacuum level for Goods train with 40 or more BCX/BOX wagon is (in cm)",
+      "q_hi": "वैसी मालगाड़ी जिसमें 40 या उससे अधिक बीसी एक्स/बॉबिन वैगन लगे हों उसकी न्यूनतम वैक्यूम सीमा",
+      "options": [
+        "44/38",
+        "46/38",
+        "45/35",
+        "40/30"
+      ],
+      "answer": 1,
+      "verified": "46 cm Engine / 38 cm Brake Van",
+      "marked": "46/38",
+      "ref": "Vacuum Brake Manual"
+    },
+    {
+      "id": 37,
+      "q_en": "When more than one aspect is exhibited by a manual stop signal, the loco pilot shall follow",
+      "q_hi": "मैनुअल रोक सिग्नल जब एक से अधिक एस्पेक्ट एक ही समय दिखाये तो चालक मानेगा",
+      "options": [
+        "Most restrictive aspect of the signal post",
+        "Most restrictive aspect out of the aspect display",
+        "The caution aspect",
+        "None of the above"
+      ],
+      "answer": 0,
+      "verified": "Most restrictive aspect of the signal post",
+      "marked": "Most restrictive of post",
+      "ref": "G&SR 3.74"
+    },
+    {
+      "id": 38,
+      "q_en": "Normal authority to proceed in S/L tokenless system is",
+      "q_hi": "इकहरी लाइन टोकनलेस सिस्टम में सामान्य प्राधिकार होता है",
+      "options": [
+        "Tangible authority",
+        "Tangible authority & taking off last stop signal",
+        "Taking of last stop signal",
+        "Written memo"
+      ],
+      "answer": 2,
+      "verified": "Taking off last stop signal (LSS)",
+      "marked": "Taking of last stop signal",
+      "ref": "Tokenless Manual"
+    },
+    {
+      "id": 39,
+      "q_en": "A' class station is only found in",
+      "q_hi": "ए' वर्ग का स्टेशन पाया जाता है",
+      "options": [
+        "MOMA signaling section",
+        "TAST signaling",
+        "Both in MOMA & TAST",
+        "None of the above"
+      ],
+      "answer": 1,
+      "verified": "TAST signaling (Two Aspect Signaling)",
+      "marked": "TAST signaling",
+      "ref": "Station Classification"
+    },
+    {
+      "id": 40,
+      "q_en": "Subsidiary signals are of ___ kinds",
+      "q_hi": "सब्सिडियरी सिग्नल प्रकार के होते हैं",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "verified": "4 kinds (Calling-on, Shunt, Co-acting, Repeating)",
+      "marked": "4",
+      "ref": "G&SR 3.11 - 3.14"
+    },
+    {
+      "id": 41,
+      "q_en": "Sand Hump is substitute of",
+      "q_hi": "सैण्ड हम्प का विकल्प है",
+      "options": [
+        "Block over lap",
+        "Signal overlap",
+        "Both",
+        "None of the above"
+      ],
+      "answer": 1,
+      "verified": "Signal overlap",
+      "marked": "Signal overlap",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 42,
+      "q_en": "Fire on train is",
+      "q_hi": "ट्रेन में लगी आग है",
+      "options": [
+        "F' class accident",
+        "C' class accident",
+        "B' class accident",
+        "E' class accident"
+      ],
+      "answer": 2,
+      "verified": "B' class accident",
+      "marked": "B' class accident",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 43,
+      "q_en": "Percentage of brake power enroute of CC rake is",
+      "q_hi": "सी सी रैक का इनरूट में ब्रेक power प्रतिशत है",
+      "options": [
+        "85%",
+        "90%",
+        "75%",
+        "100%"
+      ],
+      "answer": 1,
+      "verified": "90% (75% min enroute)",
+      "marked": "90%",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 44,
+      "q_en": "The authority required to back the train from block section to station section is",
+      "q_hi": "ब्लॉक सेक्शन से स्टेशन सेक्शन में गाड़ी को पीछे लाने के लिए प्राधिकार का प्रारूप है",
+      "options": [
+        "Guard's written authority",
+        "SM's verbal order",
+        "Controller's order No",
+        "None of the above"
+      ],
+      "answer": 0,
+      "verified": "Guard's written authority",
+      "marked": "Guard's written authority",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 45,
+      "q_en": "In case of failure of last stop signal in Auto section, D/L where there is no intervening auto stop signal, LP will get",
+      "q_hi": "दोहरी लाइन स्वचालित खंड में अंतिम रोक सिग्नल के खराब होने पर जब कि बीच का कोई स्वचालित रोक सिग्नल नहीं है तो चालक को मिलेगा",
+      "options": [
+        "T/A 912",
+        "T/D 912",
+        "T/369(3b)",
+        "T/C 912"
+      ],
+      "answer": 1,
+      "verified": "T/D 912",
+      "marked": "T/D 912",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 46,
+      "q_en": "Sanctioning authority of the B class ODC is",
+      "q_hi": "बी' क्लास ओडीसी की संचालन स्वीकृति प्राधिकार है",
+      "options": [
+        "COM",
+        "DRM",
+        "CRS",
+        "Railway Board"
+      ],
+      "answer": 0,
+      "verified": "COM (PCOM)",
+      "marked": "COM",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 47,
+      "q_en": "In TAST, the gate stop signal is placed in rear of gate with distance",
+      "q_hi": "TAST में गेट स्टॉप सिग्नल गेट से कितनी दूरी पर रहता है",
+      "options": [
+        "180 Mtrs",
+        "400 Mtrs",
+        "120 Mtrs",
+        "100 Mtrs"
+      ],
+      "answer": 0,
+      "verified": "180 Mtrs",
+      "marked": "180 Mtrs",
+      "ref": "SEM / TAST Rules"
+    },
+    {
+      "id": 48,
+      "q_en": "Advance pilot memo for Home signal defective is",
+      "q_hi": "होम सिग्नल को खराब हालत में पास करने का एडवांस पायलट मेमो है",
+      "options": [
+        "T/369(3b)",
+        "T/369(1)",
+        "T/A 912",
+        "T/510"
+      ],
+      "answer": 1,
+      "verified": "T/369(1)",
+      "marked": "T/369(1)",
+      "ref": "G&SR 3.69"
+    },
+    {
+      "id": 49,
+      "q_en": "To pass shunt signal at ON Loco pilot will get",
+      "q_hi": "शंट सिग्नल को ऑन में पार करने के लिये लोको पायलट को मिलता है",
+      "options": [
+        "T/806",
+        "T/369(3b)",
+        "T/609",
+        "Nil"
+      ],
+      "answer": 0,
+      "verified": "T/806 (or T/369(3b))",
+      "marked": "T/806",
+      "ref": "G&SR 3.70 / 5.14"
+    },
+    {
+      "id": 50,
+      "q_en": "The minimum visibility distance of loop line starter is",
+      "q_hi": "लूप लाईन स्टार्टर का न्यूनतम विजिबिलिटी डिस्टेंस है",
+      "options": [
+        "300M",
+        "400M",
+        "200M",
+        "100M"
+      ],
+      "answer": 2,
+      "verified": "200M",
+      "marked": "200M",
+      "ref": "Signal Engineering Manual"
+    },
+    {
+      "id": 51,
+      "q_en": "Types of interlocking are",
+      "q_hi": "इंटरलॉकिंग के प्रकार हैं",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Four (Standard I, II, III, IV)",
+      "marked": "Four",
+      "ref": "Signal Engineering Manual"
+    },
+    {
+      "id": 52,
+      "q_en": "Gate stop signal in automatic block territory is ensured by",
+      "q_hi": "स्वचालित सिग्नल वाले ब्लॉक खंड में गेट स्टॉप सिग्नल की पहचान है",
+      "options": [
+        "GSA marker",
+        "G' marker",
+        "Illuminated A & G marker",
+        "A marker"
+      ],
+      "answer": 2,
+      "verified": "Illuminated 'A' marker & 'G' marker",
+      "marked": "Illuminated A & G marker",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 53,
+      "q_en": "Last stop signal of a 'C' class station in MOMA D/L section is",
+      "q_hi": "मोमा दोहरी लाईन व्यवस्था वाले ब्लॉक खंड में अगर 'सी' क्लास का स्टेशन हो तो अंतिम रोक सिग्नल होगा",
+      "options": [
+        "Advance starter",
+        "Starter",
+        "None of these",
+        "Home signal"
+      ],
+      "answer": 2,
+      "verified": "None of these (or Home signal)",
+      "marked": "None of these",
+      "ref": "Station Classification"
+    },
+    {
+      "id": 54,
+      "q_en": "Block back is done in",
+      "q_hi": "ब्लॉक बैक किया जाता है",
+      "options": [
+        "In S/L only",
+        "In D/L only",
+        "Both S/L and D/L",
+        "None of the above"
+      ],
+      "answer": 1,
+      "verified": "In D/L only",
+      "marked": "In D/L only",
+      "ref": "Block Working Manual"
+    },
+    {
+      "id": 55,
+      "q_en": "Advance authority to pass the defective IB stop signal is",
+      "q_hi": "आईबी रोक सिग्नल को ऑन में पार करने के लिए अग्रिम प्राधिकार है",
+      "options": [
+        "T-369(3b)",
+        "T/369(1)",
+        "T/A 912",
+        "T/C 602"
+      ],
+      "answer": 1,
+      "verified": "T/369(1)",
+      "marked": "T/369(1)",
+      "ref": "G&SR 3.75"
+    },
+    {
+      "id": 56,
+      "q_en": "For movement of 'A' class ODC load permission is required from",
+      "q_hi": "ए' क्लास ओडीसी लोड चलाने के लिए किसकी अनुमति चाहिए",
+      "options": [
+        "DRM",
+        "COM",
+        "CRS",
+        "Railway Board"
+      ],
+      "answer": 1,
+      "verified": "COM (or DRM within division)",
+      "marked": "COM",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 57,
+      "q_en": "Warning boards are of type",
+      "q_hi": "वार्निंग बोर्ड के प्रकार हैं",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "verified": "2 (Passenger and Goods Warning Boards)",
+      "marked": "2",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 58,
+      "q_en": "In case relief engine failed in section, LP should protect in rear",
+      "q_hi": "यदि रिलीफ़ इंजन सेक्शन में फेल हो जाए तो लोको पायलट को इंजन के पीछे प्रोटेक्शन करना चाहिए",
+      "options": [
+        "600M-600M-10M-10M-45M RHS",
+        "90M-90M-10M-45M RHS",
+        "250M-250M-10M-45M RHS",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "250M-250M-10M-45M RHS",
+      "marked": "250M-250M-10M-45M RHS",
+      "ref": "G&SR 6.03"
+    },
+    {
+      "id": 59,
+      "q_en": "Catch siding is provided to protect",
+      "q_hi": "कैच साइडिंग निम्न की सुरक्षा के लिये दिया जाता है",
+      "options": [
+        "Outlying siding",
+        "Station section",
+        "Block section",
+        "Yard"
+      ],
+      "answer": 1,
+      "verified": "Station section",
+      "marked": "Station section",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 60,
+      "q_en": "In case of less serious rail fracture, the speed of the train shall be",
+      "q_hi": "कम गंभीर प्रकृति का रेल फ्रैक्चर होने पर गाड़ी की गति होगी",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "20 KMPH",
+        "30 KMPH"
+      ],
+      "answer": 2,
+      "verified": "20 KMPH (or 10/15 KMPH)",
+      "marked": "20 KMPH",
+      "ref": "Permanent Way Manual"
+    },
+    {
+      "id": 61,
+      "q_en": "Troop train is included in the category of",
+      "q_hi": "ट्रूप ट्रेन निम्न श्रेणी में आती है",
+      "options": [
+        "Goods train",
+        "Mixed Train",
+        "Passenger Train",
+        "Special train"
+      ],
+      "answer": 2,
+      "verified": "Passenger Train",
+      "marked": "Passenger Train",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 62,
+      "q_en": "Train parting whistle code is",
+      "q_hi": "ट्रेन पार्टिंग का व्हिसिल कोड है",
+      "options": [
+        "0 _ 0 _",
+        "_ 0 _ 0",
+        "_ _ 00",
+        "00 _ _"
+      ],
+      "answer": 1,
+      "verified": "_ 0 _ 0 (One long, one short, one long, one short)",
+      "marked": "_ 0 _ 0",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 63,
+      "q_en": "Formula to calculate speed of a train is",
+      "q_hi": "गाड़ी की स्पीड के गणना का सूत्र है",
+      "options": [
+        "60x60/time taken to cover 10 KM in minutes",
+        "60x60/time taken to cover 1 KM in second",
+        "60x60/time taken to cover 05 KM in second",
+        "None of the above"
+      ],
+      "answer": 1,
+      "verified": "60x60 / time taken to cover 1 KM in second",
+      "marked": "60x60/1 KM in second",
+      "ref": "General Operating Manual"
+    },
+    {
+      "id": 64,
+      "q_en": "Speed of the train with head light defective in day time is",
+      "q_hi": "अगर हेड लाईट दिन के समय खराब हो जाए तो गाड़ी किस गति से चलानी चाहिए",
+      "options": [
+        "Normal",
+        "20 KMPH",
+        "40 KMPH",
+        "25 KMPH"
+      ],
+      "answer": 0,
+      "verified": "Normal (with continuous whistling)",
+      "marked": "Normal",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 65,
+      "q_en": "Averted collision is a",
+      "q_hi": "अवर्टेड कोलिजन है",
+      "options": [
+        "E-class Accident",
+        "C-class Accident",
+        "F-class Accident",
+        "A-class accident"
+      ],
+      "answer": 2,
+      "verified": "F-class accident (Class F-1)",
+      "marked": "F-class accident",
+      "ref": "Accident Manual"
+    },
+    {
+      "id": 66,
+      "q_en": "If one-leading cab horn defective train can be worked during night by sounding horn from rear cab at speed",
+      "q_hi": "अगर लीडिंग हॉर्न खराब हो तो रात में पिछला हॉर्न बजाकर कितनी स्पीड में ट्रेन चला सकते हैं",
+      "options": [
+        "40 kmph",
+        "20 kmph",
+        "30 kmph",
+        "25 kmph"
+      ],
+      "answer": 0,
+      "verified": "40 kmph",
+      "marked": "40 kmph",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 67,
+      "q_en": "The speed of a train on 1 in 8 1/2 curved switch if laid as symmetrical split is",
+      "q_hi": "सिमेट्रिकल स्प्लिट युक्त 1 में 8 1/2 कर्व टर्नआउट में गाड़ी की गति होगी",
+      "options": [
+        "15 KMPH",
+        "30 KMPH",
+        "10 KMPH",
+        "25 KMPH"
+      ],
+      "answer": 1,
+      "verified": "30 KMPH",
+      "marked": "30 KMPH",
+      "ref": "Permanent Way Manual"
+    },
+    {
+      "id": 68,
+      "q_en": "T/806 is an authority to pass",
+      "q_hi": "टी/806 एक प्राधिकार है जो कि दिया जाता है",
+      "options": [
+        "Departure stop shunt signal at 'ON'",
+        "Approaching stop signal at ON",
+        "Shunt signal in case defective",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Shunt signal in case defective / Shunting Authority",
+      "marked": "Shunt signal in case defective",
+      "ref": "G&SR 5.14"
+    },
+    {
+      "id": 69,
+      "q_en": "Shunting speed of highly inflammable vehicle is",
+      "q_hi": "अति प्रज्वलनशील गाड़ी की शंटिंग स्पीड है",
+      "options": [
+        "5 kmph",
+        "8 kmph",
+        "10 kmph",
+        "15 kmph"
+      ],
+      "answer": 1,
+      "verified": "8 kmph",
+      "marked": "8 kmph",
+      "ref": "G&SR 5.20"
+    },
+    {
+      "id": 70,
+      "q_en": "Speed of the \"C\" Class ODC during night is",
+      "q_hi": "सी' क्लास ओडीसी की रात में गति होगी",
+      "options": [
+        "25 kmph",
+        "8 kmph",
+        "Restricted (Prohibited)",
+        "15 kmph"
+      ],
+      "answer": 2,
+      "verified": "Restricted / Prohibited (unless CRS permitted)",
+      "marked": "Restricted",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 71,
+      "q_en": "Safety distance for burning vehicle is",
+      "q_hi": "जलती हुई वैगन की सुरक्षित दूरी है",
+      "options": [
+        "45 meter",
+        "400 meter",
+        "30 meter",
+        "50 meter"
+      ],
+      "answer": 0,
+      "verified": "45 meter",
+      "marked": "45 meter",
+      "ref": "G&SR 6.10"
+    },
+    {
+      "id": 72,
+      "q_en": "A home signal provided in single line auto section is required to be a/an",
+      "q_hi": "ऑटो सेक्शन सिंगल लाइन का होम सिग्नल होता है",
+      "options": [
+        "Semi-automatic",
+        "Automatic",
+        "Manual stop",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Manual stop",
+      "marked": "Manual stop",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 73,
+      "q_en": "The speed of the subsequent train during TSL working should not exceed",
+      "q_hi": "टीएसएल वर्किंग के दौरान बाद वाली गाड़ी की अधिकतम गति",
+      "options": [
+        "25 kmph",
+        "Normal",
+        "As per LP judgement",
+        "15 kmph"
+      ],
+      "answer": 1,
+      "verified": "Normal (Booked Speed)",
+      "marked": "Normal",
+      "ref": "G&SR 6.02 / TSL Rules"
+    },
+    {
+      "id": 74,
+      "q_en": "Danger zone means, the zone lying within ___ meter from OHE",
+      "q_hi": "डेंजर ज़ोन का आशय ओएचई के कितने मीटर चारों तरफ से है",
+      "options": [
+        "1 meter",
+        "1.5 meter",
+        "2 meter",
+        "3 meter"
+      ],
+      "answer": 2,
+      "verified": "2 meter",
+      "marked": "2 meter",
+      "ref": "AC Traction Manual"
+    },
+    {
+      "id": 75,
+      "q_en": "Station section is provided at",
+      "q_hi": "स्टेशन सेक्शन कहाँ होता है",
+      "options": [
+        "Class-A Station",
+        "Class-B Station",
+        "Class-C Station",
+        "Class-D Station"
+      ],
+      "answer": 1,
+      "verified": "Class-B Station",
+      "marked": "Class-B Station",
+      "ref": "Station Classification"
+    },
+    {
+      "id": 76,
+      "q_en": "White light showing violently is treated as",
+      "q_hi": "सफ़ेद लाइट अगर ज़ोर-ज़ोर से हिलती हुई दिखाई देती है तो क्या संकेत है",
+      "options": [
+        "Proceed slowly",
+        "Train parting",
+        "Danger signal / Stop",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Danger signal / Stop immediately",
+      "marked": "Danger signal",
+      "ref": "G&SR 3.53"
+    },
+    {
+      "id": 77,
+      "q_en": "Normal aspect of shunt signal provided below a stop signal is",
+      "q_hi": "शंट सिग्नल का सामान्य एस्पेक्ट जो स्टॉप सिग्नल के नीचे है",
+      "options": [
+        "Two white light glowing horizontally",
+        "No light",
+        "Two white light glowing diagonally",
+        "Red"
+      ],
+      "answer": 1,
+      "verified": "No light",
+      "marked": "No light",
+      "ref": "G&SR 3.14"
+    },
+    {
+      "id": 78,
+      "q_en": "When a person is run over and expired",
+      "q_hi": "यदि कोई व्यक्ति ट्रेन से कटकर मर जाता है",
+      "options": [
+        "The dead body should not be disturbed",
+        "The dead body should be handed over to advance SM",
+        "Dead body not to be touched but remove to clear line",
+        "None of the above"
+      ],
+      "answer": 2,
+      "verified": "Dead body not to be touched but remove to clear line with least disturbance",
+      "marked": "Clear line with least disturbance",
+      "ref": "Accident Manual"
+    },
+    {
+      "id": 79,
+      "q_en": "Holding a green light above the head and by twisting the wrist is an indication for",
+      "q_hi": "ग्रीन लाईट को सिर से ऊपर उठाकर कलाई को घुमाने की हरी सिग्नल इंडिकेशन है",
+      "options": [
+        "Move slowly for coupling",
+        "Move towards the person",
+        "Move away from the person",
+        "None of the above"
+      ],
+      "answer": 0,
+      "verified": "Move slowly for coupling",
+      "marked": "Move slowly for coupling",
+      "ref": "G&SR 5.16"
+    },
+    {
+      "id": 80,
+      "q_en": "Whistle code for wrong authority to proceed is",
+      "q_hi": "गलत अथॉरिटी पर प्रस्थान करने पर सीटी कोड है",
+      "options": [
+        "0 — 0",
+        "— 0 —",
+        "0 0 —",
+        "— — 0"
+      ],
+      "answer": 0,
+      "verified": "0 — 0 (or — 0 —)",
+      "marked": "0 — 0",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 81,
+      "q_en": "Protect the train in rear whistle code",
+      "q_hi": "गाड़ी के पीछे प्रोटेक्शन करना है यह गार्ड को सूचित करने का सीटी कोड है",
+      "options": [
+        "000",
+        "— 0 — 0",
+        "0000",
+        "— — —"
+      ],
+      "answer": 1,
+      "verified": "— 0 — 0 (or — — —)",
+      "marked": "— 0 — 0",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 82,
+      "q_en": "Train may be worked on the train staff and tickets system only when the line is",
+      "q_hi": "ट्रेन स्टाफ और टिकट पद्धति पर गाड़ियों का संचालन कब किया जा सकता है",
+      "options": [
+        "Single",
+        "Double",
+        "Multiple",
+        "None of the above"
+      ],
+      "answer": 0,
+      "verified": "Single line",
+      "marked": "Single",
+      "ref": "Staff & Ticket Rules"
+    },
+    {
+      "id": 83,
+      "q_en": "At road side station, the percentage of inoperative cylinder that can be in a goods train is",
+      "q_hi": "रास्ते के स्टेशनों पर मालगाड़ी में अक्रियाशील सिलिंडरों का प्रतिशत कितना हो सकता है",
+      "options": [
+        "10%",
+        "25%",
+        "75%",
+        "0%"
+      ],
+      "answer": 0,
+      "verified": "10% (min 90% brake power)",
+      "marked": "10%",
+      "ref": "Freight Brake Rules"
+    },
+    {
+      "id": 84,
+      "q_en": "The written authority given to the Loco Pilot while admitting on obstructed line is",
+      "q_hi": "अवरुद्ध लाइन पर ट्रेन को एडमिट करने का लिखित प्राधिकार है",
+      "options": [
+        "T/509",
+        "T/512",
+        "T/511",
+        "T/369(3b)"
+      ],
+      "answer": 0,
+      "verified": "T/509",
+      "marked": "T/509",
+      "ref": "G&SR 5.09"
+    },
+    {
+      "id": 85,
+      "q_en": "Written authority to pass home signal at ON in class 'C' station is",
+      "q_hi": "सी' क्लास स्टेशन में होम सिग्नल को लाल में पार करने का लिखित प्राधिकार है",
+      "options": [
+        "T/369(1)",
+        "T/369(3b)",
+        "NONE (No provision)",
+        "T/510"
+      ],
+      "answer": 1,
+      "verified": "T/369(3b)",
+      "marked": "T/369(3b)",
+      "ref": "G&SR 3.69"
+    },
+    {
+      "id": 86,
+      "q_en": "The maximum speed limit of the train during foggy weather in Absolute block system is",
+      "q_hi": "एब्सोल्यूट ब्लॉक सिस्टम में धुंध या कोहरा मौसम में गाड़ी की अधिकतम गति है",
+      "options": [
+        "30 KMPH",
+        "20 KMPH",
+        "60 KMPH",
+        "75 KMPH"
+      ],
+      "answer": 2,
+      "verified": "60 KMPH (or 75 KMPH)",
+      "marked": "60 KMPH",
+      "ref": "G&SR 3.78"
+    }
+  ],
+  "blanks": [
+    {
+      "id": 1,
+      "q_en": "In foggy weather, the max speed of the train in auto section are ___",
+      "q_hi": "कुहासे के दौरान स्वचालित सिग्नल खण्ड में गाड़ी की अधिकतम गति ___",
+      "answer": "60 KMPH",
+      "marked": "60 kmph",
+      "notes": "Speed is 60 KMPH (reduced to 30 KMPH after passing Attention aspect).",
+      "ref": "G&SR 3.78 / SER Fog Rules"
+    },
+    {
+      "id": 2,
+      "q_en": "The 'P' Marker of a distant signal shall be dispensed if ___",
+      "q_hi": "डिस्टेंट सिग्नल से 'P' मार्कर हटाया जायेगा अगर ___",
+      "answer": "It is combined with Gate/Stop Signal",
+      "marked": "Combined with stop signal / Gate stop signal",
+      "notes": "When a Distant signal is placed on the same post below a stop signal, the 'P' marker is removed.",
+      "ref": "G&SR 3.13"
+    },
+    {
+      "id": 3,
+      "q_en": "Goods Warning Board is provided ___ meters before the 1st stop signal",
+      "q_hi": "गुड्स वार्निंग बोर्ड प्रथम रोक सिग्नल से ___ मीटर पहले लगाया जाता है",
+      "answer": "1400 Meters (1.4 KM)",
+      "marked": "1.4 km (1400 m)",
+      "notes": "Standard distance for Goods Warning Board is 1400 meters; Passenger Warning Board is 1000 meters.",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 4,
+      "q_en": "BSLB is provided in ___",
+      "q_hi": "बीएसएलबी (BSLB) लगाया जाता है",
+      "answer": "Class 'B' station, Double Line with MACLS where no Advanced Starter is provided",
+      "marked": "B-class, D/L, MACLS where no Adv Starter",
+      "notes": "Block Section Limit Board marks the boundary between station section and block section.",
+      "ref": "G&SR 3.32"
+    },
+    {
+      "id": 5,
+      "q_en": "Form No. of NIL caution order is ___",
+      "q_hi": "नील (NIL) कॉशन आर्डर का फॉर्म क्रमांक है ___",
+      "answer": "T/A 409",
+      "marked": "T/A 409",
+      "notes": "T/409: Caution Order, T/A 409: Nil Caution Order, T/B 409: Reminder Caution Order.",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 6,
+      "q_en": "The authority given to Loco Pilot by Guard to clear the portion of train from mid section to next station is ___",
+      "q_hi": "गार्ड द्वारा गाड़ी के एक भाग को बीच खंड से ले जाने के लिए चालक को दिया जाने वाला प्राधिकार ___",
+      "answer": "T/609",
+      "marked": "T/609",
+      "notes": "Written certificate/memo T/609 issued by the Guard during train parting/clearing portion.",
+      "ref": "G&SR 6.09"
+    },
+    {
+      "id": 7,
+      "q_en": "The adequate distance provided beyond auto signal in D/Line auto section is ___",
+      "q_hi": "दोहरी लाइन व्यवस्था वाले स्वचालित खंड पर पर्याप्त दूरी होती है ___",
+      "answer": "120 Meters",
+      "marked": "120 M",
+      "notes": "Overlap in Automatic Block signaling territory is strictly 120 meters.",
+      "ref": "G&SR Auto Rules / SEM"
+    },
+    {
+      "id": 8,
+      "q_en": "Shunting speed of vehicle with highly inflammable is ___",
+      "q_hi": "अति प्रज्वलनशील वैगन की शंटिंग स्पीड है ___",
+      "answer": "8 KMPH",
+      "marked": "8 KMPH",
+      "notes": "Maximum shunting speed for inflammable/explosive loads is 8 KMPH.",
+      "ref": "G&SR 5.20"
+    },
+    {
+      "id": 9,
+      "q_en": "Whistle code for token missed is ___",
+      "q_hi": "टोकन मिस (टोकन गिरा) हो जाने पर सीटी कोड है ___",
+      "answer": "0 0 — (Two short, one long)",
+      "marked": "0 0 —",
+      "notes": "Sounded when the token hoop is missed while passing a non-stop token station.",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 10,
+      "q_en": "Continuous current rating of WAG-5HA loco is ___",
+      "q_hi": "WAG-5HA लोको का लगातार करंट रेटिंग है ___",
+      "answer": "750 A",
+      "marked": "750A",
+      "notes": "Continuous armature current rating for TAO-659 / HS-15250A motor combination.",
+      "ref": "AC Loco Manual"
+    },
+    {
+      "id": 11,
+      "q_en": "The authority issued by guard when a portion of train left in Mid section is ___",
+      "q_hi": "बीच खंड में ट्रेन का एक हिस्सा छूटने पर गार्ड द्वारा दिया जाने वाला प्राधिकार ___",
+      "answer": "T/609",
+      "marked": "T/609",
+      "notes": "Written memo T/609.",
+      "ref": "G&SR 6.09"
+    },
+    {
+      "id": 12,
+      "q_en": "During night when horn is defective speed of train is ___",
+      "q_hi": "रात को हॉर्न खराब होने पर गाड़ी की गति होगी ___",
+      "answer": "25 KMPH",
+      "marked": "25 KMPH",
+      "notes": "Train can clear the block section cautiously at 25 KMPH (or 40 KMPH if rear cab horn is used).",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 13,
+      "q_en": "Speed of the subsequent train running with T/D 912 is ___",
+      "q_hi": "टी/डी 912 के साथ चलने वाली बाद की गाड़ी की गति ___",
+      "answer": "Normal (Booked Speed)",
+      "marked": "Normal",
+      "notes": "1st train runs at 25/10 kmph, all subsequent trains run at normal booked speed.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 14,
+      "q_en": "A shunt signal shall be fixed below any stop signal except ___",
+      "q_hi": "शंट सिग्नल किसी भी स्टॉप सिग्नल के नीचे लगाया जा सकता है सिवाय ___",
+      "answer": "First Stop Signal (Home Signal)",
+      "marked": "First Stop Signal (FSS / Home)",
+      "notes": "A Shunt signal can never be placed below a First Stop Signal (FSS).",
+      "ref": "G&SR 3.14"
+    },
+    {
+      "id": 15,
+      "q_en": "Whistle code for train parting is ___",
+      "q_hi": "ट्रेन पार्टिंग का सीटी कोड है ___",
+      "answer": "— 0 — 0 (One long, one short, one long, one short)",
+      "marked": "— 0 — 0",
+      "notes": "Standard locomotive whistle code for train parting.",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 16,
+      "q_en": "Caution indicator is provided at ___ meters from work spot",
+      "q_hi": "कॉशन इंडिकेटर कार्य स्थल से ___ मीटर की दूरी पर लगाया जाता है",
+      "answer": "800 Meters (or 1200 M on high speed BG)",
+      "marked": "800 M",
+      "notes": "800m on regular routes; 1200m on routes with speeds > 100 KMPH.",
+      "ref": "P-Way Manual"
+    },
+    {
+      "id": 17,
+      "q_en": "PK' marker board is provided at ___ class Station",
+      "q_hi": "PK' मार्कर बोर्ड ___ श्रेणी के स्टेशन पर लगाया जाता है",
+      "answer": "D' Class (Passenger Halt / Non-block)",
+      "marked": "D' class",
+      "notes": "D-class stations are non-block stations with Passenger Halt (PK) boards.",
+      "ref": "Station Classification"
+    },
+    {
+      "id": 18,
+      "q_en": "T/A 912 is an authority for ___",
+      "q_hi": "टी/ए 912 प्राधिकार है ___",
+      "answer": "Passing Automatic Stop Signal(s) at 'ON'",
+      "marked": "Passing automatic stop signal at ON",
+      "notes": "Authority given to LP to pass automatic stop signal(s) at ON.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 19,
+      "q_en": "On D/L when a material train allowed to work on wrong line and return then authority will be ___",
+      "q_hi": "दोहरी लाइन पर जब मैटेरियल ट्रेन को गलत लाइन पर कार्य कर लौटने की अनुमति दी जाती है तब प्राधिकार ___",
+      "answer": "T/A 602",
+      "marked": "T/A 602",
+      "notes": "Authority for material train working on wrong line and returning to parent station.",
+      "ref": "G&SR 6.02 / SER Rules"
+    },
+    {
+      "id": 20,
+      "q_en": "Speed of the 1st train in case of total interruption on D/L absolute system of working is ___",
+      "q_hi": "दोहरी लाइन एब्सोल्यूट ब्लॉक सिस्टम में संपूर्ण संचार भंग होने पर पहली गाड़ी की गति ___",
+      "answer": "25 KMPH (day/view clear) / 10 KMPH (night/fog)",
+      "marked": "25/10 KMPH",
+      "notes": "1st train proceeds on T/C 602 with 25/10 kmph speed restriction.",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 21,
+      "q_en": "Rear protection in case of D/L auto section in total interruption will be ___",
+      "q_hi": "दोहरी लाइन ऑटो सेक्शन में पूर्ण संचार भंग के दौरान पीछे का प्रोटेक्शन होगा ___",
+      "answer": "250M-250M-10M-10M-45M RHS",
+      "marked": "250M-250M-10M-10M-45M RHS",
+      "notes": "Protection distance using detonators at specified intervals.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 22,
+      "q_en": "Permanent speed restriction shall be notified in ___",
+      "q_hi": "स्थायी गति प्रतिबंध को अधिसूचित किया जाता है ___",
+      "answer": "Working Time Table (WTT)",
+      "marked": "Working Time Table (WTT)",
+      "notes": "All permanent speed restrictions are published in the WTT.",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 23,
+      "q_en": "The Max speed of train while passing automatic stop signal at ON during foggy weather will be ___",
+      "q_hi": "कुहासे के दौरान स्वचालित सिग्नल को ऑन में पार करते समय अधिकतम गति ___",
+      "answer": "10 KMPH",
+      "marked": "10 KMPH",
+      "notes": "After stopping 1 min (day) / 2 min (night), speed must not exceed 10 KMPH.",
+      "ref": "G&SR 3.78 / Auto Rules"
+    },
+    {
+      "id": 24,
+      "q_en": "Starting from road side station when starter defective loco pilot will get a written authority ___",
+      "q_hi": "रोड साइड स्टेशन पर स्टार्टर खराब होने पर लोको पायलट को लिखित प्राधिकार मिलेगा ___",
+      "answer": "T/369(3b)",
+      "marked": "T/369(3b)",
+      "notes": "Standard authority to pass defective starter / advance starter.",
+      "ref": "G&SR 3.69"
+    },
+    {
+      "id": 25,
+      "q_en": "SLB shall be provided in Single Line, B-class where ___",
+      "q_hi": "सिंगल लाइन 'बी' क्लास स्टेशन पर एसएलबी (SLB) लगाया जाता है जहाँ ___",
+      "answer": "Advanced Starter is not provided & shunting required beyond Home",
+      "marked": "No Advanced Starter is provided",
+      "notes": "Marks the limit of shunting on single line without an Advanced Starter.",
+      "ref": "G&SR 3.32"
+    },
+    {
+      "id": 26,
+      "q_en": "The No of person may ride on engine cab including engine crew is ___",
+      "q_hi": "इंजन कैब में इंजन क्रू सहित यात्रा करने वाले व्यक्तियों की अधिकतम संख्या ___",
+      "answer": "5 Persons",
+      "marked": "5 persons",
+      "notes": "Maximum 5 persons permitted in locomotive cab with proper authority.",
+      "ref": "G&SR 4.22"
+    },
+    {
+      "id": 27,
+      "q_en": "Whistle code for BP pressure dropping is ___",
+      "q_hi": "ब्रेक पाइप प्रेशर गिरने का सीटी कोड है ___",
+      "answer": "0 0 — (Two short, one long)",
+      "marked": "0 0 — (or ACP code)",
+      "notes": "Sounded when BP gauge drops due to Alarm Chain Pulling (ACP) or leak.",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 28,
+      "q_en": "W' board is provided at a distance of ___ meter from curve, cuttings etc.",
+      "q_hi": "W' बोर्ड कर्व, कटिंग आदि से ___ मीटर पहले लगाया जाता है",
+      "answer": "800 Meters (or 600 M)",
+      "marked": "800 M",
+      "notes": "Placed at 800m before vulnerable curves/cuttings with restricted sight.",
+      "ref": "P-Way Manual"
+    },
+    {
+      "id": 29,
+      "q_en": "Speed of 'C' class ODC while passing station yard will be ___",
+      "q_hi": "स्टेशन यार्ड से गुजरते समय 'सी' क्लास ओडीसी की गति होगी ___",
+      "answer": "8 KMPH",
+      "marked": "8 KMPH",
+      "notes": "Movement of Class 'C' ODC through yards is restricted to 8 KMPH.",
+      "ref": "IR ODC Rules"
+    },
+    {
+      "id": 30,
+      "q_en": "Single line working introduced on D/L Absolute block system, the speed of 2nd train will be ___",
+      "q_hi": "दोहरी लाइन एब्सोल्यूट ब्लॉक सिस्टम पर एकल लाइन कार्य प्रणाली लागू होने पर दूसरी गाड़ी की गति ___",
+      "answer": "Normal (Booked Speed)",
+      "marked": "Normal",
+      "notes": "1st train runs at 25 KMPH on T/D 602; 2nd train runs at Normal speed.",
+      "ref": "G&SR 6.02 / TSL Rules"
+    },
+    {
+      "id": 31,
+      "q_en": "Examples of approaching stop signal are ___",
+      "q_hi": "अप्रोचिंग स्टॉप सिग्नल के उदाहरण हैं ___",
+      "answer": "Outer, Home, Routing Home Signals",
+      "marked": "Outer, Home, Routing Home",
+      "notes": "Stop signals that control train reception into station limits.",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 32,
+      "q_en": "When injured person finds near the railway track, he should be handed over to the ___",
+      "q_hi": "घायल व्यक्ति को रेलवे ट्रैक के पास पाए जाने पर सौंपा जाना चाहिए ___",
+      "answer": "Nearest Station Master / Hospital / RPF",
+      "marked": "Nearest Station Master / hospital",
+      "notes": "Must be handed over at the next station for immediate medical treatment.",
+      "ref": "Accident Manual"
+    },
+    {
+      "id": 33,
+      "q_en": "Whistle code for guard to apply brake is ___",
+      "q_hi": "गार्ड को ब्रेक लगाने हेतु सीटी कोड है ___",
+      "answer": "0 0 0 (Three short blasts)",
+      "marked": "0 0 0",
+      "notes": "Standard whistle code commanding the Guard to apply handbrakes.",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 34,
+      "q_en": "The speed of first train with T/D 912 is ___",
+      "q_hi": "टी/डी 912 के साथ पहली ट्रेन की गति होगी ___",
+      "answer": "25 KMPH (day/view clear) / 10 KMPH (night/fog)",
+      "marked": "25 KMPH",
+      "notes": "First train pilots the section with extreme caution.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 35,
+      "q_en": "Minimum equipment of signal in 'B' class MLQ is ___",
+      "q_hi": "बी' क्लास MLQ (Multi-Aspect Lower Quadrant) में न्यूनतम सिग्नल उपकरण ___",
+      "answer": "Outer, Home, Starter",
+      "marked": "Outer, Home, Starter",
+      "notes": "Basic lower quadrant two-aspect signaling requirements.",
+      "ref": "SEM / Station Classification"
+    },
+    {
+      "id": 36,
+      "q_en": "Normally a passenger carrying train should not be admitted directly on a loop line provided with ___",
+      "q_hi": "सामान्यतः यात्री ट्रेन को सीधे ऐसी लूप लाइन पर नहीं लिया जाना चाहिए जिसमें ___",
+      "answer": "1 in 8 1/2 Turnout (without curved switch)",
+      "marked": "1 in 8 1/2 turnout (non-symmetrical)",
+      "notes": "Restricted for passenger safety due to severe jerk on sharp 1 in 8.5 turnouts.",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 37,
+      "q_en": "The authority to start a train from non signaled line is ___",
+      "q_hi": "नॉन-सिग्नल्ड लाइन से गाड़ी शुरू करने का प्राधिकार है ___",
+      "answer": "T/511",
+      "marked": "T/511",
+      "notes": "Written authority to start from an unsignaled line or line without starter.",
+      "ref": "G&SR 5.11"
+    },
+    {
+      "id": 38,
+      "q_en": "ART stands for ___",
+      "q_hi": "एआरटी (ART) का पूरा नाम है ___",
+      "answer": "Accident Relief Train",
+      "marked": "Accident Relief Train",
+      "notes": "Dedicated railway breakdown train equipped for rescue and restoration.",
+      "ref": "Disaster Mgmt Manual"
+    },
+    {
+      "id": 39,
+      "q_en": "Last stop signal of 'C' Class station is ___",
+      "q_hi": "सी' क्लास स्टेशन का अंतिम रोक सिग्नल होता है ___",
+      "answer": "Home Signal",
+      "marked": "Home Signal",
+      "notes": "C-class stations have only Distant and Home signals; Home acts as LSS.",
+      "ref": "Station Classification"
+    },
+    {
+      "id": 40,
+      "q_en": "Station limit in Auto Section Single line is from ___ to ___",
+      "q_hi": "सिंगल लाइन ऑटो सेक्शन में स्टेशन सीमा ___ से ___ तक होती है ___",
+      "answer": "Home Signal to Advance Starter / Opposite Home",
+      "marked": "Home to Home (or FSS to LSS)",
+      "notes": "Defines the boundary of station jurisdiction in automatic territory.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 41,
+      "q_en": "Testing period of fire extinguisher is ___",
+      "q_hi": "अग्निशामक उपकरण का टेस्टिंग समय ___",
+      "answer": "Every 3 Months (Quarterly inspection / Annual refilling)",
+      "marked": "3 months from testing date",
+      "notes": "Periodic testing and verification interval for locomotive fire extinguishers.",
+      "ref": "Fire Safety Code"
+    },
+    {
+      "id": 42,
+      "q_en": "Brake power of train being cleared from non TXR station is ___",
+      "q_hi": "नॉन-टीएक्सआर स्टेशन से रवाना होने वाली गाड़ी की ब्रेक पावर ___",
+      "answer": "85% (or GDR check certificate)",
+      "marked": "85%",
+      "notes": "Minimum acceptable brake power enroute when cleared from non-TXR points.",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 43,
+      "q_en": "Block overlap means the safety distance beyond ___",
+      "q_hi": "ब्लॉक ओवरलैप का अर्थ है ___ के आगे की सुरक्षा दूरी",
+      "answer": "First Stop Signal (Home Signal) to grant Line Clear",
+      "marked": "First Stop Signal (Home) to grant line clear",
+      "notes": "Clearance beyond Home signal necessary before line clear can be granted.",
+      "ref": "G&SR 3.40"
+    },
+    {
+      "id": 44,
+      "q_en": "T/512 is an authority for ___",
+      "q_hi": "टी/512 प्राधिकार है ___",
+      "answer": "Starting from line with Common Starter",
+      "marked": "Common starter / starting from common loop line",
+      "notes": "Authority delivered to loco pilot when starting from a common starter signal.",
+      "ref": "G&SR 5.12"
+    },
+    {
+      "id": 45,
+      "q_en": "Speed of relief train when running between stations without execution of any work is ___",
+      "q_hi": "किसी कार्य के निष्पादन के बिना स्टेशनों के बीच चलने वाली रिलीफ ट्रेन की गति ___",
+      "answer": "Normal Booked Speed (MPS)",
+      "marked": "Normal (or 15/10 kmph if piloting)",
+      "notes": "Full sectional speed permitted when running through without line obstruction.",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 46,
+      "q_en": "Passing a stop signal at 'ON' with proper authority, loco pilot should whistle ___",
+      "q_hi": "उचित प्राधिकार के साथ 'ऑन' में रोक सिग्नल पार करते समय लोको पायलट सीटी बजाएगा ___",
+      "answer": "0 — 0 (Short-long-short)",
+      "marked": "0 — 0",
+      "notes": "Sounded while passing a defective stop signal at 'ON'.",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 47,
+      "q_en": "During shunting, hand signal for move towards the person is ___",
+      "q_hi": "शंटिंग के दौरान व्यक्ति की ओर आने का हाथ संकेत है ___",
+      "answer": "Green flag / lamp moved vertically up and down",
+      "marked": "Green flag moved violently (vertically)",
+      "notes": "Standard shunting hand signal to attract train toward pointsman.",
+      "ref": "G&SR 5.16"
+    },
+    {
+      "id": 48,
+      "q_en": "To receive a train from wrong line in Auto Block System Loco Pilot will get ___",
+      "q_hi": "ऑटो ब्लॉक सिस्टम में गलत लाइन से गाड़ी को रिसीव करने हेतु लोको पायलट को मिलेगा ___",
+      "answer": "T/509",
+      "marked": "T/509",
+      "notes": "Authority to receive a train on an un-signaled / wrong line.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 49,
+      "q_en": "The subsidiary signal which has no independent aspect at 'ON' position is called ___",
+      "q_hi": "वह सहायक सिग्नल जिसकी 'ऑन' स्थिति में कोई स्वतंत्र एस्पेक्ट नहीं होती कहलाता है ___",
+      "answer": "Calling-on Signal",
+      "marked": "Calling-on Signal",
+      "notes": "A Calling-on signal displays no light in its 'ON' (normal) position.",
+      "ref": "G&SR 3.13"
+    },
+    {
+      "id": 50,
+      "q_en": "The stop signals which control the movement of an approaching train are ___",
+      "q_hi": "आगत ट्रेन की गति को नियंत्रित करने वाले रोक सिग्नल हैं ___",
+      "answer": "Outer, Home, Routing Home Signals",
+      "marked": "Outer, Home, Routing Home",
+      "notes": "Reception stop signals governing train entry into station limits.",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 51,
+      "q_en": "Authority to proceed on Auto Block system during prolonged failure of auto signal is ___",
+      "q_hi": "ऑटो सिग्नल के प्रोलॉन्ग फेल्योर के दौरान ऑटो ब्लॉक सिस्टम पर प्रस्थान प्राधिकार है ___",
+      "answer": "T/D 912",
+      "marked": "T/D 912",
+      "notes": "Authority to proceed on automatic block territory during prolonged signal failure.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 52,
+      "q_en": "Written authority during total interruption on D/L absolute system of working is ___",
+      "q_hi": "दोहरी लाइन एब्सोल्यूट सिस्टम में पूर्ण संचार व्यवस्था भंग के दौरान लिखित प्राधिकार ___",
+      "answer": "T/C 602",
+      "marked": "T/C 602",
+      "notes": "Authority for opening communication during total interruption of communication on D/L.",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 53,
+      "q_en": "On steep gradient section, ___ % brake cylinders must be operative",
+      "q_hi": "तीव्र ढलान (घाट) वाले खंडों में ___ % ब्रेक सिलेंडर क्रियाशील होने चाहिए",
+      "answer": "90% (Ghat Section) / 100% (Originating)",
+      "marked": "90% (or 100%)",
+      "notes": "High brake cylinder operative percentage mandatory for severe gradients.",
+      "ref": "SER Special Ghat Rules"
+    },
+    {
+      "id": 54,
+      "q_en": "Standard III Interlocking isolation of main line is ___",
+      "q_hi": "स्टैंडर्ड III इंटरलॉकिंग में मेन लाइन का आइसोलेशन ___",
+      "answer": "Essential",
+      "marked": "Essential",
+      "notes": "Standard III and IV interlocking requires complete isolation of main running line.",
+      "ref": "SEM"
+    },
+    {
+      "id": 55,
+      "q_en": "Catch siding is provided to ___",
+      "q_hi": "कैच साइडिंग ___ के लिए दी जाती है",
+      "answer": "Protect station section from rolling stock escaping from block section",
+      "marked": "Protect station section from runaway trains from block",
+      "notes": "Built on falling gradients towards station to divert runaway rolling stock.",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 56,
+      "q_en": "Slip siding is provided to ___",
+      "q_hi": "स्लिप साइडिंग ___ के लिए दी जाती है",
+      "answer": "Protect block section from rolling stock escaping from station",
+      "marked": "Protect block section from trains escaping from station",
+      "notes": "Built where station gradient slopes down towards the block section.",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 57,
+      "q_en": "Time allowances for goods train to stop is ___ min, and ___ min to start",
+      "q_hi": "मालगाड़ी के रुकने हेतु समय भत्ता ___ मिनट और चलने हेतु ___ मिनट है",
+      "answer": "2 minutes to stop, 3 minutes to start",
+      "marked": "2 min to stop, 3 min to start",
+      "notes": "Operational time allowances factored into sectional run schedules.",
+      "ref": "Operating Time Rules"
+    },
+    {
+      "id": 58,
+      "q_en": "Auto gate signal danger and 'A' marker not glowing indicates ___",
+      "q_hi": "ऑटो गेट सिग्नल लाल हो और 'A' मार्कर नहीं जल रहा हो तो क्या दर्शाता है ___",
+      "answer": "Gate is open to road traffic (Gate is not locked)",
+      "marked": "Gate is open to road traffic",
+      "notes": "Gate is not interlocked/closed; LP must stop and ensure gate protection before passing.",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 59,
+      "q_en": "Sand hump is a substitute for ___",
+      "q_hi": "सैंड हम्प ___ का विकल्प है",
+      "answer": "Signal Overlap",
+      "marked": "Signal overlap",
+      "notes": "Approved alternative to adequate distance / signal overlap in yards.",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 60,
+      "q_en": "Minimum brake power of CC rake from originating station should be ___",
+      "q_hi": "मूल स्टेशन से सीसी रैक की न्यूनतम ब्रेक पावर होनी चाहिए ___",
+      "answer": "100%",
+      "marked": "100%",
+      "notes": "Close Circuit (CC) rakes require mandatory 100% brake power at primary examination.",
+      "ref": "Freight Maint. Manual"
+    }
+  ],
+  "descriptive": [
+    {
+      "id": 1,
+      "title": "State the duties of ALP while stabling a train with engine at a station.",
+      "title_hi": "इंजन सहित गाड़ी को स्टेशन में स्टेबल करते समय सहायक लोको पायलट (ALP) के कर्तव्य बतायें।",
+      "ref": "G&SR 5.23 / Operating Manual / Loco Stabling Rules",
+      "points": [
+        {
+          "heading": "Application of Brakes / ब्रेक लगाना",
+          "text": "Ensure SA-9 (Independent loco brake) and A-9 (Automatic brake) are applied fully to drop BP pressure to 0 kg/cm² and achieve maximum brake cylinder pressure."
+        },
+        {
+          "heading": "Hand Brakes & Hand Parking Brakes / हैंड ब्रेक लगाना",
+          "text": "Apply the locomotive hand brake / parking brake firmly. Secure the hand brakes of at least 6 wagons from both ends (or prescribed percentage of brake van/wagons as per SWR)."
+        },
+        {
+          "heading": "Securing with Wooden Wedges & Skids / लकड़ी के गुटके (Skids/Wedges)",
+          "text": "Place wooden wedges / safety skids tightly under the wheels of the locomotive and the trailing stock in the direction of the gradient to prevent rolling down."
+        },
+        {
+          "heading": "Chaining the Wheels / पहियों को चेन से बांधना",
+          "text": "Chain the locomotive wheels and wagon bogies securely to the rail with padlocks and hand over the keys to the Station Master on duty."
+        },
+        {
+          "heading": "Securing the Locomotive Cabs / कैब को सुरक्षित करना",
+          "text": "Close all windows and cab doors, reverse handle removed, isolate battery knife switch (HOBA/CCBA off), pantograph lowered, and keys locked/handed over as per local instructions."
+        },
+        {
+          "heading": "Joint Memo & Station Master Coordination / स्टेशन मास्टर के साथ संयुक्त मेमो",
+          "text": "Ensure the SM issues the stabling memo, enter the stabling diary, record the number of hand brakes applied, wedges positioned, and sign jointly with the Guard and SM."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "What do you mean by Total Interruption of Communication (TIC)? How will you work a train in case of total interruption on D/L Absolute Block Section?",
+      "title_hi": "संचार व्यवस्था पूर्णतः बाधित होने (TIC) से आप क्या समझते हैं? दोहरी लाइन व्यवस्था वाले एब्सोल्यूट ब्लॉक खंड में संचार व्यवस्था पूर्णतः भंग होने पर गाड़ी का संचालन किस तरह किया जाता है?",
+      "ref": "G&SR 6.02 / SER SWR Chapter VI",
+      "points": [
+        {
+          "heading": "Definition / परिभाषा",
+          "text": "Total Interruption of Communication (TIC) occurs when all prescribed means of communication between adjacent block stations (Control Telephone, Block Instruments, Station-to-Station Fixed Telephones, VHF Sets) fail completely."
+        },
+        {
+          "heading": "Authority to Proceed / प्रस्थान प्राधिकार",
+          "text": "The Loco Pilot is issued written authority Form T/C 602 (Authority to proceed during Total Interruption of Communication on Double Line). It includes Authority to pass the Last Stop Signal at 'ON' and Caution Order."
+        },
+        {
+          "heading": "Speed of First Train / पहली गाड़ी की गति",
+          "text": "The first train shall proceed at a restricted speed of not exceeding 25 KMPH when view ahead is clear during day, and 10 KMPH during night or foggy/thick/dusty weather when view is restricted."
+        },
+        {
+          "heading": "Speed of Subsequent Trains / बाद की गाड़ियों की गति",
+          "text": "Subsequent trains following the first train at the prescribed time interval (normally clear block section interval) shall run at normal booked speed, subject to observance of all permanent/temporary speed restrictions."
+        },
+        {
+          "heading": "Action on Obstruction / रुकावट होने पर कार्रवाई",
+          "text": "Whistle frequently. If stopped in section, protect train immediately in rear by placing detonators at 250m, 250m, and two detonators 10m apart at 45m from hazard/train rear."
+        },
+        {
+          "heading": "Arrival at Next Station / अगले स्टेशन पर आगमन",
+          "text": "Stop outside the first stop signal (Home Signal) and sound continuous whistle. Enter station only after being piloted on form T/510 or receiving proper signals."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "What do you mean by flickering and bobbing of a signal? State the procedure to pass such type of signal.",
+      "title_hi": "सिग्नल की फ्लिकरिंग (Flickering) एवं बॉबिंग (Bobbing) से आप क्या समझते हैं? इस प्रकार के सिग्नल को पार करने की विधि बतायें।",
+      "ref": "G&SR 3.74 / G&SR 3.77",
+      "points": [
+        {
+          "heading": "Definitions / परिभाषा",
+          "text": "Flickering: Rapid fluctuations in light intensity or erratic blinking of a signal aspect without establishing a steady aspect. Bobbing: Rapid, erratic shifting between two different aspects (e.g., fluctuating between Red and Yellow, or Yellow and Green)."
+        },
+        {
+          "heading": "Basic Safety Rule / मूल सुरक्षा नियम",
+          "text": "A flickering, bobbing, conflicting, or imperfectly exhibited signal must be treated as defective and exhibiting its most restrictive aspect (i.e., 'DANGER' / 'STOP')."
+        },
+        {
+          "heading": "Passing Procedure / पार करने की प्रक्रिया",
+          "text": "1. Bring the train to a complete stop before the signal. 2. Advise the Guard and contact the SM/Controller. 3. Do not pass the signal unless issued proper written authority (T/369(3b) or calling-on signal). 4. In Automatic territory, after waiting 1 min (day) / 2 min (night), proceed cautiously at max 15 KMPH (10 KMPH in fog) up to next signal."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "State the working procedure on D/L auto section if one line is obstructed but signals and communication are available (Single Line Working on Double Line).",
+      "title_hi": "दोहरी लाइन ऑटो सेक्शन में कार्य करने की विधि बतायें जब एक लाइन अवरुद्ध हो लेकिन सिग्नल एवं संचार व्यवस्था उपलब्ध हो (TSL Working)।",
+      "ref": "G&SR 9.12 / Appendix B (Auto Block Rules)",
+      "points": [
+        {
+          "heading": "Introduction of Temporary Single Line (TSL) Working",
+          "text": "When one line is obstructed on a double line section, TSL working is introduced on the un-obstructed line between the two boundary stations."
+        },
+        {
+          "heading": "Authority to Proceed / प्रस्थान प्राधिकार",
+          "text": "Right Direction: Fixed signals or T/D 912. Wrong Direction: Written authority Form T/D 912."
+        },
+        {
+          "heading": "Speed Restrictions / गति सीमा",
+          "text": "First train on wrong line: Max 25 KMPH. Subsequent trains on wrong line: Normal speed. Trains on right line: Normal speed."
+        },
+        {
+          "heading": "Passing Stop Signals / रिसेप्शन",
+          "text": "Admitted into the next station on Form T/509 or by piloting on T/510 at the first facing points."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "What are the items to be checked during GDR (Guard and Driver) checking?",
+      "title_hi": "गार्ड एवं ड्राइवर (GDR) चेकिंग के दौरान किन-किन मदों की जाँच की जाती है?",
+      "ref": "G&SR 4.31 / Joint Procedure Order (JPO) on GDR Check",
+      "points": [
+        {
+          "heading": "Brake Pipe Continuity & Pressure",
+          "text": "Loco BP: Min 5.0 kg/cm², Brake Van: 4.8 kg/cm² (4.7 kg/cm² for >56 wagons)."
+        },
+        {
+          "heading": "Couplings & Hoses",
+          "text": "CBC lock pin seated, anti-creep intact, air hose coupled."
+        },
+        {
+          "heading": "Hand Brakes",
+          "text": "All wagon handbrakes and brake van handbrake fully released."
+        },
+        {
+          "heading": "Piston Stroke & Cylinders",
+          "text": "Operative cylinders inspected, piston stroke within standard limits."
+        },
+        {
+          "heading": "Undergear",
+          "text": "No hanging pins, loose rods, or safety loop damages."
+        },
+        {
+          "heading": "Wagon Doors",
+          "text": "All doors closed and properly secured with pins."
+        },
+        {
+          "heading": "Joint Memo",
+          "text": "GDR memo prepared and signed jointly in triplicate."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "What will you do in the event of Train Parting? What are the causes of train parting?",
+      "title_hi": "ट्रेन पार्टिंग (गाड़ी के दो भागों में बंटने) के दौरान आप क्या करेंगे? ट्रेन पार्टिंग के मुख्य कारण क्या-क्या होते हैं?",
+      "ref": "G&SR 6.08 / Accident Manual",
+      "points": [
+        {
+          "heading": "Action by Loco Pilot",
+          "text": "Do not apply emergency brakes immediately; keep front portion moving, whistle code '— 0 — 0', switch ON Flasher Light."
+        },
+        {
+          "heading": "Action by Guard",
+          "text": "Apply brake van handbrakes gently to stop rear portion safely, protect rear as per G&SR 6.03."
+        },
+        {
+          "heading": "Clearing Section",
+          "text": "Re-couple if intact, or clear front portion to next station on Guard's written authority T/609."
+        },
+        {
+          "heading": "Causes",
+          "text": "Coupler/knuckle breakage, lock pin jump, severe draft gear failure, violent run-in/run-out, track dip."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Write the procedure for reception of a train on an obstructed line in a station.",
+      "title_hi": "स्टेशन की किसी अवरुद्ध लाइन (Obstructed Line) पर गाड़ी को प्रवेश कराने (रिसेप्शन) की विधि लिखें।",
+      "ref": "G&SR 5.09",
+      "points": [
+        {
+          "heading": "Route Clamping",
+          "text": "Points leading to the obstructed line must be properly set, clamped, and padlocked."
+        },
+        {
+          "heading": "Pre-requisite Stop",
+          "text": "Train brought to a complete stop at Home Signal."
+        },
+        {
+          "heading": "Reception Method",
+          "text": "Taken off Calling-on signal, OR on written authority Form T/509, OR by piloting with T/510."
+        },
+        {
+          "heading": "Speed & Stop",
+          "text": "Speed not to exceed 15 KMPH, train stopped at least 45 meters before the obstruction."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Write the procedure of working when Intermediate Block (IB) signal is at 'ON' and Telephone is working vs. Telephone is not working?",
+      "title_hi": "जब आईबी (IB) सिग्नल 'ON' (लाल) हो और टेलीफोन काम कर रहा हो अथवा टेलीफोन खराब हो, तो कार्यप्रणाली की विधि लिखें।",
+      "ref": "G&SR 3.75",
+      "points": [
+        {
+          "heading": "Initial Action",
+          "text": "Stop before the IB signal at 'ON'. Pick up post telephone."
+        },
+        {
+          "heading": "Telephone Working",
+          "text": "SM verifies line clear ahead, gives verbal permission with Private Number (PN), LP whistles 0—0 and runs at normal speed."
+        },
+        {
+          "heading": "Telephone Not Working",
+          "text": "Wait 5 minutes. If still ON and phone dead, whistle 0—0, proceed at max 15 KMPH (clear view) / 8 KMPH (night/fog) cautiously up to next station Home Signal."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "What is a Station? How is it classified and why each class is different from others?",
+      "title_hi": "स्टेशन क्या है? इसका वर्गीकरण कैसे किया गया है और प्रत्येक वर्ग एक-दूसरे से किस प्रकार भिन्न है?",
+      "ref": "G&SR 1.02 / Chapter III Station Classification",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A place on a railway line where traffic is dealt with or an authority to proceed is granted under the system of working."
+        },
+        {
+          "heading": "Class 'A'",
+          "text": "Line Clear not granted until line is clear 400m beyond Home / up to Starter."
+        },
+        {
+          "heading": "Class 'B'",
+          "text": "Line Clear can be granted before reception line is clear, provided Home line is clear (shunting permitted)."
+        },
+        {
+          "heading": "Class 'C'",
+          "text": "Block hut with no crossing/shunting, provided to split long block sections."
+        },
+        {
+          "heading": "Class 'D'",
+          "text": "Non-block passenger halt with no signals, worked by booking clerk."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Write the situations in which Flasher Light shall be switched on by Loco Pilot.",
+      "title_hi": "किन-किन परिस्थितियों में लोको पायलट द्वारा फ्लैशर लाइट (Flasher Light) को जलाया जाएगा?",
+      "ref": "G&SR 4.14 / 6.03 / Accident Manual",
+      "points": [
+        {
+          "heading": "Situations",
+          "text": "1. Train parting. 2. Derailment or accident fouling adjacent track. 3. Sudden unexpected drop in BP pressure. 4. Emergency stop in mid-section due to serious defect or track breach. 5. To warn approaching trains of an obstruction."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Write the duties of LP if they are experiencing jerk on run due to defect with track.",
+      "title_hi": "यदि रन (दौड़) में ट्रैक की खराबी के चलते जर्क (झटका) लगे तो चालक के क्या कर्तव्य होंगे?",
+      "ref": "G&SR 6.01 / Track Safety Instructions",
+      "points": [
+        {
+          "heading": "Duties",
+          "text": "1. Bring train to controlled stop without emergency braking. 2. Switch ON Flasher light. 3. Advise Guard via VHF/Walkie-talkie. 4. Inform SM and Section Controller via VHF/CUG with exact KM and pole number. 5. Inspect track and issue 'Bad Riding Memo' at next station."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "How to release the brake binding of N/Box wagon?",
+      "title_hi": "एन-बॉक्स (BOXN) वैगन में ब्रेक बाइंडिंग को किस तरह से रिलीज करेंगे?",
+      "ref": "Freight Maintenance Manual / Wagon Operating Instructions",
+      "points": [
+        {
+          "heading": "Steps",
+          "text": "1. Check and release wagon manual hand brake wheel. 2. Pull Quick Release Valve (QRV) wire on DV until air exhausts. 3. If stuck, isolate DV handle to horizontal and pull release wire again. 4. Check SAB barrel, rotate clockwise to retract brake shoes. 5. Tap jammed brake pins or shoes with hammer, confirm 10-15mm wheel tread clearance."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Write Short Notes on: (a) Goods Warning Board vs Passenger Warning Board, (b) Trap Siding, (c) Material Train, (d) Catch Siding & Slip Siding.",
+      "title_hi": "संक्षिप्त टिप्पणी लिखें: (a) गुड्स वार्निंग बोर्ड बनाम पैसेंजर वार्निंग बोर्ड, (b) ट्रैप साइडिंग, (c) मैटेरियल ट्रेन, (d) कैच साइडिंग एवं स्लिप साइडिंग।",
+      "ref": "G&SR Chapter III / Chapter IV / SEM",
+      "points": [
+        {
+          "heading": "Short Notes",
+          "text": "• Goods Warning Board (1400m before FSS) vs Passenger Warning Board (1000m before FSS). • Trap Siding: Isolates sidings from main line to prevent accidental roll-out. • Material Train: Departmental engineering work train operating under T/462 or T/A 602. • Catch Siding (protects station from block section on falling gradient > 1 in 80) vs Slip Siding (protects block section from yard on falling gradient > 1 in 100)."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Technical Section: Conventional Electric Locomotive Relays, Switches & Operation",
+      "title_hi": "तकनीकी खंड: कन्वेंशनल इलेक्ट्रिक लोकोमोटिव रिले, स्विच एवं संचालन (HRAVT, QRSI, Q30, Q44, DJ, Panto)",
+      "ref": "AC Electric Locomotive Maintenance Manual / Conventional WAG-5/WAG-7 Troubleshooting",
+      "points": [
+        {
+          "heading": "Key Ratings & Checks",
+          "text": "• HRAVT: Cab ventilation/heater switch (positions 0, 1, 2). • QRSI-1/2: Silicon rectifier over-current protection relays. • Q30/Q44: Auxiliary motor failure indication and DJ closing time-lag relays. • Continuous Current: 750 Amperes continuous rating for WAG-5HA/WAG-7. • Panto Raising: Verify RS pressure min 6.5 kg/cm², battery voltage > 100V, IG-38 unlocked, ZPT position. • Transformer Oil: Level must be visible between +15°C and +20°C marks."
+        }
+      ]
+    }
+  ]
+}
