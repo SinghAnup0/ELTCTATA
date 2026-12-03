@@ -1,0 +1,6264 @@
+{
+  "title": "SWR OBJECTIVE MASTER QUESTION BANK",
+  "total": 447,
+  "questions": [
+    {
+      "id": 1,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 1,
+      "q": "Direction of Traffic establish through panel in -",
+      "options": [
+        "S/L absolute system",
+        "D/L auto section",
+        "S/L Auto Section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "S/L Auto Section"
+    },
+    {
+      "id": 2,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 2,
+      "q": "Running train means -",
+      "options": [
+        "running through pass station",
+        "Started but not reach destination",
+        "Running in absolute block system"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Started but not reach destination"
+    },
+    {
+      "id": 3,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 3,
+      "q": "How many types of interlocking?",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "4"
+    },
+    {
+      "id": 4,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 4,
+      "q": "Mixed trains comes under -",
+      "options": [
+        "Passenger train",
+        "goods train",
+        "material train"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Passenger train"
+    },
+    {
+      "id": 5,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 5,
+      "q": "Block forward means dispatch a message to a station that block section is occupied or is to be occupied.",
+      "options": [
+        "S/L in advance",
+        "D/L in rear",
+        "D/L in Advance"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "D/L in Advance"
+    },
+    {
+      "id": 6,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 6,
+      "q": "Adequate distance in 'C' class station beyond 1st stop signal will be",
+      "options": [
+        "400 M",
+        "120M",
+        "180M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "400 M"
+    },
+    {
+      "id": 7,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 7,
+      "q": "Stations are in Auto section are classified as station",
+      "options": [
+        "'A' class",
+        "Special class",
+        "'D' class"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Special class"
+    },
+    {
+      "id": 8,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 8,
+      "q": "BSLB may be provided in which system of working is?",
+      "options": [
+        "D/L Absolute Block System",
+        "D/L auto System",
+        "S/L Absolute block System"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "D/L Absolute Block System"
+    },
+    {
+      "id": 9,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 9,
+      "q": "'D' Class station may be pre-warned by-",
+      "options": [
+        "Goods warning board",
+        "Passenger warning board",
+        "PH Board"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "PH Board"
+    },
+    {
+      "id": 10,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 10,
+      "q": "Railway employee should not consume alcohol within hrs. of his ON duty.",
+      "options": [
+        "8",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "8"
+    },
+    {
+      "id": 11,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 11,
+      "q": "If previous LP experience wheel slipping, then speed of subsequent train should not exceed KMPH on that KM No.",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15"
+    },
+    {
+      "id": 12,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 12,
+      "q": "If wheel burnt rail having a length of 50mm or more then speed of the train over the affected area -",
+      "options": [
+        "10 KMPH",
+        "0 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "0 KMPH"
+    },
+    {
+      "id": 13,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 13,
+      "q": "If bad riding experienced in Auto section LP should stop the train -",
+      "options": [
+        "Immediately",
+        "Without clearing fouling mark",
+        "Without clearing block section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Without clearing block section"
+    },
+    {
+      "id": 14,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 14,
+      "q": "In TAST signalling which signal aspect may not be provided -",
+      "options": [
+        "Proceed",
+        "Danger",
+        "Attention"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Attention"
+    },
+    {
+      "id": 15,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 15,
+      "q": "If a train caught in heavy storm then Loco Pilot should -",
+      "options": [
+        "Stop the train and lower panto",
+        "Stop the train",
+        "Proceed very cautiously"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop the train and lower panto"
+    },
+    {
+      "id": 16,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 16,
+      "q": "'A' class station is provided in signalling system -",
+      "options": [
+        "TAST",
+        "MAST",
+        "MOMA"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "TAST"
+    },
+    {
+      "id": 17,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 17,
+      "q": "Station section is provided in ---- Class station",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "B"
+    },
+    {
+      "id": 18,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 18,
+      "q": "Indian Railway act implemented in the year",
+      "options": [
+        "1986",
+        "1991",
+        "1989"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "1989"
+    },
+    {
+      "id": 19,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 19,
+      "q": "Who has the power to give working instruction on behalf of DRM?",
+      "options": [
+        "Sr.DOM",
+        "Sr DEE(OP)",
+        "Sr DEE(TRD)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Sr.DOM"
+    },
+    {
+      "id": 20,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 20,
+      "q": "Station section commence in 'B' class D/L TAST from -",
+      "options": [
+        "Home",
+        "Outer",
+        "starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home"
+    },
+    {
+      "id": 21,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 21,
+      "q": "Breathalyzer test should be done in -",
+      "options": [
+        "Passive mode",
+        "Active mode",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 22,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 22,
+      "q": "Subsequent train Loco Pilot can pass at a speed not exceeding --- KMPH in case bad riding reported by previous Loco Pilot -",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "10"
+    },
+    {
+      "id": 23,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 23,
+      "q": "In Indian Railway 'Night' means -",
+      "options": [
+        "18.00-06.00 Hrs.",
+        "22.00-06.00 Hrs.",
+        "Sunset to sunrise"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Sunset to sunrise"
+    },
+    {
+      "id": 24,
+      "chapter": "CHAPTER I & II",
+      "ch_q": 24,
+      "q": "Intermediate block post is classified as class station.",
+      "options": [
+        "'A'",
+        "Non block",
+        "'C'"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "'C'"
+    },
+    {
+      "id": 25,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 1,
+      "q": "Kinds of signals used in railway for the purpose of train movements are -",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "4"
+    },
+    {
+      "id": 26,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 2,
+      "q": "Fixed signals are of ---- types",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "2"
+    },
+    {
+      "id": 27,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 3,
+      "q": "Flare fusee signal is eliminated in the railway, the statement is -",
+      "options": [
+        "True",
+        "false",
+        "can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "True"
+    },
+    {
+      "id": 28,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 4,
+      "q": "In place of flare fusee, a warning signal is used, the statement is -",
+      "options": [
+        "True",
+        "false",
+        "can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "True"
+    },
+    {
+      "id": 29,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 5,
+      "q": "Fixed signal shall not be brought into use and they have been approved by -",
+      "options": [
+        "CSO",
+        "CSTE",
+        "CRS"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "CRS"
+    },
+    {
+      "id": 30,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 6,
+      "q": "Home signal can be -",
+      "options": [
+        "First stop signal",
+        "Last stop signal",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 31,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 7,
+      "q": "Outermost signal of the 'B' class station is distant signal, the statement is -",
+      "options": [
+        "True",
+        "False",
+        "can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "True"
+    },
+    {
+      "id": 32,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 8,
+      "q": "Use of night signals by day in which conditions i.e., in tunnels and in thick foggy tempestuous weather impairing visibility, the statement is -",
+      "options": [
+        "True",
+        "False",
+        "can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "True"
+    },
+    {
+      "id": 33,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 9,
+      "q": "Conditions in which night signals may use during day time?",
+      "options": [
+        "In tunnels",
+        "In thick foggy weather",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 34,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 10,
+      "q": "Generally fixed signals are placed in side.",
+      "options": [
+        "Left",
+        "Right",
+        "Any side"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Left"
+    },
+    {
+      "id": 35,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 11,
+      "q": "The aspects of a semaphore signal shall be displayed by the position of the arm by day and by a light or lights by night, the statement is -",
+      "options": [
+        "False",
+        "True",
+        "can't say"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "True"
+    },
+    {
+      "id": 36,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 12,
+      "q": "The aspect of a colour light signals shows by day is changes at night statement is -",
+      "options": [
+        "False",
+        "True",
+        "can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "False"
+    },
+    {
+      "id": 37,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 13,
+      "q": "The aspect of a colour light signal is double yellow means that",
+      "options": [
+        "Proceed with caution",
+        "Proceed with MPS",
+        "Proceed and be prepared to pass the next signal at a restricted speed"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Proceed and be prepared to pass the next signal at a restricted speed"
+    },
+    {
+      "id": 38,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 14,
+      "q": "Colour light signals in auto block territory shall be aspects only",
+      "options": [
+        "3 & 4",
+        "2",
+        "2&3"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "3 & 4"
+    },
+    {
+      "id": 39,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 15,
+      "q": "If there is no light in distance signal, then LP of the train",
+      "options": [
+        "No need to stop",
+        "Must to stop",
+        "According to LP's judgement"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "No need to stop"
+    },
+    {
+      "id": 40,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 16,
+      "q": "Kinds of fixed stop signal in auto block territories -",
+      "options": [
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 41,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 17,
+      "q": "The minimum equipment of signal at 'B' class station in S/L MAST",
+      "options": [
+        "Distant, Home, Starter",
+        "Dist., Home",
+        "Outer, Home, Starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Distant, Home, Starter"
+    },
+    {
+      "id": 42,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 18,
+      "q": "The adequate distance beyond home signal is -",
+      "options": [
+        "Signal overlap",
+        "Catch Siding",
+        "Block overlap"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Signal overlap"
+    },
+    {
+      "id": 43,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 19,
+      "q": "The adequate distance beyond Starter signal is -",
+      "options": [
+        "Signal overlap",
+        "Block overlap",
+        "Trap point"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Signal overlap"
+    },
+    {
+      "id": 44,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 20,
+      "q": "Block overlap is kept for",
+      "options": [
+        "Taking of the Home signal",
+        "Taking of the last stop signal",
+        "Granting line clear for a train"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Granting line clear for a train"
+    },
+    {
+      "id": 45,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 21,
+      "q": "Signal overlap is kept for",
+      "options": [
+        "Granting line clear for a train",
+        "Taking of the Home signal for direct reception of trains",
+        "Taking of the last stop signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Taking of the Home signal for direct reception of trains"
+    },
+    {
+      "id": 46,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 22,
+      "q": "Block overlap in MOMA signalling territory is",
+      "options": [
+        "180M",
+        "400M",
+        "120M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "180M"
+    },
+    {
+      "id": 47,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 23,
+      "q": "Calling ON signal is a",
+      "options": [
+        "Permissible signal",
+        "Subsidiary signal",
+        "Stop signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Subsidiary signal"
+    },
+    {
+      "id": 48,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 24,
+      "q": "Catch siding protects",
+      "options": [
+        "Station Section",
+        "Block section",
+        "Station limit"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Station Section"
+    },
+    {
+      "id": 49,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 25,
+      "q": "Trap siding protects",
+      "options": [
+        "Station section",
+        "Block section",
+        "Running line"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Running line"
+    },
+    {
+      "id": 50,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 26,
+      "q": "Catch siding point interlocked with",
+      "options": [
+        "Starter",
+        "Advance Starter",
+        "Home"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Home"
+    },
+    {
+      "id": 51,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 27,
+      "q": "Hump signal for go back is",
+      "options": [
+        "Flashing Red",
+        "Red",
+        "Green"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Flashing Red"
+    },
+    {
+      "id": 52,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 28,
+      "q": "If A marker is not glowing on gate signal in auto section, it indicates",
+      "options": [
+        "Gate is closed",
+        "Gate is Open",
+        "Gate is open & section may be occupied"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Gate is open & section may be occupied"
+    },
+    {
+      "id": 53,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 29,
+      "q": "Last stop signal in a C-Class station in MOMA double line section is",
+      "options": [
+        "Home",
+        "Advance starter",
+        "Starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home"
+    },
+    {
+      "id": 54,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 30,
+      "q": "The OFF position of calling-on Signal is",
+      "options": [
+        "Yellow",
+        "Miniature Yellow",
+        "No light"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Miniature Yellow"
+    },
+    {
+      "id": 55,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 31,
+      "q": "The normal aspect of automatic stop signal is -",
+      "options": [
+        "Proceed",
+        "Proceed with caution",
+        "Danger"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Proceed"
+    },
+    {
+      "id": 56,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 32,
+      "q": "When a signal is not visible during the whole time approaching towards it, there may be provision of ---",
+      "options": [
+        "Repeating",
+        "Warning",
+        "Co-acting"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Co-acting"
+    },
+    {
+      "id": 57,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 33,
+      "q": "In case of Passenger/Suburban train where stoppage of the train at a station is one minute or less starter signal may be taken off -",
+      "options": [
+        "Before the train has come to a stop",
+        "After the train has stopped",
+        "Any time"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Before the train has come to a stop"
+    },
+    {
+      "id": 58,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 34,
+      "q": "Reception & despatch of a train in non interlocked facing points manning & exhibition of hand signal should be",
+      "options": [
+        "Any where",
+        "Outer most facing point",
+        "first facing point"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Outer most facing point"
+    },
+    {
+      "id": 59,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 35,
+      "q": "Signal over lap in TAST is ---",
+      "options": [
+        "120M",
+        "150M",
+        "180 M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "180 M"
+    },
+    {
+      "id": 60,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 36,
+      "q": "Signal overlap in MAST is ---",
+      "options": [
+        "120 M",
+        "150M",
+        "180M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "120 M"
+    },
+    {
+      "id": 61,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 37,
+      "q": "Sand hump is substitute of -----",
+      "options": [
+        "Block overlap",
+        "Signal overlap",
+        "Trap point"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Signal overlap"
+    },
+    {
+      "id": 62,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 38,
+      "q": "Passenger train receiving on Goods line, Loco Pilot should ensure",
+      "options": [
+        "Caution order issued from rear station",
+        "Written memo from the effected station",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 63,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 39,
+      "q": "Passenger train receiving on Goods line speed is ----- Kmph",
+      "options": [
+        "08",
+        "10",
+        "15"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15"
+    },
+    {
+      "id": 64,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 40,
+      "q": "Block instrument is interlocked with",
+      "options": [
+        "Advance Starter",
+        "Starter other than last stop signal",
+        "Non of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Advance Starter"
+    },
+    {
+      "id": 65,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 41,
+      "q": "The signal shall not be taken off for shunting",
+      "options": [
+        "Common starter",
+        "Routing home",
+        "Last stop signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Last stop signal"
+    },
+    {
+      "id": 66,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 42,
+      "q": "White light waved violently shall be used as -----",
+      "options": [
+        "Danger",
+        "Caution",
+        "Proceed"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Danger"
+    },
+    {
+      "id": 67,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 43,
+      "q": "Red & green flag should be in & hand respectively.",
+      "options": [
+        "Left, Right",
+        "Right, left",
+        "Any"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Left, Right"
+    },
+    {
+      "id": 68,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 44,
+      "q": "During shunting starter may be taken off where ------ signal is provided.",
+      "options": [
+        "Advance starter",
+        "Home",
+        "Outer"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Advance starter"
+    },
+    {
+      "id": 69,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 45,
+      "q": "Last stop signal may not be",
+      "options": [
+        "Home",
+        "Starter",
+        "Outer"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Outer"
+    },
+    {
+      "id": 70,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 46,
+      "q": "Advance authority to pass IBS at ON is -----",
+      "options": [
+        "T/369 (3b)",
+        "T/369 (1)",
+        "T/369 (3b)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/369 (1)"
+    },
+    {
+      "id": 71,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 47,
+      "q": "IBS shall be on -",
+      "options": [
+        "S/L only",
+        "D/L only",
+        "Both"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "D/L only"
+    },
+    {
+      "id": 72,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 48,
+      "q": "By waving a green light vertically Up and Down indicates ----",
+      "options": [
+        "Move away from the person signalling",
+        "Move towards the person signalling",
+        "Proceed"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Move towards the person signalling"
+    },
+    {
+      "id": 73,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 49,
+      "q": "A green light held above the head & moved by twisting the wrist indicates --",
+      "options": [
+        "Proceed slowly",
+        "Proceed cautiously",
+        "Move slowly for coupling"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Move slowly for coupling"
+    },
+    {
+      "id": 74,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 50,
+      "q": "Banner flag is a ----- signal",
+      "options": [
+        "Temporary fix danger",
+        "Fixed danger",
+        "Temporary fix permissible"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Temporary fix danger"
+    },
+    {
+      "id": 75,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 51,
+      "q": "Minimum distance between two detonators is ----- meters",
+      "options": [
+        "10",
+        "45",
+        "600"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "10"
+    },
+    {
+      "id": 76,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 52,
+      "q": "Fog signal post is dispense with in ---",
+      "options": [
+        "Single line section",
+        "Double line section",
+        "Auto Signal Section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Auto Signal Section"
+    },
+    {
+      "id": 77,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 53,
+      "q": "Points for a departure Train may be change.",
+      "options": [
+        "After informing LP",
+        "Before informing LP",
+        "Before informing LP&Gd"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "After informing LP"
+    },
+    {
+      "id": 78,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 54,
+      "q": "Normal aspect of a fixed signal except Auto Signal is -",
+      "options": [
+        "yellow",
+        "Danger",
+        "Green"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Danger"
+    },
+    {
+      "id": 79,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 55,
+      "q": "Normal aspect of a Auto signal where no manual stop signal ahead is -",
+      "options": [
+        "Yellow",
+        "danger",
+        "Green"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Green"
+    },
+    {
+      "id": 80,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 56,
+      "q": "Normal aspect of an Auto Signal when a manual signal ahead is -",
+      "options": [
+        "One yellow",
+        "Double yellow",
+        "Green"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "One yellow"
+    },
+    {
+      "id": 81,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 57,
+      "q": "On D/L Train Can be received after stopping at out side if-",
+      "options": [
+        "Line is clear up to signal overlap",
+        "Line is clear up to starter",
+        "Up to trailing point"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Line is clear up to signal overlap"
+    },
+    {
+      "id": 82,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 58,
+      "q": "If Departure signal for suburban Passenger train taken OFF before arrival then LP will -",
+      "options": [
+        "Stop as per WTT",
+        "Not stop the train",
+        "Stop as per Gd's advise"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop as per WTT"
+    },
+    {
+      "id": 83,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 59,
+      "q": "Speed over non interlock facing point is not more than-",
+      "options": [
+        "30 KMPH",
+        "15 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15 KMPH"
+    },
+    {
+      "id": 84,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 60,
+      "q": "Minimum equipment of B-class station in MLQ",
+      "options": [
+        "Distant, Home & Starter",
+        "Distant & Home",
+        "Distant, Home, Warner below Main Home & Starter"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Distant, Home, Warner below Main Home & Starter"
+    },
+    {
+      "id": 85,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 61,
+      "q": "Minimum equipment of signals are provided in B-class double line MOMA",
+      "options": [
+        "Distant, Home & Starter",
+        "Distant & Home",
+        "Warner, Home & Starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Distant, Home & Starter"
+    },
+    {
+      "id": 86,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 62,
+      "q": "Minimum Equipment of signals of a C-Class station in MOMA is",
+      "options": [
+        "Home & Starter",
+        "Distant & Home",
+        "Distant, Home & Starter"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Distant & Home"
+    },
+    {
+      "id": 87,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 63,
+      "q": "Minimum equipment of signal in B-Class station in TAST D/L",
+      "options": [
+        "Distant & Home",
+        "Outer & Home",
+        "Outer, Home & Starter"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Outer, Home & Starter"
+    },
+    {
+      "id": 88,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 64,
+      "q": "Minimum equipment of signal in B-Class station in TAST S/L",
+      "options": [
+        "Distant & Home",
+        "Outer & Home",
+        "Outer, Home & Starter"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Outer, Home & Starter"
+    },
+    {
+      "id": 89,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 65,
+      "q": "Point Indicator is having aspect",
+      "options": [
+        "Red & Green",
+        "Red & White",
+        "Green & White"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Green & White"
+    },
+    {
+      "id": 90,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 66,
+      "q": "Position of trap point is indicated by",
+      "options": [
+        "Trap Indicator",
+        "Point Indicator",
+        "None"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Trap Indicator"
+    },
+    {
+      "id": 91,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 67,
+      "q": "PWI staff should place detonator before caution indicator board in case of foggy weather at a distance of",
+      "options": [
+        "275M",
+        "600M",
+        "270M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "270M"
+    },
+    {
+      "id": 92,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 68,
+      "q": "Route indicators are types",
+      "options": [
+        "03",
+        "02",
+        "04"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "03"
+    },
+    {
+      "id": 93,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 69,
+      "q": "Routing signal is a",
+      "options": [
+        "Departure stop signal",
+        "Approaching stop signal",
+        "Shunt signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Approaching stop signal"
+    },
+    {
+      "id": 94,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 70,
+      "q": "Semi-automatic gate signal is provided",
+      "options": [
+        "GSA marker",
+        "SA marker",
+        "G marker and illuminated A marker"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "G marker and illuminated A marker"
+    },
+    {
+      "id": 95,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 71,
+      "q": "Subsidiary Signals are types",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "4"
+    },
+    {
+      "id": 96,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 72,
+      "q": "The minimum visibility distance of Main line starter signal is",
+      "options": [
+        "200M",
+        "300M",
+        "400M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "400M"
+    },
+    {
+      "id": 97,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 73,
+      "q": "The minimum visibility distance of Home Signal in TAST",
+      "options": [
+        "200M",
+        "300M",
+        "400M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "400M"
+    },
+    {
+      "id": 98,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 74,
+      "q": "The minimum visibility distance of LOOP line starter Signal in TAST",
+      "options": [
+        "200M",
+        "300M",
+        "400M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "200M"
+    },
+    {
+      "id": 99,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 75,
+      "q": "The OFF position of Calling On signal is",
+      "options": [
+        "No Light",
+        "Miniature Yellow",
+        "Yellow"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Miniature Yellow"
+    },
+    {
+      "id": 100,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 76,
+      "q": "The ON position of position light type shunt signal on a post itself is",
+      "options": [
+        "Horizontally two white light",
+        "No Light",
+        "Diagonally two white light"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "No Light"
+    },
+    {
+      "id": 101,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 77,
+      "q": "What is departure stop signal?",
+      "options": [
+        "Distant & Inner Distance",
+        "Starter and Advance Starter",
+        "Outer, Routing & Home"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Starter and Advance Starter"
+    },
+    {
+      "id": 102,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 78,
+      "q": "What is the hand signal showing by a day normally?",
+      "options": [
+        "Flag",
+        "Light",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Flag"
+    },
+    {
+      "id": 103,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 79,
+      "q": "What is the hand signal showing by night?",
+      "options": [
+        "Flag",
+        "Light",
+        "Both"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Light"
+    },
+    {
+      "id": 104,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 80,
+      "q": "When hands shall be used as hand signals.",
+      "options": [
+        "In emergencies only when flags are not available.",
+        "When flag is available.",
+        "In both the cases."
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "In emergencies only when flags are not available."
+    },
+    {
+      "id": 105,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 81,
+      "q": "How a stop dead indication is given by day?",
+      "options": [
+        "By showing a red flag",
+        "By raising both arms with hands above the head.",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 106,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 82,
+      "q": "How a stop dead indication is given by night?",
+      "options": [
+        "By showing a red light",
+        "By violently waving a white light horizontally across the body of the person showing.",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 107,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 83,
+      "q": "How a proceed hand indication is given by day?",
+      "options": [
+        "By holding a green flag",
+        "By holding one arm steadily",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 108,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 84,
+      "q": "How a proceed hand indication in given by night?",
+      "options": [
+        "By holding a green light steadily",
+        "By waving a green light across the body",
+        "By showing a green light above the head"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "By holding a green light steadily"
+    },
+    {
+      "id": 109,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 85,
+      "q": "How a proceed with caution hand signal is given by day?",
+      "options": [
+        "By waving a green flag vertically up down",
+        "By waving one arm similarly as the flag",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 110,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 86,
+      "q": "How a proceed with caution hand signal is given by night?",
+      "options": [
+        "By holding green light steadily",
+        "By waving a green light vertically up and down.",
+        "Any one of the above"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "By waving a green light vertically up and down."
+    },
+    {
+      "id": 111,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 87,
+      "q": "During foggy or tempestuous weather imparting visibility where to place detonators for indicating the Loco Pilot of an approaching train.",
+      "options": [
+        "From the 1st stop signal",
+        "From outer most signal",
+        "Non of the above"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "From the 1st stop signal"
+    },
+    {
+      "id": 112,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 88,
+      "q": "Where fog signal post will be erected?",
+      "options": [
+        "270m. from Home signal",
+        "270m. from outer most signal",
+        "270m. in rear of 1st stop signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "270m. in rear of 1st stop signal"
+    },
+    {
+      "id": 113,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 89,
+      "q": "What is the general protection in case of obstruction?",
+      "options": [
+        "250M-250M-10M-45M",
+        "90M-90M-10M-45M",
+        "600M-600M-10M-10M-45M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "600M-600M-10M-10M-45M"
+    },
+    {
+      "id": 114,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 90,
+      "q": "After protection before restart, the intermediate detonator will be picked up. Which is known as the intermediate detonator",
+      "options": [
+        "1st one",
+        "2nd one",
+        "3rd one"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "1st one"
+    },
+    {
+      "id": 115,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 91,
+      "q": "What is the safety radius of a detonator?",
+      "options": [
+        "45M",
+        "50M",
+        "90M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "45M"
+    },
+    {
+      "id": 116,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 92,
+      "q": "What is the life span of detonators?",
+      "options": [
+        "5 years from the year of manufacture",
+        "7 years from the year of manufacture",
+        "8 years from the year of manufacture"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "5 years from the year of manufacture"
+    },
+    {
+      "id": 117,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 93,
+      "q": "What will be the authority to pass starter signal which is defective for automatic signalling section.",
+      "options": [
+        "T/D 912",
+        "T 512",
+        "T/A 912"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/A 912"
+    },
+    {
+      "id": 118,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 94,
+      "q": "What is Warning Signal?",
+      "options": [
+        "Red flashing hand signal lamp at night",
+        "A red flag during day",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Red flashing hand signal lamp at night"
+    },
+    {
+      "id": 119,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 95,
+      "q": "If a stop signal is defective in OFF position at what distant detonator will be placed?",
+      "options": [
+        "At a distance of 90M outside the said stop signal",
+        "At a distance of 180M outside the stop signal",
+        "At a distance of 45M outside the stop signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "At a distance of 180M outside the stop signal"
+    },
+    {
+      "id": 120,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 96,
+      "q": "What are the stop signals which are defective in OFF positions need not require for placing of detonators from the defective signal post?",
+      "options": [
+        "Starter",
+        "Advance starter",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 121,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 97,
+      "q": "What authority will be issued for a departure signal, when the departure signal is defective?",
+      "options": [
+        "T-511",
+        "T369(3b)",
+        "T369(1)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T369(3b)"
+    },
+    {
+      "id": 122,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 98,
+      "q": "Authority to pass Starter signal which is defective in Auto signalling section is?",
+      "options": [
+        "T/A-912",
+        "T-511",
+        "T369(3b)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/A-912"
+    },
+    {
+      "id": 123,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 99,
+      "q": "A signal in ----- position indicate the correct setting of point in which it refers.",
+      "options": [
+        "ON",
+        "OFF",
+        "Any"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "OFF"
+    },
+    {
+      "id": 124,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 100,
+      "q": "In case of home signal became defective in 'OFF' position, detonator shall be placed at a distance of ---- mts.",
+      "options": [
+        "90",
+        "180",
+        "270"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "180"
+    },
+    {
+      "id": 125,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 101,
+      "q": "In case of starter became defective in 'OFF' position, detonator shall be placed at a distance mts. from it.",
+      "options": [
+        "90",
+        "180",
+        "None of the above"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "None of the above"
+    },
+    {
+      "id": 126,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 102,
+      "q": "When all signal of a station becomes no light at ON, authority will be",
+      "options": [
+        "T/A 409",
+        "T-509",
+        "T369(1)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/A 409"
+    },
+    {
+      "id": 127,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 103,
+      "q": "To pass home signal at ON, authority will be from the same station -",
+      "options": [
+        "T-509",
+        "TA-602",
+        "T 369 (3b)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T 369 (3b)"
+    },
+    {
+      "id": 128,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 104,
+      "q": "In case of home signal became defective in 'ON' the station in rear will issue -- authority -",
+      "options": [
+        "T-409",
+        "T369(1)",
+        "T369(3b)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T369(3b)"
+    },
+    {
+      "id": 129,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 105,
+      "q": "In case of home signal became defective in 'ON' in auto section, the SM in rear will issue --",
+      "options": [
+        "T369(3b)",
+        "T-509",
+        "T369(1)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T369(1)"
+    },
+    {
+      "id": 130,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 106,
+      "q": "To pass home signal at ON, LP will take --- number over signal post telephone.",
+      "options": [
+        "Private",
+        "I.D",
+        "None of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Private"
+    },
+    {
+      "id": 131,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 107,
+      "q": "In case of distant signal became defective in 'OFF' position, LP will get authority ----",
+      "options": [
+        "T409",
+        "TA602",
+        "None of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T409"
+    },
+    {
+      "id": 132,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 108,
+      "q": "The Identification of gate signal in absolute section is -",
+      "options": [
+        "Black 'G' on white circular disc",
+        "Black 'G' on yellow circular disc",
+        "Yellow 'G' on Black circular disc"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Black 'G' on white circular disc"
+    },
+    {
+      "id": 133,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 109,
+      "q": "If a signal post is showing more than one aspect then, it is treated as-",
+      "options": [
+        "Conflicting signal",
+        "Right signal",
+        "None of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Conflicting signal"
+    },
+    {
+      "id": 134,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 110,
+      "q": "If a signal is flickering/bobbing, the LP will observe the steady aspect of--- seconds after stopping the train.",
+      "options": [
+        "90",
+        "60",
+        "120"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "60"
+    },
+    {
+      "id": 135,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 111,
+      "q": "When IB signal at 'ON' and if telephone not working LP shall stop the train for ---",
+      "options": [
+        "05min",
+        "10min",
+        "15min"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "05min"
+    },
+    {
+      "id": 136,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 112,
+      "q": "On passing 'IB' signal at ON with proper authority speed limit should be",
+      "options": [
+        "15/08Kmph",
+        "15/10Kmph",
+        "Normal speed"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal speed"
+    },
+    {
+      "id": 137,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 113,
+      "q": "When Telephone is out of order, LP will pass IB signal at ON at a speed of KMPH",
+      "options": [
+        "15/08Kmph",
+        "15/10Kmph",
+        "Normal speed"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15/08Kmph"
+    },
+    {
+      "id": 138,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 114,
+      "q": "If Telephone is in working order, to pass IB at 'ON' LP will take---- from SM in rear",
+      "options": [
+        "Pvt No",
+        "ID No",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Pvt No"
+    },
+    {
+      "id": 139,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 115,
+      "q": "Whistle code for call guard to come to engine is -",
+      "options": [
+        "00",
+        "0 - 0",
+        "- 0 0"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "- 0 0"
+    },
+    {
+      "id": 140,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 116,
+      "q": "Before backing a train fouling backing limit board LP will take the permission of --",
+      "options": [
+        "Written permission of guard",
+        "Verbal order of guard",
+        "Private No. from SM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Written permission of guard"
+    },
+    {
+      "id": 141,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 117,
+      "q": "After clamping a defective point the speed shall be restricted to Kmph",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15 KMPH"
+    },
+    {
+      "id": 142,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 118,
+      "q": "The LP shall whistle--- when his engine explodes detonators",
+      "options": [
+        "Intermittently",
+        "Long continuous",
+        "Short"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Intermittently"
+    },
+    {
+      "id": 143,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 119,
+      "q": "After bursting detonators, LP may proceed cautiously upto ---- Km if no one showing warning signal.",
+      "options": [
+        "1",
+        "1.5",
+        "2"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "1.5"
+    },
+    {
+      "id": 144,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 120,
+      "q": "After noticing warning signal LP shall ----",
+      "options": [
+        "Stop",
+        "Control his train",
+        "None of the above"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop"
+    },
+    {
+      "id": 145,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 121,
+      "q": "LP shall operate minimum no. of... trips initially for learning the road over which he has to work.",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 146,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 122,
+      "q": "If a LP has not operated on a section for more than 3 months and less than five months, he shall given -- trip for road learning.",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "One"
+    },
+    {
+      "id": 147,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 123,
+      "q": "If a LP has not operated more than 3 years on a section he shall given ---- trips for LR",
+      "options": [
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 148,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 124,
+      "q": "If a LP has not operated more than 3 months and less than 6 months for a siding, he shall given ---- trip for LR.",
+      "options": [
+        "One",
+        "Two",
+        "None of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "One"
+    },
+    {
+      "id": 149,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 125,
+      "q": "LP required training to work on automatic block system shall be imparted one day intensive course once in every ---",
+      "options": [
+        "One year",
+        "Three month",
+        "Six month"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Six month"
+    },
+    {
+      "id": 150,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 126,
+      "q": "During thick foggy weather speed of train should not more than KMPH in absolute block section.",
+      "options": [
+        "30",
+        "60",
+        "15"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "60"
+    },
+    {
+      "id": 151,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 127,
+      "q": "During thick foggy weather while passing auto stop signal at double yellow, speed of the train should not be more than ----KMPH",
+      "options": [
+        "30",
+        "60",
+        "Normal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "30"
+    },
+    {
+      "id": 152,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 128,
+      "q": "During thick foggy weather while passing auto stop signal at yellow, the speed of the train shall ----",
+      "options": [
+        "Not exceeding 15/10 Kmph",
+        "Not exceeding 10 Kmph",
+        "Very cautiously to stop at next stop signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Very cautiously to stop at next stop signal"
+    },
+    {
+      "id": 153,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 129,
+      "q": "If LP finds, the Calling On Signal is taken OFF while approaching then he shall ---",
+      "options": [
+        "Stop the train and then proceed very cautiously",
+        "Proceed with normal speed",
+        "Stop the train and inform to SM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop the train and then proceed very cautiously"
+    },
+    {
+      "id": 154,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 130,
+      "q": "In case of D/H diesel & electric locomotive ---- shall be placed in front.",
+      "options": [
+        "Electric loco",
+        "Diesel loco",
+        "Any loco"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Diesel loco"
+    },
+    {
+      "id": 155,
+      "chapter": "CHAPTER III (Signals)",
+      "ch_q": 131,
+      "q": "During journey if LP finds any defective signal he shall report to --- on arrival at destination.",
+      "options": [
+        "SM on duty",
+        "SCR on duty",
+        "CC on duty"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "SM on duty"
+    },
+    {
+      "id": 156,
+      "chapter": "CHAPTER IV",
+      "ch_q": 1,
+      "q": "Standard time shall be transmitted daily to all the principal stations at ....",
+      "options": [
+        "14.00 hrs",
+        "15.00 hrs",
+        "16.00 hrs"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "16.00 hrs"
+    },
+    {
+      "id": 157,
+      "chapter": "CHAPTER IV",
+      "ch_q": 2,
+      "q": "Speed of trains on 1 in 8½ turn-out provided with curve switch is ----",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15 KMPH"
+    },
+    {
+      "id": 158,
+      "chapter": "CHAPTER IV",
+      "ch_q": 3,
+      "q": "A patrol or search light special with engine leading may run at ---",
+      "options": [
+        "20Kmph",
+        "40Kmph",
+        "Maximum permissible speed"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Maximum permissible speed"
+    },
+    {
+      "id": 159,
+      "chapter": "CHAPTER IV",
+      "ch_q": 4,
+      "q": "Other than engine crew, maximum authorized persons permitted to travel in the engine are...",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "5"
+    },
+    {
+      "id": 160,
+      "chapter": "CHAPTER IV",
+      "ch_q": 5,
+      "q": "Divisional caution order is--",
+      "options": [
+        "T 409",
+        "TA 409",
+        "TB 409"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T 409"
+    },
+    {
+      "id": 161,
+      "chapter": "CHAPTER IV",
+      "ch_q": 6,
+      "q": "Reminder caution order is---",
+      "options": [
+        "T 409",
+        "TA 409",
+        "TB 409"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "TB 409"
+    },
+    {
+      "id": 162,
+      "chapter": "CHAPTER IV",
+      "ch_q": 7,
+      "q": "NIL caution order is-",
+      "options": [
+        "T 409",
+        "TA 409",
+        "TB 409"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "TA 409"
+    },
+    {
+      "id": 163,
+      "chapter": "CHAPTER IV",
+      "ch_q": 8,
+      "q": "Whenever any new signal is erected or there is a change in the location or type of signal, caution order shall be issued for a period of ---",
+      "options": [
+        "7 days",
+        "10 days",
+        "90 days"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "90 days"
+    },
+    {
+      "id": 164,
+      "chapter": "CHAPTER IV",
+      "ch_q": 9,
+      "q": "A caution order shall have space enough for at least ---- speed restrictions",
+      "options": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "5"
+    },
+    {
+      "id": 165,
+      "chapter": "CHAPTER IV",
+      "ch_q": 10,
+      "q": "Record foils of the caution orders, shall be preserved for a period of months after issue.",
+      "options": [
+        "6",
+        "12",
+        "15"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "12"
+    },
+    {
+      "id": 166,
+      "chapter": "CHAPTER IV",
+      "ch_q": 11,
+      "q": "The speed of trains over 1 in 12 turnouts shall not exceed",
+      "options": [
+        "5 KMPH",
+        "10 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15 KMPH"
+    },
+    {
+      "id": 167,
+      "chapter": "CHAPTER IV",
+      "ch_q": 12,
+      "q": "In case of train pushing outside station with special instruction, speed will be -",
+      "options": [
+        "15 KMPH",
+        "25 KMPH",
+        "40 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25 KMPH"
+    },
+    {
+      "id": 168,
+      "chapter": "CHAPTER IV",
+      "ch_q": 13,
+      "q": "No passenger or mixed train shall be dispatched from a station before the ----time.",
+      "options": [
+        "Advertised",
+        "early departure",
+        "scheduled"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Advertised"
+    },
+    {
+      "id": 169,
+      "chapter": "CHAPTER IV",
+      "ch_q": 14,
+      "q": "The sanctioned sectional speed and permanent speed restrictions shall be shown in the ---",
+      "options": [
+        "Working Time Table",
+        "Public time table",
+        "Sheet timetable"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Working Time Table"
+    },
+    {
+      "id": 170,
+      "chapter": "CHAPTER IV",
+      "ch_q": 15,
+      "q": "A 'Search light' special with one or more vehicles in front of the engine may be permitted to run at a maximum speed of ----",
+      "options": [
+        "20Kmph",
+        "40Kmph",
+        "Maximum permissible speed"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "40Kmph"
+    },
+    {
+      "id": 171,
+      "chapter": "CHAPTER IV",
+      "ch_q": 16,
+      "q": "In case of Loco Pilot incapacitated, ALP may work the train up to next station at a speed not exceeding --",
+      "options": [
+        "15 KMPH",
+        "25 KMPH",
+        "40 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "40 KMPH"
+    },
+    {
+      "id": 172,
+      "chapter": "CHAPTER IV",
+      "ch_q": 17,
+      "q": "In case of speedometer becomes defective in en-route, the speed will be 10% less than the ---- speed",
+      "options": [
+        "Permissible",
+        "Booked",
+        "Max. permissible"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Booked"
+    },
+    {
+      "id": 173,
+      "chapter": "CHAPTER IV",
+      "ch_q": 18,
+      "q": "Leading cab becomes defective then the train can be worked from the rear cab with a speed of",
+      "options": [
+        "40 Kmph",
+        "25 Kmph",
+        "10 Kmph"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "40 Kmph"
+    },
+    {
+      "id": 174,
+      "chapter": "CHAPTER IV",
+      "ch_q": 19,
+      "q": "Maximum speed in case of defective head light of locomotive running in a section provided with reflective type of engineering fixed signal, during night, is",
+      "options": [
+        "20 KMPH",
+        "30 KMPH",
+        "40 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "40 KMPH"
+    },
+    {
+      "id": 175,
+      "chapter": "CHAPTER IV",
+      "ch_q": 20,
+      "q": "In case of ACP, persons rushed to the spot for necessary assistance are -",
+      "options": [
+        "Guard",
+        "ALP",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 176,
+      "chapter": "CHAPTER IV",
+      "ch_q": 21,
+      "q": "Each Loco Pilot provided with detonators.",
+      "options": [
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "12"
+    },
+    {
+      "id": 177,
+      "chapter": "CHAPTER IV",
+      "ch_q": 22,
+      "q": "Before attaching a engine to a coaching train, engine to be stopped before -",
+      "options": [
+        "10m",
+        "30m",
+        "20m"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "20m"
+    },
+    {
+      "id": 178,
+      "chapter": "CHAPTER IV",
+      "ch_q": 23,
+      "q": "A crane shall be placed vehicle from the engine while running-through-",
+      "options": [
+        "1",
+        "2",
+        "Any where"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "2"
+    },
+    {
+      "id": 179,
+      "chapter": "CHAPTER IV",
+      "ch_q": 24,
+      "q": "A derail Wagon shall run after it has been examined by -",
+      "options": [
+        "SSE",
+        "TXR staff",
+        "JE"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "TXR staff"
+    },
+    {
+      "id": 180,
+      "chapter": "CHAPTER IV",
+      "ch_q": 25,
+      "q": "If a vehicle became rerailed after derailment in section, it may brought to station at a lower speed after checking by...",
+      "options": [
+        "TXR staff",
+        "LP",
+        "LP&Gd"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "LP&Gd"
+    },
+    {
+      "id": 181,
+      "chapter": "CHAPTER IV",
+      "ch_q": 26,
+      "q": "If an axle box is found hot in block section, it may be brought to station at a lower speed after checking by-",
+      "options": [
+        "ALP",
+        "Gd",
+        "LP"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "LP"
+    },
+    {
+      "id": 182,
+      "chapter": "CHAPTER IV",
+      "ch_q": 27,
+      "q": "BPC is of --- type.",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 183,
+      "chapter": "CHAPTER IV",
+      "ch_q": 28,
+      "q": "When integrity of a train is disturbed by ---- four wheeler unit the BPC becomes invalid -",
+      "options": [
+        "11",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "4"
+    },
+    {
+      "id": 184,
+      "chapter": "CHAPTER IV",
+      "ch_q": 29,
+      "q": "At non-TXR point if train is stable for --- hrs. BPC will be invalid -",
+      "options": [
+        "More than 96 Hrs",
+        "96 Hrs",
+        "less than 96 Hrs"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "More than 96 Hrs"
+    },
+    {
+      "id": 185,
+      "chapter": "CHAPTER IV",
+      "ch_q": 30,
+      "q": "At TXR point if train is stable for hrs., BPC will be invalid",
+      "options": [
+        "25",
+        "6",
+        "24"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "24"
+    },
+    {
+      "id": 186,
+      "chapter": "CHAPTER IV",
+      "ch_q": 31,
+      "q": "During GDR check, LP will check the train from the side and Guard from side",
+      "options": [
+        "Off side, Station",
+        "Station, off side",
+        "Both in Stn side"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Off side, Station"
+    },
+    {
+      "id": 187,
+      "chapter": "CHAPTER IV",
+      "ch_q": 32,
+      "q": "During shunting by EST, coupling/uncoupling shall be done by-",
+      "options": [
+        "Engine crew",
+        "Station staff",
+        "Shunter"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Station staff"
+    },
+    {
+      "id": 188,
+      "chapter": "CHAPTER IV",
+      "ch_q": 33,
+      "q": "LP shall not start his train from a station without receiving -",
+      "options": [
+        "Correct authority to proceed",
+        "Starting signal from Gd",
+        "LSS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Starting signal from Gd"
+    },
+    {
+      "id": 189,
+      "chapter": "CHAPTER IV",
+      "ch_q": 34,
+      "q": "At terminal/Junction station where a halt is minimum --- minutes, a warning bell shall be sounded ... minutes before the starting time of passenger train.",
+      "options": [
+        "10, 2",
+        "10, 5",
+        "15, 5"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "10, 2"
+    },
+    {
+      "id": 190,
+      "chapter": "CHAPTER IV",
+      "ch_q": 35,
+      "q": "For carrying passenger in goods train permission of ---- is required.",
+      "options": [
+        "DRM",
+        "COM",
+        "General Manager"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "DRM"
+    },
+    {
+      "id": 191,
+      "chapter": "CHAPTER IV",
+      "ch_q": 36,
+      "q": "---- is in charge of the train.",
+      "options": [
+        "LP",
+        "Guard",
+        "TXR"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Guard"
+    },
+    {
+      "id": 192,
+      "chapter": "CHAPTER IV",
+      "ch_q": 37,
+      "q": "When a train starts after stopping outside station limit, exchange of signal between LP and Guard is not necessary in train.",
+      "options": [
+        "Goods train",
+        "material train",
+        "Rajdhani train"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Rajdhani train"
+    },
+    {
+      "id": 193,
+      "chapter": "CHAPTER IV",
+      "ch_q": 38,
+      "q": "When a train is held up for minutes at 1st stop signal, then ALP will proceed to station.",
+      "options": [
+        "5 minutes",
+        "10 minutes",
+        "15 minutes"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15 minutes"
+    },
+    {
+      "id": 194,
+      "chapter": "CHAPTER IV",
+      "ch_q": 39,
+      "q": "To detach LE from train standing outside station limit, permission of ---- is required -",
+      "options": [
+        "TLC",
+        "SCR",
+        "Guard"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Guard"
+    },
+    {
+      "id": 195,
+      "chapter": "CHAPTER IV",
+      "ch_q": 40,
+      "q": "Whistle code for call for guard signal is -",
+      "options": [
+        "00",
+        "--00",
+        "--"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "--"
+    },
+    {
+      "id": 196,
+      "chapter": "CHAPTER IV",
+      "ch_q": 41,
+      "q": "Whistle code for signal not exchange by SM/Cabin man",
+      "options": [
+        "-0",
+        "00",
+        "-"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "00"
+    },
+    {
+      "id": 197,
+      "chapter": "CHAPTER IV",
+      "ch_q": 42,
+      "q": "Whistle code for guard to release brakes",
+      "options": [
+        "0",
+        "0-",
+        "--"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "--"
+    },
+    {
+      "id": 198,
+      "chapter": "CHAPTER IV",
+      "ch_q": 43,
+      "q": "Whistle code for guard to apply brake is -",
+      "options": [
+        "00",
+        "000",
+        "0000"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "000"
+    },
+    {
+      "id": 199,
+      "chapter": "CHAPTER IV",
+      "ch_q": 44,
+      "q": "Whistle code for protect the train in rear is -",
+      "options": [
+        "00",
+        "000",
+        "0000"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "0000"
+    },
+    {
+      "id": 200,
+      "chapter": "CHAPTER IV",
+      "ch_q": 45,
+      "q": "Whistle code for call the guard to come to engines is -",
+      "options": [
+        "00--",
+        "-00",
+        "-"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "-00"
+    },
+    {
+      "id": 201,
+      "chapter": "CHAPTER IV",
+      "ch_q": 46,
+      "q": "Whistle code after receiving wrong authority to proceed is -",
+      "options": [
+        "0-0",
+        "-0-",
+        "00-"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "0-0"
+    },
+    {
+      "id": 202,
+      "chapter": "CHAPTER IV",
+      "ch_q": 47,
+      "q": "Whistle code for train arriving in complete is -",
+      "options": [
+        "-0-0",
+        "0-0-",
+        "--00"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "-0-0"
+    },
+    {
+      "id": 203,
+      "chapter": "CHAPTER IV",
+      "ch_q": 48,
+      "q": "Whistle code for fouling not clear is-",
+      "options": [
+        "--",
+        "---",
+        "--00"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "--00"
+    },
+    {
+      "id": 204,
+      "chapter": "CHAPTER IV",
+      "ch_q": 49,
+      "q": "Whistle code for brake binding on train is-",
+      "options": [
+        "00-",
+        "--0",
+        "-0-"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "-0-"
+    },
+    {
+      "id": 205,
+      "chapter": "CHAPTER IV",
+      "ch_q": 50,
+      "q": "'W' board is provided at a distance of- mtrs.",
+      "options": [
+        "250",
+        "600",
+        "800"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "800"
+    },
+    {
+      "id": 206,
+      "chapter": "CHAPTER IV",
+      "ch_q": 51,
+      "q": "'W/L' board is provided at a distance of mtrs. from Level crossing",
+      "options": [
+        "250",
+        "600",
+        "800"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "600"
+    },
+    {
+      "id": 207,
+      "chapter": "CHAPTER IV",
+      "ch_q": 52,
+      "q": "'R/W/L' board is provided at a distance of ---- mtrs. From Level crossing",
+      "options": [
+        "250",
+        "600",
+        "800"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "250"
+    },
+    {
+      "id": 208,
+      "chapter": "CHAPTER IV",
+      "ch_q": 53,
+      "q": "To receive a train with hot axle on loop line, train shall be -",
+      "options": [
+        "Brought to stop at Station",
+        "Brought to stop at 1st stop signal",
+        "No need to stop"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Brought to stop at 1st stop signal"
+    },
+    {
+      "id": 209,
+      "chapter": "CHAPTER IV",
+      "ch_q": 54,
+      "q": "Whistle code for passing IB signal at 'ON' when telephone is defective is -",
+      "options": [
+        "--",
+        "0-0",
+        "-0-"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "0-0"
+    },
+    {
+      "id": 210,
+      "chapter": "CHAPTER IV",
+      "ch_q": 55,
+      "q": "When a train is at station, the LP is to obey the order of ...",
+      "options": [
+        "Gd",
+        "Station Master",
+        "SCR"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Station Master"
+    },
+    {
+      "id": 211,
+      "chapter": "CHAPTER IV",
+      "ch_q": 56,
+      "q": "Whistle code for train parting is -",
+      "options": [
+        "-0-0",
+        "0-0-",
+        "--00"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "-0-0"
+    },
+    {
+      "id": 212,
+      "chapter": "CHAPTER IV",
+      "ch_q": 57,
+      "q": "After detaching loco from load, which check should be done before working the LE-",
+      "options": [
+        "Brake feel test",
+        "Brake Power Test",
+        "Brake test"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Brake Power Test"
+    },
+    {
+      "id": 213,
+      "chapter": "CHAPTER IV",
+      "ch_q": 58,
+      "q": "When a train is stopped without clearing fouling marks, the LP shall-",
+      "options": [
+        "Inform through VHF",
+        "Proceed to stn only",
+        "Proceed to station exhibiting stop hand signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Proceed to station exhibiting stop hand signal"
+    },
+    {
+      "id": 214,
+      "chapter": "CHAPTER IV",
+      "ch_q": 59,
+      "q": "Before giving starting signal, guard of passenger train shall ensure -",
+      "options": [
+        "No passenger is entraining/detraining",
+        "Departure signal taken OFF",
+        "Track ahead is free from obstruction"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "No passenger is entraining/detraining"
+    },
+    {
+      "id": 215,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 1,
+      "q": "Authority for departure of train from non-signal line-",
+      "options": [
+        "T/511",
+        "T/512",
+        "T/509"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/511"
+    },
+    {
+      "id": 216,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 2,
+      "q": "Authority for departure of train from a line with comm. departure signal-",
+      "options": [
+        "T/511",
+        "T/512",
+        "T/509"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/512"
+    },
+    {
+      "id": 217,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 3,
+      "q": "Reception of train on a non-signal (authority) -",
+      "options": [
+        "T/369(3b)",
+        "T/369(1)",
+        "T/509"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/509"
+    },
+    {
+      "id": 218,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 4,
+      "q": "Authority for reception of a train stopped after passing reception signal at ON-",
+      "options": [
+        "T/369(3b)",
+        "T/369(1)",
+        "T/509"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/509"
+    },
+    {
+      "id": 219,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 5,
+      "q": "Loco Pilot shall stop his train after being received in block line by proper authority-",
+      "options": [
+        "At a distance of 45m from the obstruction",
+        "Near red hand signal shown by competent authority behind the obstruction",
+        "At the obstruction"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Near red hand signal shown by competent authority behind the obstruction"
+    },
+    {
+      "id": 220,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 6,
+      "q": "Authority for departure of a train stopped passing departure signal which is not the last stop signal-",
+      "options": [
+        "T/369(3b)",
+        "T/512",
+        "T/511"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/369(3b)"
+    },
+    {
+      "id": 221,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 7,
+      "q": "Authority for departure of a train stopped passing departure signal which is last stop signal-",
+      "options": [
+        "T/369(3b) private number",
+        "Caution order",
+        "T/512"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/369(3b) private number"
+    },
+    {
+      "id": 222,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 8,
+      "q": "Fixed signal used for shunting purpose-",
+      "options": [
+        "LSS",
+        "Starter",
+        "Calling ON"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Starter"
+    },
+    {
+      "id": 223,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 9,
+      "q": "For passing defective shunt signal authority -",
+      "options": [
+        "T/608",
+        "T/609",
+        "T/806"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/806"
+    },
+    {
+      "id": 224,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 10,
+      "q": "Before EOT engine or with vehicles are supposed to stop before meters",
+      "options": [
+        "20",
+        "30",
+        "25"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "20"
+    },
+    {
+      "id": 225,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 11,
+      "q": "A running Goods train when required for shunting enroute atleast % of vehicles should be pinned down before commencement of shunting",
+      "options": [
+        "20",
+        "15",
+        "10"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "20"
+    },
+    {
+      "id": 226,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 12,
+      "q": "Maximum shunting speed wagon carrying inflammable products -",
+      "options": [
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "8"
+    },
+    {
+      "id": 227,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 13,
+      "q": "Maximum impact speed of shunting with a group of 5 wagons fitted with roller bearing and transition screw coupling -",
+      "options": [
+        "3 kmph",
+        "5 kmph",
+        "8 kmph"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "5 kmph"
+    },
+    {
+      "id": 228,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 14,
+      "q": "Maximum impact speed during hump shunting",
+      "options": [
+        "3 kmph",
+        "5 kmph",
+        "8 kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "8 kmph"
+    },
+    {
+      "id": 229,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 15,
+      "q": "Generally shunting speed is -",
+      "options": [
+        "5",
+        "10",
+        "15"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15"
+    },
+    {
+      "id": 230,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 16,
+      "q": "Before reception of train/light engine on obstructed line. Reception signal shall be-",
+      "options": [
+        "At ON",
+        "Close approach",
+        "ON approach"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "At ON"
+    },
+    {
+      "id": 231,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 17,
+      "q": "After giving the message and proper authority to a train for reception in block line, hand signal will be shown at -",
+      "options": [
+        "Foot of the H/S",
+        "First facing points",
+        "Engine foot board"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "First facing points"
+    },
+    {
+      "id": 232,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 18,
+      "q": "Shunting can be controlled by -",
+      "options": [
+        "Fixed signal",
+        "Hand signal",
+        "All of them"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "All of them"
+    },
+    {
+      "id": 233,
+      "chapter": "CHAPTER V (Shunting)",
+      "ch_q": 19,
+      "q": "When a train is required to be shunted from UP line to DN line authority will be given -",
+      "options": [
+        "T/806",
+        "T/806 Pvt.No.",
+        "T/609"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/806 Pvt.No."
+    },
+    {
+      "id": 234,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 1,
+      "q": "Authority for temporary single line working on double line section is",
+      "options": [
+        "T/D 602",
+        "T/A 602",
+        "T/B 602"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/D 602"
+    },
+    {
+      "id": 235,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 2,
+      "q": "The speed of the first train working during TSL working is",
+      "options": [
+        "15 kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 236,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 3,
+      "q": "Speed of the second train working during TSL working is ----",
+      "options": [
+        "Normal",
+        "25 kmph",
+        "40 Kmph"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 237,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 4,
+      "q": "The rear protection of a train, which is held up at section during working under TSL working is ---",
+      "options": [
+        "600-600-10-10-45RHS",
+        "250-250-10-45RHS",
+        "90-90-10-45RHS"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "600-600-10-10-45RHS"
+    },
+    {
+      "id": 238,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 5,
+      "q": "Authority will be given for piloting a train from wrong line during TSL working is-",
+      "options": [
+        "T-369(3b)",
+        "T/509",
+        "T/511"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/509"
+    },
+    {
+      "id": 239,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 6,
+      "q": "'The LP of wrong line during TSL working in absolute section should Switch on the flasher light'.",
+      "options": [
+        "The statement is False",
+        "The statement is True",
+        "Can't say"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "The statement is False"
+    },
+    {
+      "id": 240,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 7,
+      "q": "The authority for working of trains during total interruption of communication of D/L Absolute block section is",
+      "options": [
+        "T/A 602",
+        "T/B 602",
+        "T/C 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/C 602"
+    },
+    {
+      "id": 241,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 8,
+      "q": "The speed of the second train during total interruption in D/L Absolute System when view ahead is clear is-",
+      "options": [
+        "10 Kmph",
+        "15 Kmph",
+        "25 Kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 242,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 9,
+      "q": "Speed of the 1st train during total interruption in D/L Absolute System is",
+      "options": [
+        "25/8 Kmph",
+        "25/10 Kmph",
+        "15/10 Kmph"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25/10 Kmph"
+    },
+    {
+      "id": 243,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 10,
+      "q": "Speed of the second and subsequent trains during total interruption in D/L Absolute system is",
+      "options": [
+        "15/10 Kmph",
+        "25/10 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 244,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 11,
+      "q": "The time interval between the trains while working in total interruption in D/L Absolute System is",
+      "options": [
+        "10 minutes",
+        "15 minutes",
+        "30 minutes"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "30 minutes"
+    },
+    {
+      "id": 245,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 12,
+      "q": "If the train is unable to proceed ahead from block section during working in total interruption in D/L Absolute System, the train shall be protected in rear by placing detonators at ----",
+      "options": [
+        "250, 250, 10,10, 45",
+        "250, 250, 10, 45",
+        "90, 90, 10, 45"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "250, 250, 10, 45"
+    },
+    {
+      "id": 246,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 13,
+      "q": "When the train is detained out side the signal while working in total interruption in D/L Absolute System, the train is protected in rear if the detention exceeds",
+      "options": [
+        "10 min.",
+        "20 min.",
+        "30 min."
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "10 min."
+    },
+    {
+      "id": 247,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 14,
+      "q": "If the train held up outside the signal during total interruption in D/L Absolute System. The ALP send to station after-",
+      "options": [
+        "10 min.",
+        "5 min.",
+        "15 min."
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "5 min."
+    },
+    {
+      "id": 248,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 15,
+      "q": "The authority for opening communication during total interruption of communication on single line section is",
+      "options": [
+        "T/B 602",
+        "T/C 602",
+        "T/D 602"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/B 602"
+    },
+    {
+      "id": 249,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 16,
+      "q": "The Form number of 'Line Clear Reply message' is",
+      "options": [
+        "T/E 602",
+        "T/F 602",
+        "T/H 602"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/F 602"
+    },
+    {
+      "id": 250,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 17,
+      "q": "The Form number of 'Line Clear Enquiry message' is",
+      "options": [
+        "T/E 602",
+        "T/F 602",
+        "T/G 602"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/E 602"
+    },
+    {
+      "id": 251,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 18,
+      "q": "The Form number of 'Conditional Line Clear Ticket' for up train is ----",
+      "options": [
+        "T/E 602",
+        "T/F 602",
+        "T/G 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/G 602"
+    },
+    {
+      "id": 252,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 19,
+      "q": "The Form number of 'Conditional Line Clear Ticket' for down train is ----",
+      "options": [
+        "T/E 602",
+        "T/F 602",
+        "T/H 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/H 602"
+    },
+    {
+      "id": 253,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 20,
+      "q": "The speed of the tower wagon when proceeding for opening communication during total interruption in S/L is-",
+      "options": [
+        "15/8 kmph",
+        "15/10 Kmph",
+        "15 Kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15 Kmph"
+    },
+    {
+      "id": 254,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 21,
+      "q": "What is the rear protection of a train stopped in mid section during total interruption in single line is",
+      "options": [
+        "250-250-10-45RHS",
+        "250-250-10-10-45RHS",
+        "No need to protect"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "250-250-10-45RHS"
+    },
+    {
+      "id": 255,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 22,
+      "q": "Speed of the light engine or attached with a train while returning to station after opening communication during total interruption in S/L section is -----",
+      "options": [
+        "8 Kmph",
+        "10 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 256,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 23,
+      "q": "Speed of the first train running in the section, after opening communication during total interruption of communication in S/L Section is----",
+      "options": [
+        "15/8 kmph",
+        "15/10 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 257,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 24,
+      "q": "Authority for working a train during single line introduced on D/L Absolute Section ----",
+      "options": [
+        "T/B 602",
+        "T/C 602",
+        "T/D 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/D 602"
+    },
+    {
+      "id": 258,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 25,
+      "q": "The speed of the first train during TSL working -",
+      "options": [
+        "15 kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 259,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 26,
+      "q": "The speed of the second and subsequent train during TSL working is ----",
+      "options": [
+        "15 kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 260,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 27,
+      "q": "If the train is detained in mid section during TSL working, protect the train in rear by placing detonators",
+      "options": [
+        "90-90-10-45RHS",
+        "600-600-10-10-45 RHS",
+        "250-250-10-45 RHS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "600-600-10-10-45 RHS"
+    },
+    {
+      "id": 261,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 28,
+      "q": "Wrong line train piloting in by during TSL working.",
+      "options": [
+        "T/A 602",
+        "T/B 602",
+        "T 509"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T 509"
+    },
+    {
+      "id": 262,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 29,
+      "q": "Authority to work the train during Total Interruption of Communication during TSL working is.....",
+      "options": [
+        "T/A 602",
+        "T/B 602",
+        "T/C 602"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/B 602"
+    },
+    {
+      "id": 263,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 30,
+      "q": "Authority to working trains during Total Interruption of Communication in D/L Absolute System",
+      "options": [
+        "T/A 602",
+        "T/B 602",
+        "T/C 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/C 602"
+    },
+    {
+      "id": 264,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 31,
+      "q": "The time interval between two trains during total interruption working in D/L Absolute working -",
+      "options": [
+        "30 min.",
+        "45 min",
+        "15 min."
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "30 min."
+    },
+    {
+      "id": 265,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 32,
+      "q": "Rear protection of a train during total interruption working in D/L Absolute section is...",
+      "options": [
+        "90-90-10-45RHS",
+        "600-600-10-10-45 RHS",
+        "250-250-10-45 RHS"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "250-250-10-45 RHS"
+    },
+    {
+      "id": 266,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 33,
+      "q": "Speed of LE while proceeding to open communication during total interruption in Absolute System is",
+      "options": [
+        "15/10 Kmph",
+        "15/8 Kmph",
+        "25/10 Kmph"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15/8 Kmph"
+    },
+    {
+      "id": 267,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 34,
+      "q": "During TIC S/L, If the LE is send to proceed further, If necessary other engine sent after- minute.",
+      "options": [
+        "10",
+        "15",
+        "30"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "30"
+    },
+    {
+      "id": 268,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 35,
+      "q": "Speed of second and subsequent trains during total interruption in S/L section",
+      "options": [
+        "25/10 Kmph",
+        "15/10 Kmph",
+        "25 Kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 269,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 36,
+      "q": "Authority to proceed in to obstructed block section in Absolute Block System is ----",
+      "options": [
+        "T/C 912",
+        "T/A 602",
+        "T/B 912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/A 602"
+    },
+    {
+      "id": 270,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 37,
+      "q": "Speed of a train with the authority of Block Ticket is ----",
+      "options": [
+        "15/8 Kmph",
+        "25/10 kmph",
+        "15/10 Kmph"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15/8 Kmph"
+    },
+    {
+      "id": 271,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 38,
+      "q": "If more than one Engine/Train work with block ticket, after completion of work, if it's necessary to follow one after another the speed of train is",
+      "options": [
+        "15/8 Kmph",
+        "15/10 Kmph",
+        "Normal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15/8 Kmph"
+    },
+    {
+      "id": 272,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 39,
+      "q": "Authority to run a train/engine in right direction but on wrong line without introducing TSL working is ---",
+      "options": [
+        "Pilot out memo",
+        "Block Ticket",
+        "Caution order"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Block Ticket"
+    },
+    {
+      "id": 273,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 40,
+      "q": "Speed of a train proceed with Block Ticket is ------",
+      "options": [
+        "Normal",
+        "15/10 Kmph",
+        "25/10 Kmph"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "15/10 Kmph"
+    },
+    {
+      "id": 274,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 41,
+      "q": "What is the protection of train in rear when it is detained in section while proceeding with block ticket is -",
+      "options": [
+        "250,250,10,45RHS",
+        "90-90-10-45 RHS",
+        "Only RHS"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "250,250,10,45RHS"
+    },
+    {
+      "id": 275,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 42,
+      "q": "Written authority must be handed over to station master at the next station during working in total interruption --",
+      "options": [
+        "T/C 602",
+        "T/B 409",
+        "No need to hand over"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/C 602"
+    },
+    {
+      "id": 276,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 43,
+      "q": "Authority for temporary S/L working on D/L section is ---",
+      "options": [
+        "T/B 602",
+        "T/C 602",
+        "T/D 602"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/D 602"
+    },
+    {
+      "id": 277,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 44,
+      "q": "The authority to enter an obstructed line or non-signalled line is ---",
+      "options": [
+        "T/509",
+        "T/511",
+        "T/512"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/509"
+    },
+    {
+      "id": 278,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 45,
+      "q": "When Loco Pilot experienced sudden jerk or sudden increase of air flow indicator he should immediately-",
+      "options": [
+        "Switch ON Flasher light",
+        "switch OFF head light",
+        "Switch On Marker light"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Switch ON Flasher light"
+    },
+    {
+      "id": 279,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 46,
+      "q": "If a passenger carry train does not arrive in minutes after allowing its normal running time, then informed to SCR & Station in rear.",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "10"
+    },
+    {
+      "id": 280,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 47,
+      "q": "If a goods train does not arrive in minutes after its normal running time, then Station Master enquire about the delay.",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "20"
+    },
+    {
+      "id": 281,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 48,
+      "q": "The written authority for TSL working in Auto System is ---",
+      "options": [
+        "T/A 912",
+        "paperline clear ticket+TA912",
+        "T/D 912"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/D 912"
+    },
+    {
+      "id": 282,
+      "chapter": "CHAPTER VI (Abnormal Working & TSL / TIC)",
+      "ch_q": 49,
+      "q": "While S/L is introduced on D/L in Absolute Block System the 1st train will run on-",
+      "options": [
+        "Right line",
+        "Wrong line",
+        "Any line"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Wrong line"
+    },
+    {
+      "id": 283,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 1,
+      "q": "In absolute block system no train shall be allowed to leave a block station unless ---- has been received.",
+      "options": [
+        "Line clear",
+        "Block back",
+        "Block forward"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Line clear"
+    },
+    {
+      "id": 284,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 2,
+      "q": "Line clear has to be received from block station in",
+      "options": [
+        "Rear",
+        "Advance",
+        "Both"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Advance"
+    },
+    {
+      "id": 285,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 3,
+      "q": "On double line section 'line clear' shall not be given unless the line is clear up to 1st stop signal but also ---- beyond it.",
+      "options": [
+        "Block overlap",
+        "Signal overlap",
+        "Catch siding"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Block overlap"
+    },
+    {
+      "id": 286,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 4,
+      "q": "-is the adequate distance beyond 1st stop signal in two aspect signalling.",
+      "options": [
+        "200m",
+        "400 m",
+        "800m"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "400 m"
+    },
+    {
+      "id": 287,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 5,
+      "q": "- is the adequate distance beyond 1st stop signal in Multiple aspect signalling/modified lower quadrant signalling.",
+      "options": [
+        "120m",
+        "160m",
+        "180 m"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "180 m"
+    },
+    {
+      "id": 288,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 6,
+      "q": "Class 'A' station shall be provided on ----",
+      "options": [
+        "Single line only",
+        "Double line only",
+        "Both single line & double line"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both single line & double line"
+    },
+    {
+      "id": 289,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 7,
+      "q": "At 'A' class station the line clear' shall not be given unless the line is clear up to ....",
+      "options": [
+        "Starter",
+        "Advance starter",
+        "Outer"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Starter"
+    },
+    {
+      "id": 290,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 8,
+      "q": "At 'B' class station in D/L 'line clear' shall not be given unless the last proceeding train has cleared the ---board.",
+      "options": [
+        "Block section limit",
+        "Shunting limit",
+        "Electric loco stop"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Block section limit"
+    },
+    {
+      "id": 291,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 9,
+      "q": "Before granting line clear all the necessary signals shall be kept ---- behind the last proceeding train",
+      "options": [
+        "ON",
+        "OFF",
+        "Any"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "ON"
+    },
+    {
+      "id": 292,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 10,
+      "q": "At class 'B' single line section 'line clear' shall not be given unless the line is clear up to... signal",
+      "options": [
+        "Starter",
+        "Advance starter",
+        "Home"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Advance starter"
+    },
+    {
+      "id": 293,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 11,
+      "q": "If SLB or Advance starter not provided at 'B' class S/L station to granting L.C, line should clear up to",
+      "options": [
+        "Starter",
+        "Fouling mark",
+        "Outer most facing point"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Outer most facing point"
+    },
+    {
+      "id": 294,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 12,
+      "q": "For granting L/C at 'C' class Station, the last proceeding train has passed complete at least 400 meter beyond signal.",
+      "options": [
+        "Home",
+        "Starter",
+        "Advance starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home"
+    },
+    {
+      "id": 295,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 13,
+      "q": "At class 'A' Station after granting L/C no obstruction shall be permitted outside the signal.",
+      "options": [
+        "Home",
+        "Starter",
+        "Advance starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home"
+    },
+    {
+      "id": 296,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 14,
+      "q": "At class 'B' station after granting L/C No obstruction shall be permitted outside the",
+      "options": [
+        "Block section",
+        "Station Section",
+        "Station limit"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Station Section"
+    },
+    {
+      "id": 297,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 15,
+      "q": "When signals have been taken OFF no shunting movement allowed towards the approaching train on to a line which is",
+      "options": [
+        "Isolated",
+        "Not isolated",
+        "Any"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Not isolated"
+    },
+    {
+      "id": 298,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 16,
+      "q": "After granting line clear, no obstruction shall be permitted in ----- in rear",
+      "options": [
+        "Block section",
+        "Station section",
+        "Any"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Station section"
+    },
+    {
+      "id": 299,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 17,
+      "q": "For shunting in block section in rear shall not be permitted unless - is received",
+      "options": [
+        "Block forward",
+        "Block back",
+        "Any"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Block back"
+    },
+    {
+      "id": 300,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 18,
+      "q": "For shunting in block section in advance shall not be permitted unless ----- is received on double line",
+      "options": [
+        "Block forward",
+        "Block back",
+        "Any"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Block forward"
+    },
+    {
+      "id": 301,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 19,
+      "q": "Shunting in face of approaching train at a station is authorised by the",
+      "options": [
+        "DRM",
+        "Sr DOM",
+        "Sr DSO"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "DRM"
+    },
+    {
+      "id": 302,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 20,
+      "q": "Shunting in face of approaching train not allow if a falling grade within station yard is steeper than ---",
+      "options": [
+        "1 in 150 M",
+        "1 in 200 M",
+        "1 in 400 M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "1 in 400 M"
+    },
+    {
+      "id": 303,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 21,
+      "q": "Authority for shunting in block section is ---",
+      "options": [
+        "Token",
+        "Written permission",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 304,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 22,
+      "q": "The written authority for shunting in block section is -",
+      "options": [
+        "T/806",
+        "T/806 with private no.",
+        "T/409"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/806 with private no."
+    },
+    {
+      "id": 305,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 23,
+      "q": "At station provided with token less S/L block instrument ---- key used as authority for shunting.",
+      "options": [
+        "OCC",
+        "SKB",
+        "Both"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "SKB"
+    },
+    {
+      "id": 306,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 24,
+      "q": "At Class 'A' single line station ---- not exists -",
+      "options": [
+        "Station section",
+        "Block section",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Station section"
+    },
+    {
+      "id": 307,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 25,
+      "q": "At class 'B' D/L station in TAST station section between to---",
+      "options": [
+        "Home, last stop signal",
+        "Home, Starter",
+        "Outer, Starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home, last stop signal"
+    },
+    {
+      "id": 308,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 26,
+      "q": "At 'B' class S/L station in TAST station section between to",
+      "options": [
+        "Home to starter",
+        "Home to home",
+        "outer to starter"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Home to home"
+    },
+    {
+      "id": 309,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 27,
+      "q": "At 'C' class station, not exists.",
+      "options": [
+        "Station section",
+        "Station limit",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Station section"
+    },
+    {
+      "id": 310,
+      "chapter": "CHAPTER VII & VIII",
+      "ch_q": 28,
+      "q": "At 'B' class MAST the station section is from BSLB to",
+      "options": [
+        "BSLB",
+        "Home",
+        "LSS"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "LSS"
+    },
+    {
+      "id": 311,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 1,
+      "q": "Adequate distance beyond the auto stop signals in D/L automatic territory is not less than",
+      "options": [
+        "120 m",
+        "180m",
+        "400m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "120 m"
+    },
+    {
+      "id": 312,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 2,
+      "q": "Modified semi-automatic signal is controlled by the Station Master of -----",
+      "options": [
+        "rear station",
+        "Advance station",
+        "Both station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "rear station"
+    },
+    {
+      "id": 313,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 3,
+      "q": "Modified semi-automatic signal whether working as automatic or manual indication is available to the SM of-",
+      "options": [
+        "Rear station",
+        "Advance station",
+        "Both station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Rear station"
+    },
+    {
+      "id": 314,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 4,
+      "q": "Adequate distance beyond the modified semi-automatic stop signal in D/L automatic territory is not less than",
+      "options": [
+        "120 m",
+        "180m",
+        "400m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "120 m"
+    },
+    {
+      "id": 315,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 5,
+      "q": "If modified semi automatic signal is at ON and is unable to contact with the SM, then LP shall pass it at ON after waiting for by day.",
+      "options": [
+        "1 minute",
+        "2 minute",
+        "5 minute"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "1 minute"
+    },
+    {
+      "id": 316,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 6,
+      "q": "In case a LP finds modified semi-automatic signal is at ON, he shall pass it at ON at a speed not exceeding",
+      "options": [
+        "5 Kmph",
+        "10 Kmph",
+        "15 kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15 kmph"
+    },
+    {
+      "id": 317,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 7,
+      "q": "Modified semi auto signal can be provided in -----",
+      "options": [
+        "D/L auto only",
+        "S/L auto only",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "D/L auto only"
+    },
+    {
+      "id": 318,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 8,
+      "q": "After passing auto stop signal at ON and if there is a train ahead distance between the two train shall be",
+      "options": [
+        "90M",
+        "150 M",
+        "180m"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "150 M"
+    },
+    {
+      "id": 319,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 9,
+      "q": "Adequate distance beyond home signal in S/L Auto section -",
+      "options": [
+        "120M",
+        "180M",
+        "400m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "120M"
+    },
+    {
+      "id": 320,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 10,
+      "q": "Manual stop signals provided in S/L auto section is/are-",
+      "options": [
+        "Home",
+        "Starter",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 321,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 11,
+      "q": "Minimum equipment of signals in S/L auto territory are -",
+      "options": [
+        "Home & Starter",
+        "Distant, Home & Starter",
+        "Home & advance starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Home & Starter"
+    },
+    {
+      "id": 322,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 12,
+      "q": "Out of the following which cannot be provided in auto S/L home signal?",
+      "options": [
+        "A marker",
+        "SA Marker",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 323,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 13,
+      "q": "Written authority to pass S/L auto section home signal at ON is -",
+      "options": [
+        "T/A 912",
+        "T/369 (3b)",
+        "T/509"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/369 (3b)"
+    },
+    {
+      "id": 324,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 14,
+      "q": "Adequate distance in S/L Auto System beyond starter to lower the 1st stop signal is --",
+      "options": [
+        "120 M",
+        "180M",
+        "400M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "120 M"
+    },
+    {
+      "id": 325,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 15,
+      "q": "When on LP passes an automatic stop signal at ON, he shall report about the failure at the next",
+      "options": [
+        "Station",
+        "Reporting station",
+        "Destination"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Station"
+    },
+    {
+      "id": 326,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 16,
+      "q": "Authority to pass LSS at ON in D/L auto section is -",
+      "options": [
+        "T/A 912",
+        "T/D 912",
+        "Both"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/D 912"
+    },
+    {
+      "id": 327,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 17,
+      "q": "Speed of first train with authority T/D 912 is",
+      "options": [
+        "15 Kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 328,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 18,
+      "q": "During failure of auto stop signals in D/L, the second train shall proceed into affected block section at an interval of...",
+      "options": [
+        "15 min",
+        "30 min",
+        "Complete arrival of 1st train in next station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15 min"
+    },
+    {
+      "id": 329,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 19,
+      "q": "In auto D/L during failure of all signals and there is no means of communication between two stations speed of the subsequent train proceeding into affected block section, shall be -",
+      "options": [
+        "15/10 Kmph",
+        "25/10 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 330,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 20,
+      "q": "Speed of first train in auto D/L during failure of all signals and there is no means of communication is -",
+      "options": [
+        "Normal",
+        "25 kmph",
+        "25/10 kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "25/10 kmph"
+    },
+    {
+      "id": 331,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 21,
+      "q": "Speed of first train in auto D/L during failure of all signals and when communication is available -",
+      "options": [
+        "15/10 Kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "25 Kmph"
+    },
+    {
+      "id": 332,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 22,
+      "q": "In auto D/L during total interruption of communication, the authority to proceed is .",
+      "options": [
+        "T/A 912",
+        "T/B 912",
+        "T/D 912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/B 912"
+    },
+    {
+      "id": 333,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 23,
+      "q": "During total interruption of communication in auto D/L, if a train fails to proceed, then protection in rear of the train shall be.....",
+      "options": [
+        "90-90-10-45RHS",
+        "250-250-10-45RHS",
+        "600-600-10-10-45RHS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "250-250-10-45RHS"
+    },
+    {
+      "id": 334,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 24,
+      "q": "During total interruption of communication in auto D/L, if a train stops in section, protection in rear shall be done after minutes of stopping the train.",
+      "options": [
+        "5",
+        "10",
+        "15"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "5"
+    },
+    {
+      "id": 335,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 25,
+      "q": "During S/L working in auto D/L section, the authority for the first UP train proceeding on right line shall be",
+      "options": [
+        "T/C 1425",
+        "T/D 1425",
+        "T/A 912"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/C 1425"
+    },
+    {
+      "id": 336,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 26,
+      "q": "During S/L working in auto D/L section, the subsequent trains entering into the affected section on right line shall enter into the section after an time interval of --",
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "No such time interval is required"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "No such time interval is required"
+    },
+    {
+      "id": 337,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 27,
+      "q": "During S/L working in auto D/L, trains proceeding on wrong line shall be received on station ahead by -",
+      "options": [
+        "T/369(3b)",
+        "T/509",
+        "T/D 602"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/509"
+    },
+    {
+      "id": 338,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 28,
+      "q": "During S/L working on auto D/L, the subsequent train running on right line shall be handed over -",
+      "options": [
+        "PLCT",
+        "T/D-602",
+        "T/A 602"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "PLCT"
+    },
+    {
+      "id": 339,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 29,
+      "q": "In S/L auto section when direction of traffic cannot be established between two stations and the LSS is defective but communication is available, the LP shall be issued the authority for UP train ----",
+      "options": [
+        "T/D 1425 & T/A 912",
+        "T/C 1425 & T/A 912",
+        "T/D 602 & T/A912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T/C 1425 & T/A 912"
+    },
+    {
+      "id": 340,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 30,
+      "q": "IN S/L auto section when direction of traffic is established but LSS is defective, then LP shall be issued -",
+      "options": [
+        "T/A 912+T511",
+        "T/A 912+T 512",
+        "T/C 1425 or T/D 1425"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/A 912+T511"
+    },
+    {
+      "id": 341,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 31,
+      "q": "In automatic section gate stop signal is ensured by -",
+      "options": [
+        "GSA marker",
+        "'G' marker and illuminated 'A' marker",
+        "G marker"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "'G' marker and illuminated 'A' marker"
+    },
+    {
+      "id": 342,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 32,
+      "q": "After passing automatic gate stop signal at 'ON' with 'A' marker in extinguish condition and if the gateman is exhibiting proceed hand signal, then LP shall-",
+      "options": [
+        "No need to stop the train",
+        "Stop the train",
+        "Can not say"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Stop the train"
+    },
+    {
+      "id": 343,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 33,
+      "q": "In D/L auto section when signals are working and there is no telephonic communication between two stations, then the 1st train LP will get-",
+      "options": [
+        "T/409",
+        "T/A 409",
+        "T/B 409"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "T/B 409"
+    },
+    {
+      "id": 344,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 34,
+      "q": "Authority to enter into occupied block section in D/L auto section is-----",
+      "options": [
+        "T/C 912",
+        "T/D 912",
+        "T/A 912"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/C 912"
+    },
+    {
+      "id": 345,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 35,
+      "q": "In case a train fails in auto D/L section, protection of the adjacent line front shall be done as",
+      "options": [
+        "90-90-10-45RHS",
+        "250-250-10-45RHS",
+        "600-600-10-10-45RHS"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "600-600-10-10-45RHS"
+    },
+    {
+      "id": 346,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 36,
+      "q": "In case a train fails in auto D/L section protection in advance of own line shall be done as",
+      "options": [
+        "90-90-10-45RHS",
+        "250-250-10-45RHS",
+        "600-600-10-10-45RHS"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "90-90-10-45RHS"
+    },
+    {
+      "id": 347,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 37,
+      "q": "Speed of subsequent train with authority T/D 912 is",
+      "options": [
+        "15 Kmph",
+        "25 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 348,
+      "chapter": "CHAPTER IX (Automatic Block System)",
+      "ch_q": 38,
+      "q": "In auto D/L during total interruption of communication, the 2nd train will be allowed into section after interval of between the train.",
+      "options": [
+        "15 minutes",
+        "30 minutes.",
+        "45 minutes"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15 minutes"
+    },
+    {
+      "id": 349,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 1,
+      "q": "If a patrolman does not turn up within 15 min. of his scheduled arrival, the SM should-",
+      "options": [
+        "Stop run through trains proceeding into the block section",
+        "Issue caution order",
+        "Issue T/369(3b)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop run through trains proceeding into the block section"
+    },
+    {
+      "id": 350,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 2,
+      "q": "If a patrolman does not turn up within 15 minutes of his scheduled arrival, the SM shall issue a caution order T/B-409 to-",
+      "options": [
+        "Only for first train",
+        "All trains",
+        "Non of these"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Only for first train"
+    },
+    {
+      "id": 351,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 3,
+      "q": "If a patrolman does not turn up within 15 minutes of his scheduled arrival after issue a Caution Order the speed of the train will be -",
+      "options": [
+        "40 Kmph",
+        "40/15 Kmph",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "40/15 Kmph"
+    },
+    {
+      "id": 352,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 4,
+      "q": "Currency of 'GREEN NOTICE' is from date of issue",
+      "options": [
+        "7 days",
+        "one month",
+        "3 months"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "3 months"
+    },
+    {
+      "id": 353,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 5,
+      "q": "When the train is required to stop and the restriction is likely to last only for a day or less. Loco Pilot stop his train at",
+      "options": [
+        "30 m in rear of banner flag",
+        "Near the banner flag",
+        "1st man who shows the stop signal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "30 m in rear of banner flag"
+    },
+    {
+      "id": 354,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 6,
+      "q": "When the train is required to stop and the restriction likely to last only for a day or less, the placement of detonators will be-",
+      "options": [
+        "250-250-10-45RHS",
+        "600-600-10-10-45RHS",
+        "600-10-10-45 RHS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "600-600-10-10-45RHS"
+    },
+    {
+      "id": 355,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 7,
+      "q": "The display of two yellow light in a caution indicator is dispensed with in--type speed restriction.",
+      "options": [
+        "Permanent",
+        "Semi permanent",
+        "Temporary"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Permanent"
+    },
+    {
+      "id": 356,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 8,
+      "q": "When the train is required to stop and the restriction is likely to last for more than a day then ---- will be provided",
+      "options": [
+        "Stop indicator",
+        "Banner flag",
+        "Only red hand signal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Stop indicator"
+    },
+    {
+      "id": 357,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 9,
+      "q": "Before stop indicator, caution indicator is provided at a distance of ---",
+      "options": [
+        "1200 M",
+        "1170 M",
+        "800M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "1200 M"
+    },
+    {
+      "id": 358,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 10,
+      "q": "---- Board is provided if there is a sdg. outside the station limits",
+      "options": [
+        "S Board",
+        "C board",
+        "Warning board"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "S Board"
+    },
+    {
+      "id": 359,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 11,
+      "q": "Speed restriction are----- type",
+      "options": [
+        "Permanent",
+        "Temporary",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 360,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 12,
+      "q": "There are kind of speed restriction.",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "2"
+    },
+    {
+      "id": 361,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 13,
+      "q": "Caution indicator board provided at a distance of- from point obstruction.",
+      "options": [
+        "800M",
+        "1170M",
+        "1200M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "800M"
+    },
+    {
+      "id": 362,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 14,
+      "q": "Caution indicator board provided at a distance from the speed indicator is -",
+      "options": [
+        "1200 M",
+        "1170 M",
+        "800M"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "1170 M"
+    },
+    {
+      "id": 363,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 15,
+      "q": "Caution indicator board provided from 'S' marker is -",
+      "options": [
+        "1200 M",
+        "1170 M",
+        "800M"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "1170 M"
+    },
+    {
+      "id": 364,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 16,
+      "q": "After passing speed restriction zone, 1st board will be -",
+      "options": [
+        "T/P",
+        "T/G",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "T/P"
+    },
+    {
+      "id": 365,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 17,
+      "q": "T/P board provided at a distance from the point of obstruction -",
+      "options": [
+        "550M",
+        "700M",
+        "According to the length of the longest Passenger train running on the section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "According to the length of the longest Passenger train running on the section"
+    },
+    {
+      "id": 366,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 18,
+      "q": "After passing a 'C' Board, the next board is in D/L section.",
+      "options": [
+        "T board",
+        "C Board",
+        "T/P board"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "C Board"
+    },
+    {
+      "id": 367,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 19,
+      "q": "After noticing a 'C' board, the duty of LP is",
+      "options": [
+        "Extra vigilant",
+        "Stop the train",
+        "control the speed"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Extra vigilant"
+    },
+    {
+      "id": 368,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 20,
+      "q": "In case of less serious rail fracture, the speed of the train will be -",
+      "options": [
+        "10 Kmph",
+        "15 Kmph",
+        "20 Kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "20 Kmph"
+    },
+    {
+      "id": 369,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 21,
+      "q": "A gap more than 75 mm has formed in rail head is called -",
+      "options": [
+        "Serious rail fracture",
+        "Less serious rail facture",
+        "Not serious rail fracture"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Serious rail fracture"
+    },
+    {
+      "id": 370,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 22,
+      "q": "If rail closer less than 5.5M then speed of the train will be -",
+      "options": [
+        "10 Kmph",
+        "15 Kmph",
+        "20 Kmph"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "20 Kmph"
+    },
+    {
+      "id": 371,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 23,
+      "q": "If rail closer more than 5.5 M then speed of the train will be -",
+      "options": [
+        "10 Kmph",
+        "20 Kmph",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 372,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 24,
+      "q": "After stopping at stop indicator, train will start after -",
+      "options": [
+        "Stopping 1 min by day & 2 min by night",
+        "Noticing proceed hand signal",
+        "After releasing of train brakes"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Noticing proceed hand signal"
+    },
+    {
+      "id": 373,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 25,
+      "q": "Engineering stop order form No. for UP train is & for DN train is",
+      "options": [
+        "ED-9.39 & ED-9.40",
+        "ED-9.37 & ED-9.38",
+        "T/A511 & T/A 512"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "ED-9.37 & ED-9.38"
+    },
+    {
+      "id": 374,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 26,
+      "q": "In emergencies when banner flag can not be obtain in time----- will be displayed instead of banner flag",
+      "options": [
+        "Flare fuse",
+        "Red hand signal",
+        "White light"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Red hand signal"
+    },
+    {
+      "id": 375,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 27,
+      "q": "'C' board provided at intervals of 800M when the distance between C & T board exceed KM",
+      "options": [
+        "1",
+        "1.5",
+        "1.6"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "1.6"
+    },
+    {
+      "id": 376,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 28,
+      "q": "After passing 30M from speed indicator the speed of the train is-",
+      "options": [
+        "Speed mention in speed indicator",
+        "Resume normal speed",
+        "proceed cautiously"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Speed mention in speed indicator"
+    },
+    {
+      "id": 377,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 29,
+      "q": "A length of more than 150MM of the rail foot is broken off is known as -",
+      "options": [
+        "Less Serious fractured",
+        "Serious rail fractured",
+        "Can't say"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Serious rail fractured"
+    },
+    {
+      "id": 378,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 30,
+      "q": "In line used for trains carrying passengers, no additional points or crossing shall be inserted without the prior sanction of the -",
+      "options": [
+        "CRS",
+        "CSO",
+        "DRM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "CRS"
+    },
+    {
+      "id": 379,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 31,
+      "q": "The speed of train at vulnerable place is -",
+      "options": [
+        "Proceed cautiously",
+        "Stop the train",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Normal"
+    },
+    {
+      "id": 380,
+      "chapter": "CHAPTER X TO XIV & XV (P-Way)",
+      "ch_q": 32,
+      "q": "Indication for LP that he pass the vulnerable place is -",
+      "options": [
+        "T/G board",
+        "T board",
+        "T/G board"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "T board"
+    },
+    {
+      "id": 381,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 1,
+      "q": "Every Loco Pilot/Motorman and Asstt. Guard of Running train while passing manned level crossing. They should exhibit hand signal towards the gate man.",
+      "options": [
+        "Only observe gatemen",
+        "Green",
+        "Stop"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Only observe gatemen"
+    },
+    {
+      "id": 382,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 2,
+      "q": "While passing manned level crossing gate, engine crew should observe the gate man signal, for...",
+      "options": [
+        "Safe running of train",
+        "Repeating guard signal",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Safe running of train"
+    },
+    {
+      "id": 383,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 3,
+      "q": "While passing manned level crossing, gate, gateman exhibits what type of signal at night towards the approaching train?",
+      "options": [
+        "Danger",
+        "Caution",
+        "No light"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "No light"
+    },
+    {
+      "id": 384,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 4,
+      "q": "If a gate man noticed that a train has parted then he will",
+      "options": [
+        "Attract the attention of the engine crew by shouting & gesticulating",
+        "Show danger hand signal",
+        "Show proceed hand signal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Attract the attention of the engine crew by shouting & gesticulating"
+    },
+    {
+      "id": 385,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 5,
+      "q": "Whenever the train approaching a non interlock manned LC gate and facing a banner flag across the track, means -",
+      "options": [
+        "Gate is closed",
+        "Gate is open",
+        "Gate barrier broken"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Gate is open"
+    },
+    {
+      "id": 386,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 6,
+      "q": "Before passing a gate stop signal if engine explodes one detonator, it indicates",
+      "options": [
+        "Gate may be open and be ready to stop before gate",
+        "Gate may be open and pass very cautiously",
+        "Pass the gate cautiously up to 1.5 KM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Gate may be open and be ready to stop before gate"
+    },
+    {
+      "id": 387,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 7,
+      "q": "Whenever the LP pass a non inter lock manned L/C gate whose gate boom/barrier is broken stop his trains at a distance------",
+      "options": [
+        "Nearer to the gate",
+        "30 meter before the gate",
+        "No need to stop"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "30 meter before the gate"
+    },
+    {
+      "id": 388,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 8,
+      "q": "Any level crossing gate if gate man available and gate is open for road traffic to show a stop hand signal towards the approaching train, it is ----",
+      "options": [
+        "Mandatory",
+        "Not mandatory",
+        "occasionally"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Mandatory"
+    },
+    {
+      "id": 389,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 9,
+      "q": "If gateman not responding then issuing of caution order to the LP is ---",
+      "options": [
+        "Not required",
+        "To be required",
+        "Verbal order"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "To be required"
+    },
+    {
+      "id": 390,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 10,
+      "q": "If any obstruction at manned level crossing may secure by-",
+      "options": [
+        "The signal protecting the gate are kept at ON",
+        "Show stop hand signal towards the approaching train",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 391,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 11,
+      "q": "If a manned L/C gate gateman incapacitated to perform his further duty, Loco Pilot should ----",
+      "options": [
+        "Depute his ALP/AG/Guard to close the gate against road traffic",
+        "Only give a memo at next station",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Depute his ALP/AG/Guard to close the gate against road traffic"
+    },
+    {
+      "id": 392,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 12,
+      "q": "Height gauges is a arrangement -",
+      "options": [
+        "To protect OHE and other equipment at level crossing.",
+        "To check the width of the vehicle passing level crossing",
+        "For safe running of train"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "To protect OHE and other equipment at level crossing."
+    },
+    {
+      "id": 393,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 13,
+      "q": "Whenever a running through train gate man show signal towards the Loco Pilot outside the station limit-",
+      "options": [
+        "No Signal",
+        "Proceed Signal",
+        "Danger signal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "No Signal"
+    },
+    {
+      "id": 394,
+      "chapter": "CHAPTER XVI (Level Crossings)",
+      "ch_q": 14,
+      "q": "If gate boom defective caution order given to the LP for ---",
+      "options": [
+        "Frequent whistle",
+        "Stopping is required before the L/C gate",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Both"
+    },
+    {
+      "id": 395,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 1,
+      "q": "Safety radius of OHE is -",
+      "options": [
+        "2 M",
+        "3M",
+        "4M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "2 M"
+    },
+    {
+      "id": 396,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 2,
+      "q": "How many types of blocks required for maintenance work on electric installation -",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 397,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 3,
+      "q": "During N/T if LP unable to contact SCR/TPC via emergency socket then the speed of the train will be KMPH",
+      "options": [
+        "15/10",
+        "25/10",
+        "35/20"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "15/10"
+    },
+    {
+      "id": 398,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 4,
+      "q": "Before N/S first warning board is -",
+      "options": [
+        "5000M",
+        "500 M",
+        "250M"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "500 M"
+    },
+    {
+      "id": 399,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 5,
+      "q": "After passing N/S board is provided.",
+      "options": [
+        "Raise panto",
+        "Close DJ",
+        "Elect Loco stop"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Close DJ"
+    },
+    {
+      "id": 400,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 6,
+      "q": "The shortest section of OHE which is required manual operation is called -",
+      "options": [
+        "Elementary Section",
+        "Sector",
+        "Sub sector"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Elementary Section"
+    },
+    {
+      "id": 401,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 7,
+      "q": "Through Emergency telephone it can be contact to -",
+      "options": [
+        "TLC",
+        "TPC",
+        "SCR"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "TPC"
+    },
+    {
+      "id": 402,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 8,
+      "q": "Normally bridging interrupter remain in condition.",
+      "options": [
+        "Close",
+        "Open",
+        "Neutral section"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Open"
+    },
+    {
+      "id": 403,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 9,
+      "q": "interrupter is remaining in close condition normally.",
+      "options": [
+        "Paralleling",
+        "Bridging",
+        "Both"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Paralleling"
+    },
+    {
+      "id": 404,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 10,
+      "q": "RCC stand for -",
+      "options": [
+        "Radio remote centre",
+        "Remote control centre",
+        "Railway control centre"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Remote control centre"
+    },
+    {
+      "id": 405,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 11,
+      "q": "Danger zone means danger to health is meter from live equipment",
+      "options": [
+        "2M",
+        "3M",
+        "4M"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "2M"
+    },
+    {
+      "id": 406,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 12,
+      "q": "The supply control post, where the incoming feeder lines from grid sub-station are terminated is called -",
+      "options": [
+        "SSP",
+        "SP",
+        "FP"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "FP"
+    },
+    {
+      "id": 407,
+      "chapter": "CHAPTER XVII (OHE & Traction)",
+      "ch_q": 13,
+      "q": "The shortest section of OHE which insulated and dead is called -",
+      "options": [
+        "Section insulator",
+        "Neutral section",
+        "Interrupter"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Neutral section"
+    },
+    {
+      "id": 408,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 1,
+      "q": "Accidents have been classified in categories from 'A' to 'R' excluding-",
+      "options": [
+        "I & O",
+        "I & E",
+        "E & O"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "I & O"
+    },
+    {
+      "id": 409,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 2,
+      "q": "What should be the value of damage of railway property for a serious accident-",
+      "options": [
+        "2 Crore",
+        "25 lakhs",
+        "More than 2 crore"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "More than 2 crore"
+    },
+    {
+      "id": 410,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 3,
+      "q": "No. of blast of hooter for turning out ART with ARME is-",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "5"
+    },
+    {
+      "id": 411,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 4,
+      "q": "No. of blast of hooter for turning out only ART -",
+      "options": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "3"
+    },
+    {
+      "id": 412,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 5,
+      "q": "No. of blast of hooter for OHE trouble is -",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "2"
+    },
+    {
+      "id": 413,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 6,
+      "q": "In a double exit siding, target time for turnout of ARME and ART is -",
+      "options": [
+        "25 mnts.",
+        "30 mnts.",
+        "15 mnts."
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "15 mnts."
+    },
+    {
+      "id": 414,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 7,
+      "q": "The target time for turnout of ART from base station to the site of accident by day is-",
+      "options": [
+        "25 mnts.",
+        "30 mnts.",
+        "45 mnts."
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "30 mnts."
+    },
+    {
+      "id": 415,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 8,
+      "q": "The target time for turnout of ART from base station by night is -",
+      "options": [
+        "30 mnts.",
+        "45 mnts.",
+        "60 mnts."
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "45 mnts."
+    },
+    {
+      "id": 416,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 9,
+      "q": "Duration of single blast of hooter for OHE trouble is -",
+      "options": [
+        "9 seconds",
+        "60 seconds",
+        "120 seconds"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "120 seconds"
+    },
+    {
+      "id": 417,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 10,
+      "q": "'Engine failure' is classified as an accident of class -",
+      "options": [
+        "J",
+        "K",
+        "L"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "L"
+    },
+    {
+      "id": 418,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 11,
+      "q": "SPAD is classified as-",
+      "options": [
+        "Class 'A' accident",
+        "Class 'G' accident",
+        "Class 'H' accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Class 'H' accident"
+    },
+    {
+      "id": 419,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 12,
+      "q": "Rail fracture is classified as -",
+      "options": [
+        "Class 'J' accident",
+        "Class 'K' accident",
+        "Class 'L' accident"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'J' accident"
+    },
+    {
+      "id": 420,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 13,
+      "q": "Train running over cattle is classified as -",
+      "options": [
+        "Class 'N' accident",
+        "Class 'Q' accident",
+        "Class 'R' accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Class 'R' accident"
+    },
+    {
+      "id": 421,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 14,
+      "q": "Fire in trains is classified as-",
+      "options": [
+        "Class 'B' accident",
+        "Class 'C' accident",
+        "Class 'D' accident"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'B' accident"
+    },
+    {
+      "id": 422,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 15,
+      "q": "No tension in OHE for 5 minutes is classified as-",
+      "options": [
+        "Class 'J' accident",
+        "Class 'L' accident",
+        "Class 'M' accident"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Class 'L' accident"
+    },
+    {
+      "id": 423,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 16,
+      "q": "Train entering a block section without a proper authority to proceed is classified as-",
+      "options": [
+        "Class 'G' accident",
+        "Class 'H' accident",
+        "Class 'M' accident"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'G' accident"
+    },
+    {
+      "id": 424,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 17,
+      "q": "Train parting is classified as -",
+      "options": [
+        "Class 'H'",
+        "Class 'J'",
+        "Class 'L'"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Class 'J'"
+    },
+    {
+      "id": 425,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 18,
+      "q": "Person run over by a train is classified as -",
+      "options": [
+        "Class 'P' accident",
+        "Class 'Q' accident",
+        "Class 'R' accident"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'P' accident"
+    },
+    {
+      "id": 426,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 19,
+      "q": "Failure of signal is classified as -",
+      "options": [
+        "Class 'M'",
+        "Class 'N'",
+        "Class 'P'"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'M'"
+    },
+    {
+      "id": 427,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 20,
+      "q": "Averted collision is classified as -",
+      "options": [
+        "Class 'E'",
+        "Class 'F'",
+        "Class 'G'"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "Class 'F'"
+    },
+    {
+      "id": 428,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 21,
+      "q": "Collisions of train is classified as -",
+      "options": [
+        "Class 'A'",
+        "Class 'B'",
+        "Class 'C'"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Class 'A'"
+    },
+    {
+      "id": 429,
+      "chapter": "ACCIDENT MANUAL & OPM",
+      "ch_q": 22,
+      "q": "Derailment of train is classified as -",
+      "options": [
+        "Class 'B'",
+        "Class 'C'",
+        "Class 'D'"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "Class 'D'"
+    },
+    {
+      "id": 430,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 1,
+      "q": "A dead electric locomotive is calculated to be equivalent to",
+      "options": [
+        "2 four wheeler units",
+        "3 four wheeler units",
+        "4 four wheeler units"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "2 four wheeler units"
+    },
+    {
+      "id": 431,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 2,
+      "q": "A passenger train should not arrived at a station more than",
+      "options": [
+        "10 minutes before time",
+        "05 minutes before time",
+        "15 minutes before time"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "05 minutes before time"
+    },
+    {
+      "id": 432,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 3,
+      "q": "Averted collision is a",
+      "options": [
+        "E-class Accident",
+        "F-class Accident",
+        "C-class Accident"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "F-class Accident"
+    },
+    {
+      "id": 433,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 4,
+      "q": "C-class ODC is restricted to run",
+      "options": [
+        "At night",
+        "At Day",
+        "No restriction"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "At night"
+    },
+    {
+      "id": 434,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 5,
+      "q": "For movement of A-class ODC load permission is required from",
+      "options": [
+        "CRS",
+        "COM",
+        "DRM"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "COM"
+    },
+    {
+      "id": 435,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 6,
+      "q": "For movement of B-class ODC load permission is required from",
+      "options": [
+        "CRS",
+        "COM",
+        "DRM"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "COM"
+    },
+    {
+      "id": 436,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 7,
+      "q": "For movement of C-class ODC load permission is required from",
+      "options": [
+        "CRS",
+        "COM",
+        "DRM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "CRS"
+    },
+    {
+      "id": 437,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 8,
+      "q": "If Speedometer becomes defective enroute, loco pilot should work the train at a speed",
+      "options": [
+        "10% less than max. permissible speed",
+        "10% less than permissible speed",
+        "10% less than the booked speed"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "10% less than the booked speed"
+    },
+    {
+      "id": 438,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 9,
+      "q": "In case of late running of a passenger train if it is required to be started earlier from a station, a warning bell should be sounded",
+      "options": [
+        "3 Minutes before start",
+        "5 Minutes before start",
+        "10 Minutes before start"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "3 Minutes before start"
+    },
+    {
+      "id": 439,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 10,
+      "q": "Maximum permissible speed is",
+      "options": [
+        "More than booked speed",
+        "Less than booked speed",
+        "Equal to book speed"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "More than booked speed"
+    },
+    {
+      "id": 440,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 11,
+      "q": "Maximum permissible speed is fixed by",
+      "options": [
+        "COM",
+        "CRS",
+        "CSO"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "CRS"
+    },
+    {
+      "id": 441,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 12,
+      "q": "Minimum brake power of a goods train from originating station is",
+      "options": [
+        "75%",
+        "85%",
+        "90%"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "correct_text": "85%"
+    },
+    {
+      "id": 442,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 13,
+      "q": "Speed of non-vacuum brake coaching train is",
+      "options": [
+        "40KMPH",
+        "32KMPH",
+        "50KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "40KMPH"
+    },
+    {
+      "id": 443,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 14,
+      "q": "Speed of non-vacuum brake goods train is",
+      "options": [
+        "40KMPH",
+        "30KMPH",
+        "25KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "25KMPH"
+    },
+    {
+      "id": 444,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 15,
+      "q": "Standard III is a kind of interlocking in which interlocking of signals",
+      "options": [
+        "Must be direct",
+        "May be in-direct or direct",
+        "Must be in-direct"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "Must be direct"
+    },
+    {
+      "id": 445,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 16,
+      "q": "The speed of C-class ODC is",
+      "options": [
+        "25/15 KMPH",
+        "40/15 KMPH",
+        "25/8 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "25/8 KMPH"
+    },
+    {
+      "id": 446,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 17,
+      "q": "To attach a four wheeler on passenger train permission is required from",
+      "options": [
+        "COM",
+        "DOM",
+        "DRM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "correct_text": "COM"
+    },
+    {
+      "id": 447,
+      "chapter": "MISCELLANEOUS",
+      "ch_q": 18,
+      "q": "Train running into road traffic is a",
+      "options": [
+        "F-class Accident",
+        "B-class Accident",
+        "C-class Accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "correct_text": "C-class Accident"
+    }
+  ]
+}
