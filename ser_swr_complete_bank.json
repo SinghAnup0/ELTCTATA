@@ -83,8 +83,8 @@
         "Block overlap"
       ],
       "answer": 0,
-      "verified": "Signal overlap",
-      "marked": "Signal overlap",
+      "verified": "Block overlap",
+      "marked": "Block overlap",
       "status": "Correct",
       "ref": "G&SR 3.40 (120m in MACLS, 180m in TAST)"
     },
