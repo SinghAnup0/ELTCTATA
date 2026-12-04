@@ -1,0 +1,5231 @@
+{
+  "title": "SOUTH EASTERN RAILWAY — ELTC TATANAGAR SWR COMPLETE QUESTION BANK",
+  "counts": {
+    "mcqs": 174,
+    "blanks": 111,
+    "descriptive": 33,
+    "short_notes": 15,
+    "total": 333
+  },
+  "mcqs": [
+    {
+      "id": 1,
+      "category": "Signalling",
+      "pages": "P.1",
+      "q": "When more than one aspect is exhibited by a manual stop signal, the Loco Pilot shall follow:",
+      "options": [
+        "Most restrictive aspect of the signal post",
+        "Most restrictive aspect out of the aspects displayed",
+        "The caution aspect"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Most restrictive aspect of the signal post",
+      "marked": "Most restrictive aspect of the signal post",
+      "status": "Correct",
+      "ref": "G&SR 3.74 (Treated as Danger/Red)"
+    },
+    {
+      "id": 2,
+      "category": "Signalling",
+      "pages": "P.27, 33, 34, 40",
+      "q": "If a manual stop signal shows Yellow and Green continuously, the Loco Pilot should obey:",
+      "options": [
+        "Yellow signal",
+        "Green signal",
+        "Red signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Red signal",
+      "marked": "Red signal",
+      "status": "Correct",
+      "ref": "G&SR 3.74 (Most restrictive aspect of the post)"
+    },
+    {
+      "id": 3,
+      "category": "Signalling",
+      "pages": "P.1, 6, 33, 34",
+      "q": "Block overlap is provided for:",
+      "options": [
+        "Taking off Home signal",
+        "Granting Line Clear for a train",
+        "Taking off the Last Stop Signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Granting Line Clear for a train",
+      "marked": "Granting Line Clear for a train",
+      "status": "Correct",
+      "ref": "G&SR 3.40 (180m in MACLS, 400m in TAST)"
+    },
+    {
+      "id": 4,
+      "category": "Signalling",
+      "pages": "P.19, 21",
+      "q": "Normally block overlap is reckoned / provided from:",
+      "options": [
+        "Home signal",
+        "First Stop Signal",
+        "Last Stop Signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "First Stop Signal",
+      "marked": "First Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 3.40"
+    },
+    {
+      "id": 5,
+      "category": "Signalling",
+      "pages": "P.32",
+      "q": "The adequate distance beyond the Home signal is called:",
+      "options": [
+        "Signal overlap",
+        "Trap siding",
+        "Block overlap"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Signal overlap",
+      "marked": "Signal overlap",
+      "status": "Correct",
+      "ref": "G&SR 3.40 (120m in MACLS, 180m in TAST)"
+    },
+    {
+      "id": 6,
+      "category": "Signalling",
+      "pages": "P.11, 15, 23",
+      "q": "In MOMA (MACLS) signalling territory, Signal overlap / Block overlap beyond the stop signal is:",
+      "options": [
+        "120 M",
+        "180 M",
+        "400 M"
+      ],
+      "answer": 0,
+      "answer_letter": "A / B",
+      "verified": "180 M (Block Overlap) / 120 M (Signal Overlap)",
+      "marked": "180 M (Block) / 120 M (Signal)",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 7,
+      "category": "Signalling",
+      "pages": "P.2, 6",
+      "q": "Effective substitute for signal overlap is:",
+      "options": [
+        "Catch siding",
+        "Dead end",
+        "Sand hump"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Sand hump",
+      "marked": "Sand hump",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 8,
+      "category": "Signalling",
+      "pages": "P.2, 6, 40",
+      "q": "Shunt signal can be placed below any stop signal except:",
+      "options": [
+        "Last Stop Signal",
+        "First Stop Signal",
+        "Distant signal / Starter signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "First Stop Signal",
+      "marked": "First Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 3.14"
+    },
+    {
+      "id": 9,
+      "category": "Signalling",
+      "pages": "P.23",
+      "q": "Shunt signal may be provided below:",
+      "options": [
+        "First Stop Signal",
+        "First and Last Stop Signal",
+        "Last Stop Signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Last Stop Signal",
+      "marked": "Last Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 3.14 (Can be placed below LSS, not FSS)"
+    },
+    {
+      "id": 10,
+      "category": "Signalling",
+      "pages": "P.25",
+      "q": "Which signal cannot be provided below the First Stop Signal?",
+      "options": [
+        "Calling-on signal",
+        "Shunt signal",
+        "Warner signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Shunt signal",
+      "marked": "Shunt signal",
+      "status": "Correct",
+      "ref": "G&SR 3.14"
+    },
+    {
+      "id": 11,
+      "category": "Signalling",
+      "pages": "P.11, 15, 24",
+      "q": "Which of the following stop signals cannot be used for shunting purposes?",
+      "options": [
+        "Starter",
+        "Calling-on",
+        "Last Stop Signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Last Stop Signal",
+      "marked": "Last Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 5.13"
+    },
+    {
+      "id": 12,
+      "category": "Signalling",
+      "pages": "P.25",
+      "q": "Except shunt signals, the fixed signals used for shunting are:",
+      "options": [
+        "Calling-on signal",
+        "Starter, other than Last Stop Signal",
+        "Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Both (Calling-on & Starter other than LSS)",
+      "marked": "Both",
+      "status": "Correct",
+      "ref": "G&SR 5.13"
+    },
+    {
+      "id": 13,
+      "category": "Signalling",
+      "pages": "P.4, 40",
+      "q": "An indication for a point outside the station limit is:",
+      "options": [
+        "'S' indicator",
+        "'S' marker",
+        "Stop board"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "'S' indicator",
+      "marked": "'S' indicator",
+      "status": "Correct",
+      "ref": "SER SWR / SEM (Siding/Outlying point indicator)"
+    },
+    {
+      "id": 14,
+      "category": "Signalling",
+      "pages": "P.7",
+      "q": "Fixed dummy Red signal can be passed with:",
+      "options": [
+        "Proceed hand signal",
+        "T/806",
+        "T/369(3b)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Proceed hand signal (or Authority as per SWR)",
+      "marked": "Proceed hand signal",
+      "status": "Correct",
+      "ref": "SER SWR"
+    },
+    {
+      "id": 15,
+      "category": "Signalling",
+      "pages": "P.7",
+      "q": "Minimum equipment of signals at a 'C' class D/L station (MACLS) is:",
+      "options": [
+        "Outer, Home",
+        "Outer, Home and Starter",
+        "Distant & Home"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Distant & Home",
+      "marked": "Distant & Home",
+      "status": "Correct",
+      "ref": "G&SR 3.25 (TAST C-class: Warner & Home)"
+    },
+    {
+      "id": 16,
+      "category": "Signalling",
+      "pages": "P.23",
+      "q": "Minimum equipment of signals in 'B' class MOMA (MACLS) D/L section is:",
+      "options": [
+        "Distant, Home",
+        "Warner, Home",
+        "Distant, Home, Starter"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Distant, Home, Starter",
+      "marked": "Distant, Home, Starter",
+      "status": "Correct",
+      "ref": "G&SR 3.25"
+    },
+    {
+      "id": 17,
+      "category": "Signalling",
+      "pages": "P.28",
+      "q": "Minimum equipment of signals in 'B' class double line TAST is:",
+      "options": [
+        "Outer, Home",
+        "Outer, Warner below main Home, Starter",
+        "Outer, Home, Starter"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Outer, Home, Starter",
+      "marked": "Outer, Home, Starter",
+      "status": "Correct",
+      "ref": "G&SR 3.25"
+    },
+    {
+      "id": 18,
+      "category": "Signalling",
+      "pages": "P.7, 29",
+      "q": "Normal aspect of colour light Distant signal, if combined with Last Stop Signal, is:",
+      "options": [
+        "Caution (One Yellow)",
+        "Proceed",
+        "Stop dead (Red / Danger)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Stop dead (Red / Danger)",
+      "marked": "Stop dead / Danger",
+      "status": "Correct",
+      "ref": "G&SR 3.07 (Combined with stop signal)"
+    },
+    {
+      "id": 19,
+      "category": "Signalling",
+      "pages": "P.25",
+      "q": "The normal aspect of Distant signal where two Distant signals (Double Distant) are provided is:",
+      "options": [
+        "Stop",
+        "Proceed",
+        "Attention"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Attention (Outer Distant = Attention; Inner Distant = Caution)",
+      "marked": "Attention",
+      "status": "Correct",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 20,
+      "category": "Signalling",
+      "pages": "P.7, 9",
+      "q": "When shunting is permitted, the Shunting Permitted Indicator (SPI) will display during night:",
+      "options": [
+        "2 Yellow lights",
+        "Yellow cross light",
+        "Green light"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Yellow cross light",
+      "marked": "Yellow cross light",
+      "status": "Correct",
+      "ref": "G&SR 3.14 / SEM"
+    },
+    {
+      "id": 21,
+      "category": "Signalling",
+      "pages": "P.9",
+      "q": "Sequence of taking off colour light signals for a run-through train is:",
+      "options": [
+        "Adv. Starter, Starter & Home (Reverse)",
+        "Home, Adv. Starter & Starter",
+        "Starter, Home & Adv. Starter"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Adv. Starter, Starter & Home (Note: none of A/B/C exact; taking off is from outermost departure inwards)",
+      "marked": "Adv. Starter, Starter & Home (Reverse)",
+      "status": "Corrected",
+      "ref": "G&SR 3.38 (Taking off order: LSS -> Starter -> Home -> Distant)"
+    },
+    {
+      "id": 22,
+      "category": "Signalling",
+      "pages": "P.19",
+      "q": "Sequence of taking off departure signals is:",
+      "options": [
+        "Starter then Advance Starter",
+        "Advance Starter then Starter",
+        "Starter and Advance Starter at a time"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Advance Starter then Starter",
+      "marked": "Advance Starter then Starter",
+      "status": "Correct",
+      "ref": "G&SR 3.38"
+    },
+    {
+      "id": 23,
+      "category": "Signalling",
+      "pages": "P.9",
+      "q": "When main signal is showing Red, the aspect of its colour light Repeating signal will be:",
+      "options": [
+        "Yellow",
+        "Green",
+        "Red"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Yellow (Caution)",
+      "marked": "Yellow",
+      "status": "Correct",
+      "ref": "G&SR 3.16"
+    },
+    {
+      "id": 24,
+      "category": "Signalling",
+      "pages": "P.35, 40",
+      "q": "Normal aspect of colour light Repeating signal is:",
+      "options": [
+        "Proceed",
+        "Caution",
+        "Attention"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Caution (Yellow)",
+      "marked": "Caution",
+      "status": "Correct",
+      "ref": "G&SR 3.16"
+    },
+    {
+      "id": 25,
+      "category": "Signalling",
+      "pages": "P.31",
+      "q": "Repeating signal in colour light signalling territory is indicated by:",
+      "options": [
+        "Letter 'R' in black on white circular disc",
+        "Letter 'R' in black on yellow circular disc",
+        "Letter 'R' illuminated against black background"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Letter 'R' in black on yellow circular disc (or illuminated 'R' on black background in CLS)",
+      "marked": "Letter 'R' illuminated against black background",
+      "status": "Correct",
+      "ref": "G&SR 3.16"
+    },
+    {
+      "id": 26,
+      "category": "Signalling",
+      "pages": "P.35",
+      "q": "When a signal is not visible during the whole time approaching towards it, there may be provision of:",
+      "options": [
+        "Repeating signal",
+        "Co-acting signal",
+        "Warner signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Co-acting signal",
+      "marked": "Co-acting signal",
+      "status": "Correct",
+      "ref": "G&SR 3.15"
+    },
+    {
+      "id": 27,
+      "category": "Signalling",
+      "pages": "P.11",
+      "q": "A multiple aspect stop signal must exhibit:",
+      "options": [
+        "At least two aspects",
+        "At least three aspects",
+        "At least four aspects"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "At least three aspects (Red, Yellow, Green)",
+      "marked": "At least three aspects",
+      "status": "Correct",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 28,
+      "category": "Signalling",
+      "pages": "P.25",
+      "q": "The aspect of 'Proceed and be prepared to pass the next signal at restricted speed' is:",
+      "options": [
+        "Proceed",
+        "Attention",
+        "Caution"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Attention (Double Yellow)",
+      "marked": "Attention",
+      "status": "Correct",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 29,
+      "category": "Signalling",
+      "pages": "P.13, 17",
+      "q": "IBS (Intermediate Block Stop) signal is provided:",
+      "options": [
+        "Only on D/L",
+        "Only on S/L",
+        "Both on D/L & S/L"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Both on D/L & S/L",
+      "marked": "Both on D/L & S/L",
+      "status": "Correct",
+      "ref": "G&SR 3.75"
+    },
+    {
+      "id": 30,
+      "category": "Signalling",
+      "pages": "P.19",
+      "q": "First Stop Signal may be:",
+      "options": [
+        "Home",
+        "Outer",
+        "a) & b) both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "a) & b) both (Outer in TAST, Home in MACLS)",
+      "marked": "a) & b) both",
+      "status": "Correct",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 31,
+      "category": "Signalling",
+      "pages": "P.30, 32, 34",
+      "q": "The Last Stop Signal of a station may be:",
+      "options": [
+        "Advance Starter only",
+        "Starter only / Advance Starter & Starter",
+        "Advance Starter, Starter and Home signal also"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Advance Starter, Starter and Home signal also",
+      "marked": "Advance Starter, Starter and Home signal also",
+      "status": "Correct",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 32,
+      "category": "Signalling",
+      "pages": "P.25, 38",
+      "q": "Bobbing signal means:",
+      "options": [
+        "Glowing and extinguishing of one aspect of the signal post",
+        "Glowing and extinguishing of more than one aspect of the signal post",
+        "Continuous glowing of more than one aspect of the signal post"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Glowing and extinguishing of more than one aspect of the signal post",
+      "marked": "Glowing and extinguishing of more than one aspect of the signal post",
+      "status": "Correct",
+      "ref": "G&SR 3.74 (1 aspect = Flickering; >1 aspect = Bobbing)"
+    },
+    {
+      "id": 33,
+      "category": "Signalling",
+      "pages": "P.28",
+      "q": "The 'P' marker is placed:",
+      "options": [
+        "In all Distant signals",
+        "In all Warner signals",
+        "In colour light Distant signal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "In colour light Distant signal (standalone, not combined with Stop signal)",
+      "marked": "In colour light Distant signal",
+      "status": "Correct",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 34,
+      "category": "Signalling",
+      "pages": "P.30, 35",
+      "q": "Visibility distance of a loop line Starter is:",
+      "options": [
+        "200 m",
+        "300 m",
+        "400 m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "200 m",
+      "marked": "200 m",
+      "status": "Correct",
+      "ref": "Signal Engineering Manual (SEM)"
+    },
+    {
+      "id": 35,
+      "category": "Signalling",
+      "pages": "P.31, 37",
+      "q": "If there is 'No Light' in a Distant signal, the Loco Pilot should:",
+      "options": [
+        "Need not stop, proceed cautiously",
+        "Stop the train and ensure 'P' marker, then proceed cautiously",
+        "According to LP's judgment"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Stop the train, identify 'P' marker (or treat as most restrictive aspect of post) & proceed cautiously",
+      "marked": "Stop the train and ensure 'P' marker, then proceed cautiously",
+      "status": "Correct",
+      "ref": "G&SR 3.74"
+    },
+    {
+      "id": 36,
+      "category": "Signalling",
+      "pages": "P.32",
+      "q": "Gate stop signal in Automatic Block territory is identified by:",
+      "options": [
+        "GSA marker",
+        "'G' marker",
+        "Illuminated 'A' & 'G' marker"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Illuminated 'A' & 'G' marker",
+      "marked": "Illuminated 'A' & 'G' marker",
+      "status": "Correct",
+      "ref": "G&SR 9.02 / Auto Rules"
+    },
+    {
+      "id": 37,
+      "category": "Signalling",
+      "pages": "P.38",
+      "q": "Advance Starter may show Yellow — the statement is:",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "CONFLICTING"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "TRUE (In MACLS/Auto territory where Advance Starter is combined with Distant/Auto)",
+      "marked": "TRUE",
+      "status": "Correct",
+      "ref": "G&SR 3.07 / 3.08"
+    },
+    {
+      "id": 38,
+      "category": "Signalling",
+      "pages": "P.19",
+      "q": "Starter indicator is for the guidance of:",
+      "options": [
+        "Loco Pilot",
+        "Guard & Loco Pilot",
+        "Guard"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Guard",
+      "marked": "Guard",
+      "status": "Correct",
+      "ref": "SER SWR"
+    },
+    {
+      "id": 39,
+      "category": "Signalling",
+      "pages": "P.25",
+      "q": "Trap indicator has lights of:",
+      "options": [
+        "Red & White light",
+        "Red & Green light",
+        "Green & White light"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Red & Green light",
+      "marked": "Red & Green light",
+      "status": "Correct",
+      "ref": "G&SR 3.18 (Red = Trap Open; Green = Trap Closed)"
+    },
+    {
+      "id": 40,
+      "category": "Signalling",
+      "pages": "P.38",
+      "q": "Point indicator has aspects of:",
+      "options": [
+        "Red & Green",
+        "Red & White",
+        "White & Green"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "White & Green (White = Main line; Green = Turnout)",
+      "marked": "White & Green",
+      "status": "Correct",
+      "ref": "G&SR 3.18"
+    },
+    {
+      "id": 41,
+      "category": "Signalling",
+      "pages": "P.33, 34",
+      "q": "Point indicator and Trap indicator have a common aspect of:",
+      "options": [
+        "RED",
+        "WHITE",
+        "GREEN"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "GREEN",
+      "marked": "GREEN",
+      "status": "Correct",
+      "ref": "G&SR 3.18"
+    },
+    {
+      "id": 42,
+      "category": "Authorities & Forms",
+      "pages": "P.1",
+      "q": "The prescribed Form No. of Nil Caution Order is:",
+      "options": [
+        "T/A 409",
+        "T/B 409",
+        "T 409"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/A 409",
+      "marked": "T/A 409",
+      "status": "Correct",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 43,
+      "category": "Authorities & Forms",
+      "pages": "P.38",
+      "q": "Reminder Caution Order has been numbered as:",
+      "options": [
+        "T/409",
+        "T/A 409",
+        "T/B 409"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/B 409",
+      "marked": "T/B 409",
+      "status": "Correct",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 44,
+      "category": "Authorities & Forms",
+      "pages": "P.40",
+      "q": "Caution Order indicates to the Loco Pilot about:",
+      "options": [
+        "Permanent speed restriction",
+        "Semi-permanent speed restriction",
+        "Temporary speed restriction"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Temporary speed restriction",
+      "marked": "Temporary speed restriction",
+      "status": "Correct",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 45,
+      "category": "Authorities & Forms",
+      "pages": "P.34",
+      "q": "Any correction in the Caution Order shall be done:",
+      "options": [
+        "By overwriting provided attested by SM",
+        "Overwriting is not allowed in any case",
+        "Correction can be done neatly without overwriting with attestation of SM"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Correction can be done neatly without overwriting with attestation of SM",
+      "marked": "Correction neatly without overwriting with SM attestation",
+      "status": "Correct",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 46,
+      "category": "Authorities & Forms",
+      "pages": "P.1",
+      "q": "Normal authority to proceed in Single Line Token System is:",
+      "options": [
+        "Tangible authority",
+        "Tangible authority & taking off Last Stop Signal",
+        "Taking off Last Stop Signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Tangible authority & taking off Last Stop Signal",
+      "marked": "Tangible authority & taking off LSS",
+      "status": "Correct",
+      "ref": "G&SR 1.02 / Block Working"
+    },
+    {
+      "id": 47,
+      "category": "Authorities & Forms",
+      "pages": "P.32",
+      "q": "Normal authority to proceed in Single Line Tokenless System is:",
+      "options": [
+        "Tangible authority",
+        "Taking off Last Stop Signal",
+        "Tangible authority & taking off LSS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Taking off Last Stop Signal",
+      "marked": "Taking off Last Stop Signal",
+      "status": "Correct",
+      "ref": "Tokenless Block Working"
+    },
+    {
+      "id": 48,
+      "category": "Authorities & Forms",
+      "pages": "P.1, 36",
+      "q": "If a train has stopped after passing the departure signal of a station other than the LSS, then LP will get to start his train:",
+      "options": [
+        "T/369(3b)",
+        "T/512",
+        "T/511"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/511 (Written authority to start from non-signalled portion beyond starter)",
+      "marked": "T/511",
+      "status": "Correct",
+      "ref": "G&SR 5.11 / SER SWR"
+    },
+    {
+      "id": 49,
+      "category": "Authorities & Forms",
+      "pages": "P.28",
+      "q": "If a train has stopped after passing a defective Starter signal at ON, the authority will be:",
+      "options": [
+        "T/369(1)",
+        "T/511",
+        "T/509"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/511",
+      "marked": "T/511",
+      "status": "Correct",
+      "ref": "G&SR 5.11"
+    },
+    {
+      "id": 50,
+      "category": "Authorities & Forms",
+      "pages": "P.1, 36",
+      "q": "T/B 602 is an authority to open communication during total interruption in:",
+      "options": [
+        "S/L Absolute system of working",
+        "S/L Automatic system of working",
+        "In both S/L Auto and Absolute"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "S/L Absolute system (also used in S/L Auto per SER SWR)",
+      "marked": "In both S/L Auto and Absolute",
+      "status": "Correct",
+      "ref": "G&SR 6.02 / SER SWR"
+    },
+    {
+      "id": 51,
+      "category": "Authorities & Forms",
+      "pages": "P.2, 6, 7, 21, 30, 41",
+      "q": "For piloting a train which has stopped after passing the reception stop signal, the authority is:",
+      "options": [
+        "T/369(3b)",
+        "T/369(1)",
+        "T/510 (or T/509)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/510 (Pilot-in Memo; note T/509 is for obstructed line)",
+      "marked": "T/510 (P.2,21,30,41 had T/509)",
+      "status": "Corrected",
+      "ref": "G&SR 5.10 / SER SWR"
+    },
+    {
+      "id": 52,
+      "category": "Authorities & Forms",
+      "pages": "P.6, 11, 15, 27",
+      "q": "T/806 is an authority to pass:",
+      "options": [
+        "Departure stop signal at ON",
+        "Approaching stop signal at ON",
+        "Shunt signal in case defective"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Shunt signal in case defective (Shunting Order)",
+      "marked": "Shunt signal in case defective",
+      "status": "Correct",
+      "ref": "G&SR 5.14 / 3.70"
+    },
+    {
+      "id": 53,
+      "category": "Authorities & Forms",
+      "pages": "P.23",
+      "q": "T/806 is an authority to pass:",
+      "options": [
+        "Shunt signal at ON",
+        "Shunt signal No Light",
+        "a) & b) both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "a) & b) both",
+      "marked": "a) & b) both",
+      "status": "Correct",
+      "ref": "G&SR 3.70 / 5.14"
+    },
+    {
+      "id": 54,
+      "category": "Authorities & Forms",
+      "pages": "P.9, 32",
+      "q": "Advance written authority to pass a defective IB Stop Signal at ON is:",
+      "options": [
+        "T/369(3b)",
+        "T/369(1)",
+        "T/A 912"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/369(3b)",
+      "marked": "T/369(b)",
+      "status": "Correct",
+      "ref": "G&SR 3.75 / 3.69"
+    },
+    {
+      "id": 55,
+      "category": "Authorities & Forms",
+      "pages": "P.17",
+      "q": "Advance pilot memo to pass IBS at ON is:",
+      "options": [
+        "T/369(1)",
+        "T/369(3b)",
+        "T/511"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/369(3b)",
+      "marked": "T/369(3b) [Paper ticked B]",
+      "status": "Corrected",
+      "ref": "G&SR 3.69 / 3.75"
+    },
+    {
+      "id": 56,
+      "category": "Authorities & Forms",
+      "pages": "P.17, 27",
+      "q": "Authority for relief train into obstructed block section in Automatic Block territory is:",
+      "options": [
+        "T/A 602",
+        "T/C 912",
+        "T/B 912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/C 912",
+      "marked": "T/C 912",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / Auto Rules"
+    },
+    {
+      "id": 57,
+      "category": "Authorities & Forms",
+      "pages": "P.17, 25, 38",
+      "q": "Written authority to receive/admit a train on an obstructed line / non-signalled line (obstructed) is:",
+      "options": [
+        "T/369(3b)",
+        "T/806 / T/512",
+        "T/509"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/509 (Obstructed line; Note: T/510 is for non-signalled clear line)",
+      "marked": "T/509",
+      "status": "Correct",
+      "ref": "G&SR 5.09"
+    },
+    {
+      "id": 58,
+      "category": "Authorities & Forms",
+      "pages": "P.19, 21, 30",
+      "q": "If Common Starter becomes defective, the written authority issued will be:",
+      "options": [
+        "T/369(3b)",
+        "T/511",
+        "T/512"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/369(3b) (T/512 is when common starter is working normally)",
+      "marked": "T/369(3b)",
+      "status": "Correct",
+      "ref": "G&SR 3.69 / SWR Notes"
+    },
+    {
+      "id": 59,
+      "category": "Authorities & Forms",
+      "pages": "P.33",
+      "q": "Written authority for a train departure from a line with a Common Departure Signal is:",
+      "options": [
+        "T/511",
+        "T/509",
+        "T/512"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/512",
+      "marked": "T/512",
+      "status": "Correct",
+      "ref": "G&SR 5.12"
+    },
+    {
+      "id": 60,
+      "category": "Authorities & Forms",
+      "pages": "P.19",
+      "q": "When it is known to rear SM that the First Stop Signal of station in advance has 'No Light', he will issue to LP:",
+      "options": [
+        "T/409 (Caution Order)",
+        "T/369(3b)",
+        "T/369(1)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/409 (Caution Order)",
+      "marked": "T/409 (Caution Order)",
+      "status": "Correct",
+      "ref": "G&SR 3.69 / SWR Notes"
+    },
+    {
+      "id": 61,
+      "category": "Authorities & Forms",
+      "pages": "P.19, 34, 38",
+      "q": "While piloting a train from wrong line in Auto section, the written authority is:",
+      "options": [
+        "T/509",
+        "T/A 912",
+        "T/369(3b)"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/509",
+      "marked": "T/509",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 62,
+      "category": "Authorities & Forms",
+      "pages": "P.30",
+      "q": "While piloting out a train from loop line in Auto section, the written authority is:",
+      "options": [
+        "T/509",
+        "T/A 912",
+        "T/369(3b)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/369(3b) (with PHS for defective starter/loop line)",
+      "marked": "T/A 912 / T/369(3b)",
+      "status": "Corrected",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 63,
+      "category": "Authorities & Forms",
+      "pages": "P.26",
+      "q": "The authority for total interruption of all communications on Double Line Auto section is:",
+      "options": [
+        "T/C 602",
+        "T/B 602",
+        "T/B 912"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "T/B 912",
+      "marked": "T/B 912",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / SWR Notes"
+    },
+    {
+      "id": 64,
+      "category": "Authorities & Forms",
+      "pages": "P.27",
+      "q": "In S/L Tokenless system, if Advance Starter (LSS) becomes defective, written authority will be:",
+      "options": [
+        "T/C 1425 or T/D 1425 & T/369(3b)",
+        "T/C 1425 or T/D 1425",
+        "T/C 1425 or T/D 1425 & T/369(1)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/C 1425 (UP) or T/D 1425 (DN) [PLCT]",
+      "marked": "T/C 1425 or T/D 1425",
+      "status": "Correct",
+      "ref": "G&SR Tokenless / SWR Notes"
+    },
+    {
+      "id": 65,
+      "category": "Authorities & Forms",
+      "pages": "P.34",
+      "q": "Without introducing S/L working on D/L Absolute system, if train runs in right direction on wrong line, authority is:",
+      "options": [
+        "T/A 602",
+        "T/C 602",
+        "T/B 602"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "T/A 602 (Block Ticket)",
+      "marked": "T/A 602",
+      "status": "Correct",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 66,
+      "category": "Authorities & Forms",
+      "pages": "P.34",
+      "q": "The authority to pass Last Stop Signal at ON on Double Line Absolute Block system is:",
+      "options": [
+        "T/369(1)",
+        "T/369(3b)",
+        "T/912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/369(3b) (with Private Number)",
+      "marked": "T/369(3b)",
+      "status": "Correct",
+      "ref": "G&SR 3.69 / SWR Notes"
+    },
+    {
+      "id": 67,
+      "category": "Authorities & Forms",
+      "pages": "P.38",
+      "q": "Form No. for Conditional Line Clear Ticket for UP train is:",
+      "options": [
+        "T/H 602",
+        "T/G 602",
+        "T/F 602"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/G 602 (T/H 602 is for DN train)",
+      "marked": "T/G 602",
+      "status": "Correct",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 68,
+      "category": "Authorities & Forms",
+      "pages": "P.40",
+      "q": "The authority required to back a train from block section to station section is:",
+      "options": [
+        "T/609",
+        "T/409",
+        "T/509"
+      ],
+      "answer": -1,
+      "answer_letter": "None",
+      "verified": "Guard's / SM's written authority (T/609 is for clearing portion; backing requires SM's written memo/order)",
+      "marked": "Guard's written authority / T/609 (or SM's written authority)",
+      "status": "Corrected",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 69,
+      "category": "Authorities & Forms",
+      "pages": "P.40",
+      "q": "In case of failure of Last Stop Signal in Auto section D/L, the Loco Pilot will get:",
+      "options": [
+        "T/A 912",
+        "T/D 912",
+        "T/A 912 or T/D 912"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/369(3b) if intervening auto signals exist; T/D 912 if no intervening signal",
+      "marked": "T/A 912 or T/D 912",
+      "status": "Corrected",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 70,
+      "category": "Authorities & Forms",
+      "pages": "P.41",
+      "q": "In S/L Auto section when direction of traffic cannot be established and LSS is defective (comm. available), authority for UP train:",
+      "options": [
+        "PLCT",
+        "T/D 912 (T/D 602 printed)",
+        "T/A 602"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "T/D 912 (with Private Number & Caution Order)",
+      "marked": "T/D 912 / PLCT",
+      "status": "Corrected",
+      "ref": "SR 9.12/6 / SWR Notes"
+    },
+    {
+      "id": 71,
+      "category": "Authorities & Forms",
+      "pages": "P.28",
+      "q": "Which trains are NOT permitted with Block Ticket?",
+      "options": [
+        "Goods train",
+        "Material train",
+        "Coaching train"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Coaching train (Passenger-carrying trains)",
+      "marked": "Coaching train",
+      "status": "Correct",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 72,
+      "category": "Speed & ODC",
+      "pages": "P.1",
+      "q": "The speed of a train on 1 in 8½ curved switch if laid as symmetrical split is:",
+      "options": [
+        "15 KMPH",
+        "30 KMPH",
+        "10 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "30 KMPH",
+      "marked": "30 KMPH",
+      "status": "Correct",
+      "ref": "Permanent Way Manual (IRPWM)"
+    },
+    {
+      "id": 73,
+      "category": "Speed & ODC",
+      "pages": "P.28, 35",
+      "q": "Speed of train over a 1 in 8½ turnout (straight switch) shall be:",
+      "options": [
+        "Not exceeding 10 KMPH",
+        "Not exceeding 15 KMPH",
+        "Not exceeding 30 KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Not exceeding 10 KMPH (15 KMPH if curved switch)",
+      "marked": "Not exceeding 10 KMPH",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 74,
+      "category": "Speed & ODC",
+      "pages": "P.2, 35, 39",
+      "q": "Speed of train when Headlight is not glowing (defective at night):",
+      "options": [
+        "30 KMPH / 15 KMPH",
+        "20 KMPH",
+        "40 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "20 KMPH",
+      "marked": "20 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 75,
+      "category": "Speed & ODC",
+      "pages": "P.6",
+      "q": "Speed of train with horn defective in daytime is:",
+      "options": [
+        "Normal",
+        "20 KMPH",
+        "40 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "40 KMPH",
+      "marked": "40 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 76,
+      "category": "Speed & ODC",
+      "pages": "P.27, 40",
+      "q": "If leading cab horn is defective, train can be worked during night by sounding horn from rear cab at a speed of:",
+      "options": [
+        "40 KMPH",
+        "20 KMPH",
+        "30 KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "40 KMPH",
+      "marked": "40 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 4.21"
+    },
+    {
+      "id": 77,
+      "category": "Speed & ODC",
+      "pages": "P.7, 41",
+      "q": "In case of rail fracture of less serious nature, the speed of train shall be:",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "20 KMPH (1st train 10 kmph, subsequent 15/20 kmph as certified by PWI)",
+      "marked": "20 KMPH",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 78,
+      "category": "Speed & ODC",
+      "pages": "P.7, 13, 17, 30",
+      "q": "If the driving cab is defective, the speed of a train would be:",
+      "options": [
+        "40 KMPH",
+        "25 KMPH",
+        "Normal speed"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "40 KMPH",
+      "marked": "40 KMPH",
+      "status": "Correct",
+      "ref": "G&SR / SER Operating Rules"
+    },
+    {
+      "id": 79,
+      "category": "Speed & ODC",
+      "pages": "P.11, 15, 23",
+      "q": "Shunting speed of oil tank / highly inflammable wagon is:",
+      "options": [
+        "8 KMPH",
+        "10 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "8 KMPH",
+      "marked": "8 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 5.20"
+    },
+    {
+      "id": 80,
+      "category": "Speed & ODC",
+      "pages": "P.32",
+      "q": "Shunting speed of vehicle with highly inflammable load is:",
+      "options": [
+        "5 KMPH",
+        "8 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "8 KMPH",
+      "marked": "8 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 5.20"
+    },
+    {
+      "id": 81,
+      "category": "Speed & ODC",
+      "pages": "P.23",
+      "q": "Maximum shunting speed at hump is:",
+      "options": [
+        "5 KMPH",
+        "10 KMPH",
+        "8 KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "5 KMPH (or 8 KMPH as per yard SWR)",
+      "marked": "8 KMPH (or 5 KMPH)",
+      "status": "Correct",
+      "ref": "SER SWR / Yard Rules"
+    },
+    {
+      "id": 82,
+      "category": "Speed & ODC",
+      "pages": "P.13, 27",
+      "q": "Speed of 2nd train during Total Interruption on Double Line Absolute Block system (T/C 602) is:",
+      "options": [
+        "15/10 KMPH",
+        "25/10 KMPH",
+        "Normal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "25/10 KMPH (Every train on T/C 602 runs at 25/10 KMPH; Normal is for TSL T/D 602)",
+      "marked": "25/10 KMPH",
+      "status": "Corrected",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 83,
+      "category": "Speed & ODC",
+      "pages": "P.35",
+      "q": "Speed of subsequent train running with T/B 912 (D/L Auto Total Interruption) will be:",
+      "options": [
+        "15/10 KMPH",
+        "Normal",
+        "25/10 KMPH"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "15/10 KMPH (Every train runs at 15/10 KMPH on T/B 912)",
+      "marked": "15/10 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / SWR Notes"
+    },
+    {
+      "id": 84,
+      "category": "Speed & ODC",
+      "pages": "P.21",
+      "q": "ODC of Class 'B' is restricted to run during night — this statement is:",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NONE"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "FALSE (Class 'B' ODC has NO night restriction; only Class 'C' is night restricted)",
+      "marked": "FALSE",
+      "status": "Correct",
+      "ref": "IR ODC Rules / SWR Notes"
+    },
+    {
+      "id": 85,
+      "category": "Speed & ODC",
+      "pages": "P.26",
+      "q": "The speed of a 'C' class ODC at night is:",
+      "options": [
+        "8 KMPH",
+        "Very cautiously",
+        "Restricted at night"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Restricted at night (Prohibited during night)",
+      "marked": "Restricted at night",
+      "status": "Correct",
+      "ref": "IR ODC Rules / SWR Notes"
+    },
+    {
+      "id": 86,
+      "category": "Speed & ODC",
+      "pages": "P.32, 41",
+      "q": "For movement of 'A' class ODC load (within own division / inter-division), permission is required from:",
+      "options": [
+        "DRM",
+        "COM",
+        "CRS"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "DRM (Within Division) / COM (Inter-Division)",
+      "marked": "DRM (Own Div) / COM (Inter-Div)",
+      "status": "Correct",
+      "ref": "IR ODC Rules / SWR Notes"
+    },
+    {
+      "id": 87,
+      "category": "Speed & ODC",
+      "pages": "P.27",
+      "q": "When a passenger train is admitted in a goods loop line, the speed should not exceed:",
+      "options": [
+        "8 KMPH",
+        "10 KMPH",
+        "15 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "10 KMPH (or 15 KMPH if standard turnout)",
+      "marked": "10 KMPH",
+      "status": "Correct",
+      "ref": "SER SWR"
+    },
+    {
+      "id": 88,
+      "category": "Speed & ODC",
+      "pages": "P.27, 37",
+      "q": "Except under special instructions, the speed of a train running under Train Staff & Ticket system is:",
+      "options": [
+        "Normal",
+        "Not exceeding 25 KMPH",
+        "50 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Not exceeding 25 KMPH",
+      "marked": "Not exceeding 25 KMPH",
+      "status": "Correct",
+      "ref": "G&SR Chapter XIII"
+    },
+    {
+      "id": 89,
+      "category": "Speed & ODC",
+      "pages": "P.27, 39",
+      "q": "Maximum speed of train during foggy weather in Absolute Block system is:",
+      "options": [
+        "30 KMPH",
+        "60 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "60 KMPH (75 KMPH with FSD)",
+      "marked": "60 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 3.78 / SER Fog Rules"
+    },
+    {
+      "id": 90,
+      "category": "Speed & ODC",
+      "pages": "P.35",
+      "q": "Speed of train over a running track when a rail closure shorter than 5.5 m is inserted:",
+      "options": [
+        "10 KMPH",
+        "15 KMPH",
+        "20 KMPH"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "20 KMPH (or 15 KMPH per PWI caution)",
+      "marked": "15 KMPH (or 20 KMPH)",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 91,
+      "category": "Speed & ODC",
+      "pages": "P.41",
+      "q": "If rail closure is more than 5.5 m, then speed of the train will be:",
+      "options": [
+        "10 KMPH",
+        "20 KMPH",
+        "Normal"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Normal (if properly fish-plated & certified) or 20 KMPH if un-welded",
+      "marked": "20 KMPH / Normal",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 92,
+      "category": "Speed & ODC",
+      "pages": "P.20",
+      "q": "If speedometer is defective, the train should be worked at:",
+      "options": [
+        "10% less than MPS",
+        "40 KMPH",
+        "Normal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "10% less than Maximum Permissible Speed (MPS)",
+      "marked": "10% less than MPS",
+      "status": "Correct",
+      "ref": "SER Operating Rules"
+    },
+    {
+      "id": 93,
+      "category": "Station & Block",
+      "pages": "P.1",
+      "q": "Station limit is provided at:",
+      "options": [
+        "Class-A Station",
+        "Class-D Station",
+        "Class-E Station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Class-A Station (Provided at all Block stations A, B, C)",
+      "marked": "Class-A Station",
+      "status": "Correct",
+      "ref": "G&SR 1.02"
+    },
+    {
+      "id": 94,
+      "category": "Station & Block",
+      "pages": "P.9",
+      "q": "The classification of each station shall be shown in:",
+      "options": [
+        "SWR",
+        "WTT",
+        "a) & b) Both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "a) & b) Both (Working Time Table & Station Working Rules)",
+      "marked": "a) & b) Both",
+      "status": "Correct",
+      "ref": "G&SR 1.03"
+    },
+    {
+      "id": 95,
+      "category": "Station & Block",
+      "pages": "P.11, 15, 23, 40",
+      "q": "BSLB (Block Section Limit Board) is provided in:",
+      "options": [
+        "'B' class D/L station",
+        "'B' class S/L station",
+        "Any class of station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "'B' class D/L station (MACLS where no Advance Starter)",
+      "marked": "'B' class D/L station",
+      "status": "Correct",
+      "ref": "G&SR 3.32"
+    },
+    {
+      "id": 96,
+      "category": "Station & Block",
+      "pages": "P.27",
+      "q": "BSLB indicates:",
+      "options": [
+        "Termination of block section",
+        "Commencement of block section",
+        "Termination of station section"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Termination of block section (for approaching train) / Boundary between Block & Station section",
+      "marked": "Termination of block section / Commencement",
+      "status": "Correct",
+      "ref": "G&SR 3.32"
+    },
+    {
+      "id": 97,
+      "category": "Station & Block",
+      "pages": "P.11, 23",
+      "q": "Catch siding is provided to protect:",
+      "options": [
+        "Station section",
+        "Block section",
+        "Block station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Station section",
+      "marked": "Station section",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 98,
+      "category": "Station & Block",
+      "pages": "P.15",
+      "q": "Slip siding is provided to protect:",
+      "options": [
+        "Station section",
+        "Block section",
+        "Block station"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Block section",
+      "marked": "Block section",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 99,
+      "category": "Station & Block",
+      "pages": "P.11, 15, 32",
+      "q": "Block back is done:",
+      "options": [
+        "Only on S/L section",
+        "Only on D/L section",
+        "Both S/L and D/L section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Both S/L and D/L section",
+      "marked": "Both S/L and D/L section",
+      "status": "Correct",
+      "ref": "G&SR 1.02 / Block Working"
+    },
+    {
+      "id": 100,
+      "category": "Station & Block",
+      "pages": "P.28",
+      "q": "Block forward is done for performing shunting:",
+      "options": [
+        "In rear in D/L section",
+        "In advance in S/L section",
+        "In advance in D/L section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "In advance in D/L section",
+      "marked": "In advance in D/L section",
+      "status": "Correct",
+      "ref": "G&SR 1.02 / Block Working"
+    },
+    {
+      "id": 101,
+      "category": "Station & Block",
+      "pages": "P.19, 21, 35",
+      "q": "Station limit in Single Line Auto section will be between:",
+      "options": [
+        "Home to Adv. Starter",
+        "Home to Home",
+        "1st Auto signal in rear of Home to Adv. Starter"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Home to Home (Between outermost Home signals)",
+      "marked": "Home to Home",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 102,
+      "category": "Station & Block",
+      "pages": "P.30",
+      "q": "Train may be worked on the Train Staff and Ticket system only when the line is:",
+      "options": [
+        "Single",
+        "Double",
+        "Multiple"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Single line",
+      "marked": "Single",
+      "status": "Correct",
+      "ref": "G&SR Chapter XIII"
+    },
+    {
+      "id": 103,
+      "category": "Station & Block",
+      "pages": "P.32",
+      "q": "Types of interlocking (Standards of Interlocking) are:",
+      "options": [
+        "Two",
+        "Three",
+        "Four (Std I, II, III, IV)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Four (Standard I, II, III, IV — earlier Three before Std IV)",
+      "marked": "Three / Four",
+      "status": "Correct",
+      "ref": "SEM"
+    },
+    {
+      "id": 104,
+      "category": "Station & Block",
+      "pages": "P.33",
+      "q": "Standard III is a kind of interlocking in which:",
+      "options": [
+        "Isolation of Main line is essential and interlocking must be direct",
+        "Isolation of Main line is not essential and indirect",
+        "Isolation not essential, direct or indirect"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Isolation of Main line is essential and interlocking must be direct",
+      "marked": "Isolation of Main line is essential and direct",
+      "status": "Correct",
+      "ref": "SEM"
+    },
+    {
+      "id": 105,
+      "category": "Station & Block",
+      "pages": "P.33, 35",
+      "q": "During Non-Interlocked (NI) working, all facing points leading to reception and despatch of trains shall be locked. In addition:",
+      "options": [
+        "At all facing points man should exhibit PHS",
+        "At outermost facing points man should exhibit PHS",
+        "PHS is not required if points are clamped"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "At outermost facing points man should exhibit Proceed Hand Signal (PHS)",
+      "marked": "At outermost facing points man should exhibit PHS",
+      "status": "Correct",
+      "ref": "G&SR / NI Working Rules"
+    },
+    {
+      "id": 106,
+      "category": "Station & Block",
+      "pages": "P.35",
+      "q": "Kinds of Block Stations are:",
+      "options": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Three (Class A, Class B, Class C)",
+      "marked": "Three",
+      "status": "Correct",
+      "ref": "G&SR 1.03"
+    },
+    {
+      "id": 107,
+      "category": "Station & Block",
+      "pages": "P.39",
+      "q": "Non-block station is provided with:",
+      "options": [
+        "Home & Starter",
+        "Distant & Home",
+        "PH Board (Passenger Halt Board)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "PH Board (Class D station)",
+      "marked": "PH Board",
+      "status": "Correct",
+      "ref": "G&SR 1.03"
+    },
+    {
+      "id": 108,
+      "category": "Station & Block",
+      "pages": "P.41",
+      "q": "After granting Line Clear, no obstruction shall be permitted in:",
+      "options": [
+        "Block section",
+        "Station section",
+        "Any one"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Block section",
+      "marked": "Block section",
+      "status": "Correct",
+      "ref": "G&SR 3.40"
+    },
+    {
+      "id": 109,
+      "category": "Station & Block",
+      "pages": "P.41",
+      "q": "If SLB or Advance Starter is not provided at 'B' class S/L station, to grant Line Clear line should be clear up to:",
+      "options": [
+        "Starter",
+        "Fouling mark",
+        "Outermost facing point"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Outermost facing point",
+      "marked": "Outermost facing point",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SWR Notes"
+    },
+    {
+      "id": 110,
+      "category": "Boards & Indicators",
+      "pages": "P.2, 6, 21",
+      "q": "RW/L (or W/L) board is provided before:",
+      "options": [
+        "Unmanned LC",
+        "Manned LC",
+        "a) & b) both"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "a) & b) both (600 m before LC gates)",
+      "marked": "a) & b) both",
+      "status": "Correct",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 111,
+      "category": "Boards & Indicators",
+      "pages": "P.2, 6",
+      "q": "Caution board (Caution Indicator) is provided at a distance of ___ KM from affected portion:",
+      "options": [
+        "1.2 KM",
+        "1 KM",
+        "1.4 KM"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "1.2 KM (1200 m on routes >100 kmph; 800 m on others)",
+      "marked": "1.2 KM",
+      "status": "Correct",
+      "ref": "IRPWM / Engineering Indicators"
+    },
+    {
+      "id": 112,
+      "category": "Boards & Indicators",
+      "pages": "P.13, 17",
+      "q": "The board that indicates about the approaching of First Stop Signal is:",
+      "options": [
+        "BSLB board",
+        "Warning Board",
+        "Caution Indicator board"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Warning Board",
+      "marked": "Warning Board",
+      "status": "Correct",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 113,
+      "category": "Boards & Indicators",
+      "pages": "P.25",
+      "q": "'T' (Termination) Board is provided after completion of the vulnerable location at a distance of:",
+      "options": [
+        "700 m",
+        "1200 m",
+        "Length of the longest train running in the section"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Length of the longest train running in the section",
+      "marked": "Length of the longest train running in the section",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 114,
+      "category": "Boards & Indicators",
+      "pages": "P.25",
+      "q": "From where should ALP whistle before arrival of level crossing?",
+      "options": [
+        "After observing any road traffic",
+        "If the gate is found open",
+        "W/L board"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "W/L board (600 m in rear of LC gate)",
+      "marked": "W/L board",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 115,
+      "category": "Boards & Indicators",
+      "pages": "P.27, 39",
+      "q": "Passenger Warning Boards are provided at a distance of:",
+      "options": [
+        "1 KM rear of 1st stop signal",
+        "1.4 KM rear of 1st stop signal",
+        "1.2 KM rear of 1st stop signal"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "1 KM (1000 m) in rear of First Stop Signal (Goods WB = 1400 m)",
+      "marked": "1 KM rear of 1st stop signal",
+      "status": "Correct",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 116,
+      "category": "Boards & Indicators",
+      "pages": "P.28",
+      "q": "Fog Signal Post is erected outside the:",
+      "options": [
+        "Distant signal",
+        "First Stop Signal",
+        "Home signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "First Stop Signal (270 m in rear of FSS)",
+      "marked": "First Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 3.61"
+    },
+    {
+      "id": 117,
+      "category": "Boards & Indicators",
+      "pages": "P.30",
+      "q": "The board that indicates the Loco Pilot about the approach of a vulnerable location is:",
+      "options": [
+        "R/T board",
+        "'C' board",
+        "W/L board"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "'C' board (Caution Indicator)",
+      "marked": "'C' board",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 118,
+      "category": "Boards & Indicators",
+      "pages": "P.32",
+      "q": "Warning boards are of ___ types:",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "2 (Passenger Warning Board & Goods Warning Board)",
+      "marked": "2",
+      "status": "Correct",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 119,
+      "category": "Boards & Indicators",
+      "pages": "P.35",
+      "q": "Stop indicator is provided at a distance before the point of restriction of:",
+      "options": [
+        "30 m",
+        "800 m",
+        "1200 m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "30 m",
+      "marked": "30 m",
+      "status": "Correct",
+      "ref": "IRPWM (Engineering Indicators)"
+    },
+    {
+      "id": 120,
+      "category": "Accidents & Protection",
+      "pages": "P.2, 6, 9",
+      "q": "SPAD (Signal Passing at Danger) is a:",
+      "options": [
+        "E-class Accident",
+        "C-class Accident",
+        "H-class Accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "H-class Accident (Indicative Accident)",
+      "marked": "H-class Accident",
+      "status": "Correct",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 121,
+      "category": "Accidents & Protection",
+      "pages": "P.28, 33",
+      "q": "Averted collision is a:",
+      "options": [
+        "E-class Accident",
+        "C-class Accident",
+        "F-class Accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "F-class Accident (Class F-1)",
+      "marked": "F-class Accident",
+      "status": "Correct",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 122,
+      "category": "Accidents & Protection",
+      "pages": "P.30, 38",
+      "q": "Fire or explosion on a train is a:",
+      "options": [
+        "'A' Class / 'C' Class",
+        "'B' Class",
+        "'F' Class / 'E' Class"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "'B' Class Accident",
+      "marked": "'B' Class",
+      "status": "Correct",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 123,
+      "category": "Accidents & Protection",
+      "pages": "P.19",
+      "q": "Loco failure is a ___ class accident:",
+      "options": [
+        "E",
+        "J",
+        "C"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "J-class Accident (Locomotive/Rolling stock failure)",
+      "marked": "J (Equipment failure)",
+      "status": "Corrected",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 124,
+      "category": "Accidents & Protection",
+      "pages": "P.41",
+      "q": "Train running over cattle is classified as:",
+      "options": [
+        "Class 'N' accident",
+        "Class 'Q' accident",
+        "Class 'R' accident"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Class 'R' accident (Miscellaneous / Cattle run over)",
+      "marked": "Class 'R' accident",
+      "status": "Correct",
+      "ref": "Railway Accident Manual"
+    },
+    {
+      "id": 125,
+      "category": "Accidents & Protection",
+      "pages": "P.2, 6, 20, 31, 39",
+      "q": "In case a relief engine fails in Auto section, ALP/LP should protect in rear at:",
+      "options": [
+        "600-600-10-10-45M",
+        "250-250-10-45M",
+        "90-90-10-45M"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "250-250-10-45M",
+      "marked": "250-250-10-45M",
+      "status": "Correct",
+      "ref": "G&SR 9.10 / 6.03"
+    },
+    {
+      "id": 126,
+      "category": "Accidents & Protection",
+      "pages": "P.33, 34",
+      "q": "If a relief train fails in Absolute block section S/L, driver should protect in rear as:",
+      "options": [
+        "600M-600M-10M-10M-45M",
+        "90M-90M-10M-45M",
+        "250M-250M-10M-45M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "250M-250M-10M-45M Danger Hand Signal",
+      "marked": "250M-250M-10M-45M",
+      "status": "Correct",
+      "ref": "G&SR 6.03 / SWR Notes"
+    },
+    {
+      "id": 127,
+      "category": "Accidents & Protection",
+      "pages": "P.30",
+      "q": "At the time of accident in Auto section, detonators should be placed on the adjacent line at:",
+      "options": [
+        "90m-90m-10m",
+        "250m-250m-10m",
+        "600m-600m-10m-10m"
+      ],
+      "answer": 3,
+      "answer_letter": "D",
+      "verified": "90m-90m-10m (in Auto section; 600-600-10-10 in Absolute)",
+      "marked": "600m-600m-10m-10m",
+      "status": "Correct",
+      "ref": "G&SR 9.10"
+    },
+    {
+      "id": 128,
+      "category": "Accidents & Protection",
+      "pages": "P.25",
+      "q": "The placing of detonators from the banner flag in Absolute system is:",
+      "options": [
+        "600-600-10-10m",
+        "90-10-10m",
+        "10-10-600m"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "600m-600m-10m-10m (from obstruction; 1st at 600m, 3 at 1200m spaced 10m apart)",
+      "marked": "600-600-10-10m",
+      "status": "Correct",
+      "ref": "G&SR 6.03"
+    },
+    {
+      "id": 129,
+      "category": "Accidents & Protection",
+      "pages": "P.9, 21",
+      "q": "The number of blasts of hooter for turning out ART with ARME is:",
+      "options": [
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "4 blasts (3 = ART only; 5 = ART + ARME; 4 = ART + 140T Crane)",
+      "marked": "5",
+      "status": "Correct",
+      "ref": "SER Disaster Mgmt Manual"
+    },
+    {
+      "id": 130,
+      "category": "Accidents & Protection",
+      "pages": "P.19",
+      "q": "The number of blasts of hooter for turning out ART with 140 Ton crane is:",
+      "options": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "4 blasts",
+      "marked": "4",
+      "status": "Correct",
+      "ref": "SER Disaster Mgmt Manual"
+    },
+    {
+      "id": 131,
+      "category": "Accidents & Protection",
+      "pages": "P.19",
+      "q": "On double exit siding, the ART must be dispatched after sounding of hooter by night within:",
+      "options": [
+        "15 Min",
+        "45 Min",
+        "25 Min"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "45 Min (Night) / 30 Min (Day)",
+      "marked": "45 Min",
+      "status": "Correct",
+      "ref": "SER Disaster Mgmt Manual"
+    },
+    {
+      "id": 132,
+      "category": "Accidents & Protection",
+      "pages": "P.9",
+      "q": "The normal life of detonators manufactured in the year 2018 is:",
+      "options": [
+        "7 Yrs",
+        "5 Yrs",
+        "8 Yrs"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "5 Years normal life (extendable up to 8 Years with annual tests)",
+      "marked": "5 Yrs (extendable to 8 Yrs)",
+      "status": "Correct",
+      "ref": "G&SR 3.64 / SER Amdt"
+    },
+    {
+      "id": 133,
+      "category": "Accidents & Protection",
+      "pages": "P.21, 40",
+      "q": "Safety distance for a burning vehicle is:",
+      "options": [
+        "50 M",
+        "30 M",
+        "45 M"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "45 Meters",
+      "marked": "45 M",
+      "status": "Correct",
+      "ref": "G&SR 6.10"
+    },
+    {
+      "id": 134,
+      "category": "Accidents & Protection",
+      "pages": "P.17, 28, 34, 35",
+      "q": "If a train is caught in a cyclone/storm, the Loco Pilot should:",
+      "options": [
+        "Not stop his train",
+        "Stop his train immediately",
+        "Stop his train after clearing curve, tunnel, bridge etc."
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Stop his train after clearing curve, tunnel, bridge, embankment etc.",
+      "marked": "Stop after clearing curve, tunnel, bridge etc.",
+      "status": "Correct",
+      "ref": "G&SR 6.07 / Cyclone Rules"
+    },
+    {
+      "id": 135,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.1, 36",
+      "q": "If any rake is back-loaded at a non-TXR point, which is stabled for more than 24 hours, then:",
+      "options": [
+        "Only GDR check to be done",
+        "GDR check with brake power % to be done",
+        "None of the above"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "GDR check with brake power % to be done",
+      "marked": "GDR check with brake power % to be done",
+      "status": "Correct",
+      "ref": "IRCA / Freight Maint. Rules"
+    },
+    {
+      "id": 136,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.19",
+      "q": "If a train is stabled at a non-TXR point up to 12 hours, then LP should do:",
+      "options": [
+        "Only Air pressure continuity",
+        "Only GDR check",
+        "GDR check with BP %"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "Only Air pressure continuity test (stabled < 24 hrs)",
+      "marked": "Only Air pressure continuity",
+      "status": "Correct",
+      "ref": "IRCA / JPO"
+    },
+    {
+      "id": 137,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.26",
+      "q": "If a train is stabled at a non-TXR point for 24 hours, the BPC will become:",
+      "options": [
+        "Invalid",
+        "Valid",
+        "Not a factor"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "valid (More than 24 hours stabling validates BPC)",
+      "marked": "valid",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 138,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.7, 21",
+      "q": "To run a non-air-braked Coaching train, permission is required from:",
+      "options": [
+        "COM",
+        "Sr.DOM",
+        "DRM"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "DRM",
+      "marked": "DRM",
+      "status": "Correct",
+      "ref": "G&SR / Operating Manual"
+    },
+    {
+      "id": 139,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.13, 28",
+      "q": "Minimum Brake power of CC rake cleared from enroute should be:",
+      "options": [
+        "85%",
+        "95% / 90%",
+        "75%"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "90% (Minimum 75% enroute only in exigencies with permission; standard enroute is 90%)",
+      "marked": "90% / 75%",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 140,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.17, 30",
+      "q": "Percentage of brake power for CC rakes from originating station is:",
+      "options": [
+        "85%",
+        "100%",
+        "95%"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "100%",
+      "marked": "100%",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 141,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.30, 38",
+      "q": "Percentage of brake power for Passenger train from originating station will be:",
+      "options": [
+        "95%",
+        "90%",
+        "100%"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "100%",
+      "marked": "100%",
+      "status": "Correct",
+      "ref": "Coaching Maint. Manual"
+    },
+    {
+      "id": 142,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.28",
+      "q": "Fresh BPC is required when attaching or detaching of ___ 4-wheeler units takes place:",
+      "options": [
+        "5",
+        "4 (or 8?)",
+        "10"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "10 four-wheeler units (more than 4 bogie wagons)",
+      "marked": "10 (4 bogies = 10 four-wheeler units)",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 143,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.19",
+      "q": "Brake feel test is to be done at a speed of:",
+      "options": [
+        "8 to 12 KMPH",
+        "10 to 15 KMPH",
+        "15 to 20 KMPH"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "10 to 15 KMPH (for Goods train; 60-70 KMPH for Coaching)",
+      "marked": "10 to 15 KMPH",
+      "status": "Correct",
+      "ref": "G&SR / Driving Rules"
+    },
+    {
+      "id": 144,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.30",
+      "q": "When will you check the Brake Feel Test?",
+      "options": [
+        "At first block section",
+        "At first down gradient",
+        "At the station"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "At first block section (immediately after starting)",
+      "marked": "At first block section",
+      "status": "Correct",
+      "ref": "G&SR / Driving Rules"
+    },
+    {
+      "id": 145,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.19",
+      "q": "When the gross weight of the wagon is more than ___ tonnes, empty/load handle should be kept at loaded position:",
+      "options": [
+        "40 tonnes",
+        "42.5 tonnes (45 printed)",
+        "50 tonnes"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "50 tonnes",
+      "marked": "50 tonnes",
+      "status": "Correct",
+      "ref": "Wagon Maintenance Manual"
+    },
+    {
+      "id": 146,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.26",
+      "q": "If Empty/Load handle is not kept in proper position according to load condition, the trouble will be:",
+      "options": [
+        "BP will not create",
+        "Vacuum will not create",
+        "Brake binding in that wagon"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Brake binding in that wagon (or inadequate braking)",
+      "marked": "Brake binding in that wagon",
+      "status": "Correct",
+      "ref": "Wagon Maintenance Manual"
+    },
+    {
+      "id": 147,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.38",
+      "q": "Active piston means after full application of brake, piston should remain in applied condition for a period not less than:",
+      "options": [
+        "20 Minutes",
+        "15 Minutes",
+        "30 Minutes"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "30 Minutes",
+      "marked": "30 Minutes",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 148,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.9, 33",
+      "q": "A dead electric locomotive is calculated to be equivalent to:",
+      "options": [
+        "2 four-wheeler units",
+        "3 four-wheeler units",
+        "4 four-wheeler units"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "4 four-wheeler units",
+      "marked": "4 four-wheeler units",
+      "status": "Correct",
+      "ref": "SER Operating Manual"
+    },
+    {
+      "id": 149,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.13",
+      "q": "For calculation of wagon in terms of units, each BCN wagon is counted as:",
+      "options": [
+        "2.5 units",
+        "2 units",
+        "3 units"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "2.5 four-wheeler units",
+      "marked": "2.5 units",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 150,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.13, 15, 38",
+      "q": "The number of bogies that can be attached in rear of brake van is:",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "2 bogies (damaged/dead vehicles under special instructions)",
+      "marked": "2",
+      "status": "Correct",
+      "ref": "G&SR 4.24"
+    },
+    {
+      "id": 151,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.13",
+      "q": "The equipment fitted in a train to work without Guard is called:",
+      "options": [
+        "RTIS",
+        "EOTT",
+        "RRC"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "EOTT (End of Train Telemetry)",
+      "marked": "EOTT",
+      "status": "Correct",
+      "ref": "Indian Railways Modernisation"
+    },
+    {
+      "id": 152,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.9",
+      "q": "Whistle code for Guard to protect train in rear is:",
+      "options": [
+        "0 0 0 0",
+        "— — 0 0",
+        "0 0 0"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "0 0 0 0 (Four short blasts)",
+      "marked": "0 0 0 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 153,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.11, 15",
+      "q": "Whistle code for Main line is clear after backing into siding is:",
+      "options": [
+        "One short (0)",
+        "One long one short (— 0)",
+        "One short one long (0 —)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "One long, one short (— 0)",
+      "marked": "One long one short (— 0)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 154,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.17",
+      "q": "Before detaching engine from train, LP should sound whistle:",
+      "options": [
+        "0 0 0",
+        "0 0 0 0",
+        "0 0"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "— 0 (One long, one short) or 0 0 (Two short for calling Guard)",
+      "marked": "0 0",
+      "status": "Corrected",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 155,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.21",
+      "q": "Whistle code for Guard to apply brake is:",
+      "options": [
+        "0 0 0",
+        "0 0 0 0",
+        "0 0"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "0 0 0 (Three short blasts)",
+      "marked": "0 0 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 156,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.26",
+      "q": "The whistle code for train parting is:",
+      "options": [
+        "— 0 — 0",
+        "0 — 0 —",
+        "— — 0 0"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "— 0 — 0 (One long, one short, one long, one short)",
+      "marked": "— 0 — 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 157,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.27",
+      "q": "Whistle code for train out of control is:",
+      "options": [
+        "0 0",
+        "0 0 0",
+        "0 — 0"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "0 0 0 (Three short blasts repeated / continuous)",
+      "marked": "0 0 0 (continuous)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 158,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.28",
+      "q": "Whistle code for starting the train is:",
+      "options": [
+        "0 (One short)",
+        "— (One long)",
+        "0 0"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "0 (One short whistle)",
+      "marked": "0 (One short)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 159,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.30",
+      "q": "Whistle code for passing an Auto signal at 'ON' is:",
+      "options": [
+        "0 — 0",
+        "— (One long)",
+        "0 0"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "— (One long)",
+      "marked": "0 — 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 160,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.32, 33, 34",
+      "q": "Whistle code for token missing / wrong authority to proceed is:",
+      "options": [
+        "0 — 0",
+        "0 0 —",
+        "— 0 —"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "0 — 0 (Short-Long-Short)",
+      "marked": "0 0 — / 0 — 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 161,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.11, 15, 23",
+      "q": "Holding a green light above the head and moving by twisting the wrist is an indication for:",
+      "options": [
+        "Move towards the person",
+        "Move slowly for coupling",
+        "Move away from the person"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Move slowly for coupling",
+      "marked": "Move slowly for coupling",
+      "status": "Correct",
+      "ref": "G&SR 5.16"
+    },
+    {
+      "id": 162,
+      "category": "Crew Duties & General",
+      "pages": "P.2",
+      "q": "Normally not more than ___ persons shall travel in the leading cab:",
+      "options": [
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "5 persons (including engine crew)",
+      "marked": "5",
+      "status": "Correct",
+      "ref": "G&SR 4.22"
+    },
+    {
+      "id": 163,
+      "category": "Crew Duties & General",
+      "pages": "P.7",
+      "q": "Road Learning (LR) required for Ghat section if not worked for over 2 years:",
+      "options": [
+        "Two trips",
+        "Three trips",
+        "Six trips"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Six trips (3 trips each in up & down / 6 trips total)",
+      "marked": "Six trips",
+      "status": "Correct",
+      "ref": "SER LR Rules"
+    },
+    {
+      "id": 164,
+      "category": "Crew Duties & General",
+      "pages": "P.7",
+      "q": "LP/ALP will report to crew booking point about lapsing of road learning in advance of:",
+      "options": [
+        "15 days",
+        "10 days",
+        "One month"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "15 days",
+      "marked": "15 days",
+      "status": "Correct",
+      "ref": "SER LR Rules"
+    },
+    {
+      "id": 165,
+      "category": "Crew Duties & General",
+      "pages": "P.13",
+      "q": "If a Loco Pilot has not operated in a siding for a period of six months:",
+      "options": [
+        "LR is not required",
+        "One trip LR is required",
+        "Two trips LR is required"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "One trip LR is required (3 to 6 months = 1 trip)",
+      "marked": "One trip LR is required",
+      "status": "Correct",
+      "ref": "SER LR Rules"
+    },
+    {
+      "id": 166,
+      "category": "Crew Duties & General",
+      "pages": "P.25",
+      "q": "If a staff has not operated in a siding for three months, the number of trips for LR required is:",
+      "options": [
+        "One",
+        "Two",
+        "No further (Nil)"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Nil up to 3 months; 1 trip if >3 months",
+      "marked": "One / Nil",
+      "status": "Correct",
+      "ref": "SER LR Rules"
+    },
+    {
+      "id": 167,
+      "category": "Crew Duties & General",
+      "pages": "P.13, 32",
+      "q": "If a train is held up at the First Stop Signal without apparent cause (Abs. system), ALP should proceed to station after:",
+      "options": [
+        "15 minutes",
+        "5 minutes",
+        "10 minutes"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "15 minutes (after blowing whistle frequently)",
+      "marked": "15 minutes",
+      "status": "Correct",
+      "ref": "G&SR 4.44"
+    },
+    {
+      "id": 168,
+      "category": "Crew Duties & General",
+      "pages": "P.27",
+      "q": "After noticing heavy jerk, the Loco Pilot should stop the train at the next station:",
+      "options": [
+        "After clearing fouling mark",
+        "Without clearing fouling mark / block section",
+        "At the foot of Starter signal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Without clearing block section (so SM cannot grant line clear to following train)",
+      "marked": "Without clearing fouling mark / block section",
+      "status": "Correct",
+      "ref": "SR 6.07 / SWR Notes"
+    },
+    {
+      "id": 169,
+      "category": "Crew Duties & General",
+      "pages": "P.28",
+      "q": "When a signal is newly erected or shifted, a Caution Order shall be issued for a period of ___ days:",
+      "options": [
+        "15",
+        "7",
+        "90"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "90 days",
+      "marked": "90",
+      "status": "Correct",
+      "ref": "G&SR 3.26 / SER SWR"
+    },
+    {
+      "id": 170,
+      "category": "Crew Duties & General",
+      "pages": "P.32",
+      "q": "Troop train is included in the category of:",
+      "options": [
+        "Goods train",
+        "Mixed Train",
+        "Passenger Train"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "Passenger Train",
+      "marked": "Passenger Train",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 171,
+      "category": "Crew Duties & General",
+      "pages": "P.35",
+      "q": "Recovery time is provided at:",
+      "options": [
+        "Last lap of journey",
+        "At the end of destination",
+        "May be in between two intermediate stations or last lap of journey"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "May be in between two intermediate stations or last lap of journey",
+      "marked": "Between intermediate stations or last lap",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 172,
+      "category": "Crew Duties & General",
+      "pages": "P.38",
+      "q": "Crew working in Automatic Block system shall be imparted intensive training:",
+      "options": [
+        "2 days every 6 months",
+        "3 days every 1 year",
+        "1 day every 6 months"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "verified": "1 day intensive training in every 6 months (Automatic Refresher)",
+      "marked": "1 day every 6 months",
+      "status": "Correct",
+      "ref": "Railway Board Safety Directive"
+    },
+    {
+      "id": 173,
+      "category": "Crew Duties & General",
+      "pages": "P.38",
+      "q": "For shunting purpose, coupling & uncoupling of engine can be done by:",
+      "options": [
+        "Engine crew only",
+        "Traffic staff only",
+        "Both Engine crew & Traffic staff"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "verified": "Traffic staff only (Pointsman / Shunting staff)",
+      "marked": "Traffic staff only",
+      "status": "Correct",
+      "ref": "G&SR 5.14"
+    },
+    {
+      "id": 174,
+      "category": "Crew Duties & General",
+      "pages": "P.41",
+      "q": "If a modified semi-automatic signal is at ON and LP is unable to contact SM, LP shall pass it at ON after waiting for ___ by day:",
+      "options": [
+        "1 minute",
+        "2 minutes",
+        "5 minutes"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "verified": "1 minute by day (2 minutes by night) — only if 'A' marker is lit",
+      "marked": "1 minute",
+      "status": "Correct",
+      "ref": "G&SR 9.02"
+    }
+  ],
+  "blanks": [
+    {
+      "id": 1,
+      "category": "Signalling",
+      "pages": "P.3, 4",
+      "q": "Minimum equipment of signals in 'B' class Single Line TAST is ___.",
+      "answer": "Outer, Home",
+      "marked": "Outer, Home",
+      "status": "Correct",
+      "ref": "G&SR 3.25 / SWR Notes"
+    },
+    {
+      "id": 2,
+      "category": "Signalling",
+      "pages": "P.3, 4, 5, 8, 18, 22",
+      "q": "No new signal shall be taken into use until it has been inspected by ___.",
+      "answer": "CRS (Commissioner of Railway Safety)",
+      "marked": "CRS (P.8 wrote Signal Sighting Committee)",
+      "status": "Correct",
+      "ref": "G&SR 3.26"
+    },
+    {
+      "id": 3,
+      "category": "Signalling",
+      "pages": "P.3",
+      "q": "The 'P' marker of a Distant signal shall be dispensed with if ___.",
+      "answer": "Combined with Stop signal / Gate stop signal (or Double Distant outer)",
+      "marked": "Provided Double Distant / Combined with Stop signal",
+      "status": "Correct",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 4,
+      "category": "Signalling",
+      "pages": "P.3, 31",
+      "q": "The stop signals which control the movement of an approaching train (Examples of approaching stop signals) are ___.",
+      "answer": "Outer, Home, Routing Home (and Gate/IB Stop signals)",
+      "marked": "Home, Gate Sig., IB Sig. / Outer, Home",
+      "status": "Correct",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 5,
+      "category": "Signalling",
+      "pages": "P.10",
+      "q": "Fog Signal Post is provided before ___ signal.",
+      "answer": "First Stop Signal (270 m in rear of FSS)",
+      "marked": "First Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 3.61"
+    },
+    {
+      "id": 6,
+      "category": "Signalling",
+      "pages": "P.22",
+      "q": "Fog Signal Post is provided at a distance of ___ from ___ signal.",
+      "answer": "270 meters from First Stop Signal",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "G&SR 3.61"
+    },
+    {
+      "id": 7,
+      "category": "Signalling",
+      "pages": "P.10",
+      "q": "To a departing train from station, Fog Signalman shall show ___ hand signal to LP.",
+      "answer": "Green (Proceed) hand signal",
+      "marked": "Green",
+      "status": "Correct",
+      "ref": "G&SR 3.61"
+    },
+    {
+      "id": 8,
+      "category": "Signalling",
+      "pages": "P.12, 24",
+      "q": "Indication of position light self-posted Shunt signal at 'ON' is ___.",
+      "answer": "Two white lights horizontally",
+      "marked": "Two white lights horizontally",
+      "status": "Correct",
+      "ref": "G&SR 3.14"
+    },
+    {
+      "id": 9,
+      "category": "Signalling",
+      "pages": "P.14, 18",
+      "q": "Distant signal may be combined with the ___ signal.",
+      "answer": "Last Stop Signal, Gate Stop Signal, or IBS",
+      "marked": "Last Stop Signal / Gate Signal / IBS",
+      "status": "Correct",
+      "ref": "G&SR 3.07"
+    },
+    {
+      "id": 10,
+      "category": "Signalling",
+      "pages": "P.14",
+      "q": "Auto Gate signal at Danger and 'A' marker NOT glowing indicates ___.",
+      "answer": "Gate is open to road traffic (Gate not locked/interlocked)",
+      "marked": "Gate is open",
+      "status": "Correct",
+      "ref": "G&SR 9.02"
+    },
+    {
+      "id": 11,
+      "category": "Signalling",
+      "pages": "P.22, 39",
+      "q": "Auto Gate signal at Danger and 'A' marker IS glowing indicates ___.",
+      "answer": "Gate is closed to road traffic, but section ahead is occupied",
+      "marked": "Gate is closed (section occupied)",
+      "status": "Correct",
+      "ref": "G&SR 9.02"
+    },
+    {
+      "id": 12,
+      "category": "Signalling",
+      "pages": "P.18",
+      "q": "Aspect of the Repeating signal in colour light is ___ when main signal shows 'OFF' aspect.",
+      "answer": "Green",
+      "marked": "Green",
+      "status": "Correct",
+      "ref": "G&SR 3.16"
+    },
+    {
+      "id": 13,
+      "category": "Signalling",
+      "pages": "P.20, 36",
+      "q": "___ and ___ signals cannot be provided on a post by itself.",
+      "answer": "Calling-on signal (and Warner/Co-acting signal)",
+      "marked": "Calling-on & Warner / Calling-on",
+      "status": "Correct",
+      "ref": "G&SR 3.13"
+    },
+    {
+      "id": 14,
+      "category": "Signalling",
+      "pages": "P.24",
+      "q": "Calling-on signal is provided below ___.",
+      "answer": "Any Stop signal except the Last Stop Signal",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "G&SR 3.13"
+    },
+    {
+      "id": 15,
+      "category": "Signalling",
+      "pages": "P.26",
+      "q": "If an Auto signal displays Yellow and Green lights simultaneously, the Loco Pilot shall follow ___.",
+      "answer": "Yellow aspect (Most restrictive of the aspects displayed)",
+      "marked": "Yellow aspect",
+      "status": "Correct",
+      "ref": "G&SR 9.02 / SWR Notes"
+    },
+    {
+      "id": 16,
+      "category": "Signalling",
+      "pages": "P.26",
+      "q": "The minimum equipment of signals in 'C' class D/L MAST (MACLS) are ___.",
+      "answer": "Distant and Home",
+      "marked": "Distant, Home",
+      "status": "Correct",
+      "ref": "G&SR 3.25 / SWR Notes"
+    },
+    {
+      "id": 17,
+      "category": "Signalling",
+      "pages": "P.29",
+      "q": "Route indicators are of ___ types.",
+      "answer": "3 types (Junction type, Multi-lamp type, Stencil type)",
+      "marked": "3 types (Junction, Multi-lamp, Stencil)",
+      "status": "Correct",
+      "ref": "SEM"
+    },
+    {
+      "id": 18,
+      "category": "Signalling",
+      "pages": "P.31",
+      "q": "Point indicator is provided to indicate ___.",
+      "answer": "Setting of points (White = Main line, Green = Turnout)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "G&SR 3.18"
+    },
+    {
+      "id": 19,
+      "category": "Signalling",
+      "pages": "P.31",
+      "q": "Minimum equipment of signals in 'B' class MLQ is ___.",
+      "answer": "Distant, Home, Warner below Main Home, Starter",
+      "marked": "Distant, Home, Warner below Main Home, Starter",
+      "status": "Correct",
+      "ref": "G&SR 3.25 / SWR Notes"
+    },
+    {
+      "id": 20,
+      "category": "Signalling",
+      "pages": "P.39",
+      "q": "The normal aspect of First Stop Signal is ___.",
+      "answer": "RED (Danger / Stop)",
+      "marked": "YELLOW [Paper wrong]",
+      "status": "Corrected",
+      "ref": "G&SR 3.08"
+    },
+    {
+      "id": 21,
+      "category": "Authorities & Forms",
+      "pages": "P.3",
+      "q": "T/E 912 is an authority for ___.",
+      "answer": "Temporary Single Line (TSL) working in Automatic Block Section",
+      "marked": "TSL working in Auto Section",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 22,
+      "category": "Authorities & Forms",
+      "pages": "P.4, 36",
+      "q": "T/512 is an authority for ___.",
+      "answer": "Starting a train from a line with a Common Starter signal",
+      "marked": "Common starter",
+      "status": "Correct",
+      "ref": "G&SR 5.12"
+    },
+    {
+      "id": 23,
+      "category": "Authorities & Forms",
+      "pages": "P.4",
+      "q": "The written authority given to LP in case of Shunt signal defective is ___.",
+      "answer": "T/806 (or T/369(3b))",
+      "marked": "T/806",
+      "status": "Correct",
+      "ref": "G&SR 3.70 / 5.14"
+    },
+    {
+      "id": 24,
+      "category": "Authorities & Forms",
+      "pages": "P.4, 10, 22, 29",
+      "q": "When Last Stop Signal (or Starter) is defective in S/L Auto Block system after direction of traffic is established, authority will be ___.",
+      "answer": "T/369(3b) + T/511 (Speed 15/10 kmph up to next Auto signal)",
+      "marked": "T/511 (P.29 wrote T/C-1425)",
+      "status": "Corrected",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 25,
+      "category": "Authorities & Forms",
+      "pages": "P.5, 8, 10, 31",
+      "q": "Authority to proceed on Auto Block system during prolonged failure of auto signals is ___.",
+      "answer": "T/D 912",
+      "marked": "T/D 912",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / SWR Notes"
+    },
+    {
+      "id": 26,
+      "category": "Authorities & Forms",
+      "pages": "P.8",
+      "q": "T/E 602 is an authority for ___.",
+      "answer": "Line clear enquiry message during total interruption on Single Line",
+      "marked": "Line clear enquiry message",
+      "status": "Correct",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 27,
+      "category": "Authorities & Forms",
+      "pages": "P.8, 18",
+      "q": "The authority issued by Guard when a portion of train is left in mid-section is ___.",
+      "answer": "T/609",
+      "marked": "T/609",
+      "status": "Correct",
+      "ref": "G&SR 6.09"
+    },
+    {
+      "id": 28,
+      "category": "Authorities & Forms",
+      "pages": "P.10",
+      "q": "Normal authority to proceed on Double Line 'B' class station is ___.",
+      "answer": "Taking 'OFF' of the Last Stop Signal",
+      "marked": "OFF aspect of Last Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 1.02"
+    },
+    {
+      "id": 29,
+      "category": "Authorities & Forms",
+      "pages": "P.10",
+      "q": "On D/L Automatic system during total interruption, ___ will be given as written authority and speed will be ___.",
+      "answer": "T/B 912; Speed 15/10 KMPH",
+      "marked": "T/B 912; 15/10 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / SWR Notes"
+    },
+    {
+      "id": 30,
+      "category": "Authorities & Forms",
+      "pages": "P.12, 16, 22",
+      "q": "In case SPI (Shunting Permitted Indicator) fails, ___ authority shall be given.",
+      "answer": "T/806",
+      "marked": "T/806",
+      "status": "Correct",
+      "ref": "G&SR 5.14"
+    },
+    {
+      "id": 31,
+      "category": "Authorities & Forms",
+      "pages": "P.18, 29",
+      "q": "The written authority to pass Home signal at ON in 'C' class station will be ___.",
+      "answer": "T/369(3b)",
+      "marked": "T/369(3b)",
+      "status": "Correct",
+      "ref": "G&SR 3.69"
+    },
+    {
+      "id": 32,
+      "category": "Authorities & Forms",
+      "pages": "P.18, 22",
+      "q": "To receive a train from wrong line in Auto Block system, Loco Pilot will get ___.",
+      "answer": "T/509",
+      "marked": "T/509",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 33,
+      "category": "Authorities & Forms",
+      "pages": "P.20, 37",
+      "q": "___ is the authority to despatch/start a train from a non-signalled line.",
+      "answer": "T/511",
+      "marked": "T/511",
+      "status": "Correct",
+      "ref": "G&SR 5.11"
+    },
+    {
+      "id": 34,
+      "category": "Authorities & Forms",
+      "pages": "P.20",
+      "q": "On D/L when a material train is allowed to work on wrong line and return, authority will be ___.",
+      "answer": "T/A 602 (Block Ticket)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 35,
+      "category": "Authorities & Forms",
+      "pages": "P.22, 31",
+      "q": "Starting from a roadside station when Starter is defective, Loco Pilot will get written authority ___.",
+      "answer": "T/369(3b)",
+      "marked": "T/369(3b)",
+      "status": "Correct",
+      "ref": "G&SR 3.69"
+    },
+    {
+      "id": 36,
+      "category": "Authorities & Forms",
+      "pages": "P.22",
+      "q": "On D/L Automatic system during TSL working, ___ will be given as written authority and speed of 1st train will be ___.",
+      "answer": "T/E 912; First train 25 KMPH (subsequent Normal)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "G&SR Auto Rules"
+    },
+    {
+      "id": 37,
+      "category": "Authorities & Forms",
+      "pages": "P.26",
+      "q": "Divisional Caution Order is issued at ___ station.",
+      "answer": "Notice station / Originating station",
+      "marked": "Originating / Notice station",
+      "status": "Correct",
+      "ref": "G&SR 4.09"
+    },
+    {
+      "id": 38,
+      "category": "Authorities & Forms",
+      "pages": "P.31",
+      "q": "Written authority during total interruption on D/L Absolute system of working is ___.",
+      "answer": "T/C 602",
+      "marked": "T/B 602 [Paper wrong]",
+      "status": "Corrected",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 39,
+      "category": "Authorities & Forms",
+      "pages": "P.36",
+      "q": "T/C 912 is an authority to ___.",
+      "answer": "Enter an obstructed block section (Relief Engine/Train) in Auto section",
+      "marked": "Enter in obstructed line in Auto section",
+      "status": "Correct",
+      "ref": "G&SR 9.12 / SWR Notes"
+    },
+    {
+      "id": 40,
+      "category": "Authorities & Forms",
+      "pages": "P.37",
+      "q": "The engineering stop order form No. is ___ for UP and ___ for DN train.",
+      "answer": "ED-9.39 (or T/409 caution order / Engineering Stop Order as per SER)",
+      "marked": "ED-9.39 (UP) / ED-9.40 (DN)",
+      "status": "Correct",
+      "ref": "SER Engineering Rules"
+    },
+    {
+      "id": 41,
+      "category": "Authorities & Forms",
+      "pages": "P.37",
+      "q": "The authority to proceed into a blocked/obstructed block section in Absolute block system is ___.",
+      "answer": "T/A 602",
+      "marked": "T/A 602",
+      "status": "Correct",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 42,
+      "category": "Speed & ODC",
+      "pages": "P.3, 5, 22",
+      "q": "The speed of Patrol / Searchlight special (with engine in rear / pushing) is ___.",
+      "answer": "40 KMPH",
+      "marked": "40 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 43,
+      "category": "Speed & ODC",
+      "pages": "P.3, 4",
+      "q": "During total interruption of communication on D/L Absolute system, speed of 2nd/subsequent train is ___.",
+      "answer": "25/10 KMPH (Every train on T/C 602 runs at 25/10 KMPH; Normal applies to TSL T/D 602)",
+      "marked": "Normal [Paper wrong]",
+      "status": "Corrected",
+      "ref": "G&SR 6.02 / SWR Notes"
+    },
+    {
+      "id": 44,
+      "category": "Speed & ODC",
+      "pages": "P.5",
+      "q": "Non-air-braked goods train may be allowed with a speed of ___.",
+      "answer": "30 KMPH (or 40 KMPH under special instructions)",
+      "marked": "30 KMPH",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 45,
+      "category": "Speed & ODC",
+      "pages": "P.5",
+      "q": "Speed of 1st train in case of total interruption on D/L Absolute system of working is ___.",
+      "answer": "25/10 KMPH",
+      "marked": "25/10 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 46,
+      "category": "Speed & ODC",
+      "pages": "P.5",
+      "q": "Speed over a point provided with curved switch is ___.",
+      "answer": "15 KMPH (30 KMPH if symmetrical split)",
+      "marked": "15 KMPH",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 47,
+      "category": "Speed & ODC",
+      "pages": "P.8, 18",
+      "q": "Speed of 'B' class ODC while passing station yard will be ___.",
+      "answer": "15 KMPH (40 KMPH normal, 15 KMPH through yard/turnout)",
+      "marked": "15 KMPH (P.8 wrote 25)",
+      "status": "Corrected",
+      "ref": "IR ODC Rules / SWR Notes"
+    },
+    {
+      "id": 48,
+      "category": "Speed & ODC",
+      "pages": "P.14",
+      "q": "Speed of 'C' class ODC while passing station yard will be ___.",
+      "answer": "8 KMPH (25 KMPH normal, 8 KMPH through yard/turnout)",
+      "marked": "25/8 KMPH",
+      "status": "Correct",
+      "ref": "IR ODC Rules / SWR Notes"
+    },
+    {
+      "id": 49,
+      "category": "Speed & ODC",
+      "pages": "P.10, 14, 39",
+      "q": "Speed of Material train while passing through a station will be ___.",
+      "answer": "Normal (Booked speed; 8 KMPH only when pushing without BV leading)",
+      "marked": "Normal (P.10 wrote 8)",
+      "status": "Corrected",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 50,
+      "category": "Speed & ODC",
+      "pages": "P.26",
+      "q": "Speed of Material train while engine is pushing and brake van is NOT leading is ___.",
+      "answer": "8 KMPH (walking speed)",
+      "marked": "8 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 4.12"
+    },
+    {
+      "id": 51,
+      "category": "Speed & ODC",
+      "pages": "P.10, 39",
+      "q": "The speed of train if Calling-on signal is lowered below Starter signal will be ___.",
+      "answer": "Not exceeding 15/10 KMPH (proceed cautiously)",
+      "marked": "Very cautiously / 15/10 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 3.13 / SWR Notes"
+    },
+    {
+      "id": 52,
+      "category": "Speed & ODC",
+      "pages": "P.12, 16, 24",
+      "q": "While placing a dead loco in shed limits bay line, shunting speed should not exceed ___.",
+      "answer": "3 KMPH (or 5 KMPH as per local shed SWR)",
+      "marked": "3 KMPH (or 5 KMPH)",
+      "status": "Correct",
+      "ref": "Shed / Bay Line Shunting Rules"
+    },
+    {
+      "id": 53,
+      "category": "Speed & ODC",
+      "pages": "P.16",
+      "q": "Shunting speed for inflammable wagon is ___.",
+      "answer": "8 KMPH",
+      "marked": "8 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 5.20"
+    },
+    {
+      "id": 54,
+      "category": "Speed & ODC",
+      "pages": "P.20",
+      "q": "In case of rail fracture more serious in nature, train may be allowed at a speed not exceeding ___.",
+      "answer": "Stop Dead (Train not permitted until PWI certifies; 10 KMPH after clamping)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 55,
+      "category": "Speed & ODC",
+      "pages": "P.24",
+      "q": "Maximum speed for bay line shunting is ___.",
+      "answer": "5 KMPH (or 3 KMPH for dead loco)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "Yard Shunting Rules"
+    },
+    {
+      "id": 56,
+      "category": "Speed & ODC",
+      "pages": "P.26",
+      "q": "If speedometer is defective, the train should be worked at ___ speed.",
+      "answer": "10% less than Maximum Permissible Speed (MPS)",
+      "marked": "10% less than MPS",
+      "status": "Correct",
+      "ref": "SER Operating Rules"
+    },
+    {
+      "id": 57,
+      "category": "Speed & ODC",
+      "pages": "P.26",
+      "q": "The speed of the subsequent train with written authority T/C 602 is ___.",
+      "answer": "25/10 KMPH",
+      "marked": "25/10 KMPH",
+      "status": "Correct",
+      "ref": "G&SR 6.02"
+    },
+    {
+      "id": 58,
+      "category": "Speed & ODC",
+      "pages": "P.37",
+      "q": "The speed of first train with T/D 912 is ___.",
+      "answer": "25 KMPH (subsequent trains Normal)",
+      "marked": "25 KMPH",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 59,
+      "category": "Speed & ODC",
+      "pages": "P.37, 39",
+      "q": "The speed of a train with spring broken and clamped wagon is ___.",
+      "answer": "40 KMPH (30 KMPH in some divisions; 40 KMPH per SER)",
+      "marked": "40 KMPH",
+      "status": "Correct",
+      "ref": "Wagon Maint. Manual"
+    },
+    {
+      "id": 60,
+      "category": "Station & Block",
+      "pages": "P.3, 12, 16",
+      "q": "Catch siding is provided to protect ___.",
+      "answer": "Station Section (from runaway rolling stock from block section)",
+      "marked": "Station Section",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 61,
+      "category": "Station & Block",
+      "pages": "P.5, 39",
+      "q": "Trap siding / Slip siding is provided to protect ___.",
+      "answer": "Block Section (from rolling stock escaping station)",
+      "marked": "Block Section",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 62,
+      "category": "Station & Block",
+      "pages": "P.3, 5",
+      "q": "PH (Passenger Halt) marker is provided at ___ station.",
+      "answer": "'D' Class station (Non-block station)",
+      "marked": "'D' class station",
+      "status": "Correct",
+      "ref": "G&SR 1.03"
+    },
+    {
+      "id": 63,
+      "category": "Station & Block",
+      "pages": "P.4, 12, 16, 24",
+      "q": "Sand hump is provided for / is a substitute for ___.",
+      "answer": "Signal Overlap (and Isolation)",
+      "marked": "Isolation / Signal Overlap",
+      "status": "Correct",
+      "ref": "G&SR 3.40 / SEM"
+    },
+    {
+      "id": 64,
+      "category": "Station & Block",
+      "pages": "P.8",
+      "q": "In Standard III interlocking, isolation of main line is ___.",
+      "answer": "Essential",
+      "marked": "Essential",
+      "status": "Correct",
+      "ref": "SEM"
+    },
+    {
+      "id": 65,
+      "category": "Station & Block",
+      "pages": "P.8",
+      "q": "The adequate distance at 'C' class MOMA station is ___.",
+      "answer": "400 meters (Block overlap in TAST; 180 m in MACLS)",
+      "marked": "400 m",
+      "status": "Correct",
+      "ref": "G&SR 3.40"
+    },
+    {
+      "id": 66,
+      "category": "Station & Block",
+      "pages": "P.10, 29, 36",
+      "q": "Station section on S/L MOMA signalling section where there is no SLB or Adv. Starter is ___.",
+      "answer": "Outermost facing point to outermost facing point (P.10 wrote Home to Home — that is TAST)",
+      "marked": "Outermost facing point to outermost facing point",
+      "status": "Corrected",
+      "ref": "G&SR 1.02 / SWR Notes"
+    },
+    {
+      "id": 67,
+      "category": "Station & Block",
+      "pages": "P.12, 16",
+      "q": "Station section of a 'B' class station in D/L Absolute block system in MOMA signalling is ___.",
+      "answer": "BSLB (or outermost facing point) to Last Stop Signal (Adv. Starter)",
+      "marked": "Outermost facing point / BSLB to Last Stop Signal",
+      "status": "Correct",
+      "ref": "G&SR 1.02 / SWR Notes"
+    },
+    {
+      "id": 68,
+      "category": "Station & Block",
+      "pages": "P.14",
+      "q": "On D/L Automatic section, station limit is between ___.",
+      "answer": "Auto signal in rear of Home signal to Last Stop Signal",
+      "marked": "Auto signal in rear of Home to LSS",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 69,
+      "category": "Station & Block",
+      "pages": "P.31",
+      "q": "In Auto section Single Line, station limit is from ___ to ___.",
+      "answer": "Home signal to Home signal",
+      "marked": "Home to Home",
+      "status": "Correct",
+      "ref": "G&SR Auto Rules / SWR Notes"
+    },
+    {
+      "id": 70,
+      "category": "Station & Block",
+      "pages": "P.26",
+      "q": "Block forward is not done in ___.",
+      "answer": "Single Line",
+      "marked": "Single Line",
+      "status": "Correct",
+      "ref": "G&SR 1.02"
+    },
+    {
+      "id": 71,
+      "category": "Boards & Indicators",
+      "pages": "P.3, 4",
+      "q": "'T' Board is provided at a distance of ___ meters from the vulnerable location.",
+      "answer": "Length of longest train in section (approx. 700–800 m for goods)",
+      "marked": "800 mtrs",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 72,
+      "category": "Boards & Indicators",
+      "pages": "P.4",
+      "q": "Goods Warning Board shall be provided at a distance of ___.",
+      "answer": "1400 meters (1.4 KM) in rear of First Stop Signal",
+      "marked": "1400 meters",
+      "status": "Correct",
+      "ref": "G&SR 3.63"
+    },
+    {
+      "id": 73,
+      "category": "Boards & Indicators",
+      "pages": "P.18",
+      "q": "___ board is provided before curves/cuttings when visibility is not clear up to 800 m.",
+      "answer": "'W' (Whistle) Board (at 600 m / 800 m)",
+      "marked": "W (Whistle) board",
+      "status": "Correct",
+      "ref": "IRPWM / G&SR 3.63"
+    },
+    {
+      "id": 74,
+      "category": "Boards & Indicators",
+      "pages": "P.22",
+      "q": "The point outside the station limit is indicated by ___ and placed at a distance of ___ m before facing point.",
+      "answer": "'S' Marker / 'S' Indicator; 400 m (or 180 m) before facing point",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "SEM / SER SWR"
+    },
+    {
+      "id": 75,
+      "category": "Boards & Indicators",
+      "pages": "P.31",
+      "q": "'C' (Caution) board is provided at a distance of ___ meters.",
+      "answer": "1200 meters (on routes >100 kmph; 800 m on other BG routes)",
+      "marked": "1200 meters",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 76,
+      "category": "Boards & Indicators",
+      "pages": "P.37",
+      "q": "The distance between Caution Indicator and Speed Indicator should be ___.",
+      "answer": "1170 meters (1200 m - 30 m) on >100 kmph routes [or 770 m on 800 m routes]",
+      "marked": "1170 m",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 77,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.8",
+      "q": "There should be at least ___ working brake cylinders at the rear end of the train.",
+      "answer": "3 working brake cylinders (or 2–3 operative wagons at rear)",
+      "marked": "03",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 78,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.12, 16",
+      "q": "Before EOT (attaching engine) of a coaching train, loco is to be stopped ___ m from rake.",
+      "answer": "20 meters",
+      "marked": "20 m",
+      "status": "Correct",
+      "ref": "G&SR 5.14 / SWR Notes"
+    },
+    {
+      "id": 79,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.12, 16",
+      "q": "No. of wooden skids (wedges) provided in a WAP-7 / WAG-7 loco is ___.",
+      "answer": "4 wooden wedges/skids",
+      "marked": "4",
+      "status": "Correct",
+      "ref": "SER Loco Rules / SWR Notes"
+    },
+    {
+      "id": 80,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.12, 16",
+      "q": "Maximum BP pressure leakage allowed for Goods train is ___.",
+      "answer": "0.25 kg/cm² per minute",
+      "marked": "0.25 kg/cm² per minute",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 81,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.14",
+      "q": "After destruction of full pressure, if the piston of a wagon does not remain in applied condition for 30 min, it is called ___.",
+      "answer": "Inoperative / Inactive piston",
+      "marked": "Inactive / Inoperative piston",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 82,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.14, 20, 36",
+      "q": "On steep gradient / Ghat section, minimum ___ % brake cylinders must be operative.",
+      "answer": "90% (100% at originating station for Ghat)",
+      "marked": "90%",
+      "status": "Correct",
+      "ref": "SER Ghat Rules"
+    },
+    {
+      "id": 83,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.14, 24, 29",
+      "q": "End-to-End examination is done preferably in ___ condition after unloading.",
+      "answer": "Empty condition",
+      "marked": "Empty",
+      "status": "Correct",
+      "ref": "Freight Maint. Manual"
+    },
+    {
+      "id": 84,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.14",
+      "q": "FIVA (Failure Indication cum Brake Application) is associated with ___ coach.",
+      "answer": "LHB (Air Spring) coach",
+      "marked": "LHB",
+      "status": "Correct",
+      "ref": "LHB Coach Manual"
+    },
+    {
+      "id": 85,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.14",
+      "q": "Maximum number of fire extinguishers provided in each electric loco is ___.",
+      "answer": "4 (2 in each cab)",
+      "marked": "4",
+      "status": "Correct",
+      "ref": "AC Loco Manual"
+    },
+    {
+      "id": 86,
+      "category": "Brake Power & Rolling Stock",
+      "pages": "P.20",
+      "q": "Time prescribed for GDR check when brake power check is required is ___.",
+      "answer": "45 minutes (30 min without BP % check)",
+      "marked": "Unmarked",
+      "status": "Unmarked",
+      "ref": "SER GDR Rules"
+    },
+    {
+      "id": 87,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.4, 12, 16, 24",
+      "q": "Whistle code for fouling mark not clear is ___.",
+      "answer": "— — 0 0 (Two long, two short) [Note: — — — is Guard to release brakes / Caution]",
+      "marked": "— — — (Three long) [Paper wrong]",
+      "status": "Corrected",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 88,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.5, 20, 36, 39",
+      "q": "Whistle code for token missed / wrong authority to proceed is ___.",
+      "answer": "0 — 0 (Short-Long-Short)",
+      "marked": "0 — 0 (Short-Long-Short)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 89,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.8",
+      "q": "Whistle code for train parting is ___.",
+      "answer": "— 0 — 0 (Long-Short-Long-Short)",
+      "marked": "— 0 — 0",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 90,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.10",
+      "q": "Whistle code for train arrived incomplete is ___.",
+      "answer": "0 — 0 — (or — — 0 — per SER SWR)",
+      "marked": "— — 0 —",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 91,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.18, 37",
+      "q": "Whistle code for Guard to apply brake is ___.",
+      "answer": "0 0 0 (Three short blasts)",
+      "marked": "0 0 0 (Three short)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 92,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.18",
+      "q": "The Guard shall indicate parting of train at night by ___.",
+      "answer": "Waving a white light up and down (vertically)",
+      "marked": "Vertically waving white light",
+      "status": "Correct",
+      "ref": "G&SR 6.08"
+    },
+    {
+      "id": 93,
+      "category": "Whistle & Hand Signals",
+      "pages": "P.36",
+      "q": "Whistle code for train not ready is ___.",
+      "answer": "0 0 (Two short) or 0 0 —",
+      "marked": "0 0 — (Short-Short-Long)",
+      "status": "Correct",
+      "ref": "G&SR 4.50"
+    },
+    {
+      "id": 94,
+      "category": "Accidents & Protection",
+      "pages": "P.3, 5",
+      "q": "After experiencing bad riding, the Loco Pilot shall stop his train ___ on arrival at next station.",
+      "answer": "Without clearing the block section",
+      "marked": "Without clearing block section",
+      "status": "Correct",
+      "ref": "SR 6.07 / SWR Notes"
+    },
+    {
+      "id": 95,
+      "category": "Accidents & Protection",
+      "pages": "P.4, 24",
+      "q": "The life of detonator manufactured during 2015 is ___.",
+      "answer": "5 years normal (extendable up to 8 years: 5+1+1+1)",
+      "marked": "5+1+1+1 = 8 years",
+      "status": "Correct",
+      "ref": "G&SR 3.64"
+    },
+    {
+      "id": 96,
+      "category": "Accidents & Protection",
+      "pages": "P.39",
+      "q": "Detonator is valid for ___ years on branch line.",
+      "answer": "5 years normal (extendable up to 8 years)",
+      "marked": "8 years (5+3)",
+      "status": "Correct",
+      "ref": "G&SR 3.64"
+    },
+    {
+      "id": 97,
+      "category": "Accidents & Protection",
+      "pages": "P.10",
+      "q": "More than ___ mm gap on rail head is considered as serious rail fracture.",
+      "answer": "30 mm",
+      "marked": "30 mm",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 98,
+      "category": "Accidents & Protection",
+      "pages": "P.18",
+      "q": "A rail shall be considered badly fractured when rail foot is broken of more than ___ mm.",
+      "answer": "150 mm",
+      "marked": "150 mm",
+      "status": "Correct",
+      "ref": "IRPWM"
+    },
+    {
+      "id": 99,
+      "category": "Accidents & Protection",
+      "pages": "P.24",
+      "q": "The safety radius of a burning vehicle is ___.",
+      "answer": "45 meters",
+      "marked": "45 m",
+      "status": "Correct",
+      "ref": "G&SR 6.10"
+    },
+    {
+      "id": 100,
+      "category": "Accidents & Protection",
+      "pages": "P.26",
+      "q": "The testing periodicity of fire extinguishers is ___ from the date of filling.",
+      "answer": "90 days (3 months / Quarterly inspection)",
+      "marked": "90 days (3 months)",
+      "status": "Correct",
+      "ref": "Fire Safety Manual"
+    },
+    {
+      "id": 101,
+      "category": "Accidents & Protection",
+      "pages": "P.29",
+      "q": "Signal Passing at Danger (SPAD) is ___ class accident.",
+      "answer": "H-class accident",
+      "marked": "H class",
+      "status": "Correct",
+      "ref": "Accident Manual"
+    },
+    {
+      "id": 102,
+      "category": "Accidents & Protection",
+      "pages": "P.37",
+      "q": "The minimum distance between two detonators should be ___ during placement.",
+      "answer": "10 meters",
+      "marked": "10 meters",
+      "status": "Correct",
+      "ref": "G&SR 6.03"
+    },
+    {
+      "id": 103,
+      "category": "Crew Duties & General",
+      "pages": "P.5",
+      "q": "Time allowance for goods train to stop is ___ min and ___ min to start.",
+      "answer": "2 minutes to stop, 3 minutes to start",
+      "marked": "2 min to stop, 3 min to start",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 104,
+      "category": "Crew Duties & General",
+      "pages": "P.8",
+      "q": "When Guard all-right signal is not visible due to curve, LP can start train after seeing ___.",
+      "answer": "SM's all-right signal / Walkie-Talkie confirmation from Guard",
+      "marked": "All-right signal of SM / Walkie-Talkie confirmation",
+      "status": "Correct",
+      "ref": "G&SR 4.35"
+    },
+    {
+      "id": 105,
+      "category": "Crew Duties & General",
+      "pages": "P.12",
+      "q": "Full form of ARME is ___.",
+      "answer": "Accident Relief Medical Equipment",
+      "marked": "Accident Relief Medical Equipment",
+      "status": "Correct",
+      "ref": "Disaster Mgmt Manual"
+    },
+    {
+      "id": 106,
+      "category": "Crew Duties & General",
+      "pages": "P.16",
+      "q": "Full form of EOTT is ___.",
+      "answer": "End of Train Telemetry",
+      "marked": "End of Train Telemetry",
+      "status": "Correct",
+      "ref": "Indian Railways"
+    },
+    {
+      "id": 107,
+      "category": "Crew Duties & General",
+      "pages": "P.18, 24",
+      "q": "Full form of SPART is ___.",
+      "answer": "Self Propelled Accident Relief Train",
+      "marked": "Self Propelled Accident Relief Train",
+      "status": "Correct",
+      "ref": "Disaster Mgmt Manual"
+    },
+    {
+      "id": 108,
+      "category": "Crew Duties & General",
+      "pages": "P.14, 22, 29",
+      "q": "Formula to calculate speed of a train is ___.",
+      "answer": "3600 / Time in seconds to cover 1 KM (or 60x60 / sec per KM)",
+      "marked": "3600 / time for 1 KM in sec (or OHE masts in 1 min x 3.6)",
+      "status": "Correct",
+      "ref": "Operating Manual"
+    },
+    {
+      "id": 109,
+      "category": "Crew Duties & General",
+      "pages": "P.20",
+      "q": "Sign OFF to Sign ON minimum No. of periodic rest in a month should be ___.",
+      "answer": "5 periods of 22 consecutive hours OR 4 periods of 30 consecutive hours",
+      "marked": "5 of 22 hrs or 4 of 30 hrs",
+      "status": "Correct",
+      "ref": "HOER (Running Staff)"
+    },
+    {
+      "id": 110,
+      "category": "Crew Duties & General",
+      "pages": "P.29",
+      "q": "Running train means ___.",
+      "answer": "A train which has started under an authority to proceed and has not completed its journey",
+      "marked": "A train started under authority to proceed and not completed journey",
+      "status": "Correct",
+      "ref": "G&SR 1.02"
+    },
+    {
+      "id": 111,
+      "category": "Crew Duties & General",
+      "pages": "P.36",
+      "q": "Normally ___ persons other than engine crew shall be permitted to travel in the cab.",
+      "answer": "3 persons (Total 5 including LP & ALP)",
+      "marked": "3",
+      "status": "Correct",
+      "ref": "G&SR 4.22"
+    }
+  ],
+  "descriptive": [
+    {
+      "id": 1,
+      "part": "long",
+      "pages": "P.3, 5, 29, 37",
+      "title": "How will you clear a stabled load from a Non-TXR station (Invalid BPC / Stabled 6–24 hrs, 24–96 hrs, and >96 hrs)?",
+      "points": [
+        {
+          "heading": "Stabled up to 24 hours (including 6–24 hrs) with Valid BPC",
+          "text": "Perform Air Pressure Continuity Test (BP drop & recreation) jointly by LP and Guard. No fresh BPC required; proceed to destination."
+        },
+        {
+          "heading": "Stabled for more than 24 hours (24–96 hrs) or BPC Invalid",
+          "text": "Perform Joint Guard-Driver (GDR) Check. Verify all handbrakes are released, wooden wedges removed, doors closed, hosepipes coupled, angle cocks open, and empty/load handles set properly (Loaded if gross weight > 42.5 tonnes)."
+        },
+        {
+          "heading": "Brake Power Calculation",
+          "text": "Check operative brake cylinders (must achieve minimum 85% / 90% as per section rules; at least 3 operative wagons at rear). Record findings on the GDR Check Memo signed jointly by LP and Guard, and obtain SM's endorsement."
+        },
+        {
+          "heading": "Stabled for more than 96 hours (4 days)",
+          "text": "Requires TXR examination if feasible; if at a non-TXR point where TXR cannot reach, clear only up to the next TXR examination point after thorough GDR check with BP% verification, continuity test, and Control's permission."
+        },
+        {
+          "heading": "Clearance Limit",
+          "text": "A train cleared on a GDR memo must run only up to the next TXR point in the direction of movement for proper examination and fresh BPC."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 2,
+      "part": "long",
+      "pages": "P.3",
+      "title": "Write the duties of ALP at each Engineering Board provided at a Speed Restriction Zone.",
+      "points": [
+        {
+          "heading": "Caution Indicator ('C' Board — 1200 m / 800 m in rear)",
+          "text": "Call out the Caution Indicator loudly to LP, verify the restriction details against the Caution Order (T/409), and alert LP to commence braking so speed is brought down before the Speed Indicator."
+        },
+        {
+          "heading": "Stop Indicator (30 m in rear, if Stop Dead restriction)",
+          "text": "Ensure the train comes to a dead stop short of the Stop Indicator, confirm hand signal / written memo from the Engineering representative, and note details in the Caution Order."
+        },
+        {
+          "heading": "Speed Indicator (30 m in rear of work spot)",
+          "text": "Call out the restricted speed figure displayed on the board, monitor the speedometer continuously, and alert LP immediately if speed exceeds the limit."
+        },
+        {
+          "heading": "Termination Indicators ('T/P' for Passenger, 'T/G' for Goods)",
+          "text": "Keep watch on the rear of the train and call out the 'T/P' or 'T/G' board only after the entire train has cleared the restricted zone, enabling LP to resume normal sectional speed."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 3,
+      "part": "long",
+      "pages": "P.3",
+      "title": "State the different options/methods to pass Home Signal at 'ON' in Absolute Block System.",
+      "points": [
+        {
+          "heading": "Important Note (Home Signal 'No Light')",
+          "text": "In Absolute Block System, if the Home signal has 'No Light', the rear SM issues only a Caution Order (T/409). LP must stop at the signal and pass only on proper authority."
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "S.No.",
+            "Authority to Pass Home Signal at ON",
+            "Maximum Speed",
+            "Proceed Hand Signal (PHS) Displayed From"
+          ],
+          "rows": [
+            [
+              "1",
+              "Taking 'OFF' of Calling-on Signal",
+              "Not exceeding 15/10 KMPH",
+              "Not required"
+            ],
+            [
+              "2",
+              "Private Number obtained over Signal Post Telephone from SM",
+              "Not exceeding 15 KMPH",
+              "Station Platform or Cabin"
+            ],
+            [
+              "3",
+              "Written Authority T/369(3b) delivered at the foot of the signal",
+              "Not exceeding 15 KMPH",
+              "Engine Footboard (by Pilotman/Pointsman)"
+            ],
+            [
+              "4",
+              "Advance Written Authority T/369(1) issued by rear SM",
+              "Not exceeding 15 KMPH",
+              "Foot of the defective reception stop signal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "part": "long",
+      "pages": "P.5, 14, 39",
+      "title": "What is 'Authority to Proceed'? State the different procedures to pass Home Signal at 'ON' in Automatic Block System.",
+      "points": [
+        {
+          "heading": "Authority to Proceed (G&SR 1.02)",
+          "text": "The authority given to the Loco Pilot of a train, under the system of working, to enter the block section with his train (e.g., taking 'OFF' of LSS in D/L or Tokenless S/L, Token + LSS in Token S/L, or written authorities like T/369(3b), PLCT, T/D 912)."
+        },
+        {
+          "heading": "Case A — Semi-Automatic Home Signal with 'A' Marker GLOWING (D/L)",
+          "text": "Treat as an Automatic Stop Signal (GR 9.02). Wait 1 minute by day / 2 minutes by night, blow whistle (0 — 0), and proceed cautiously at speed not exceeding 15 KMPH (clear view) / 10 KMPH (restricted view) up to the next stop signal."
+        },
+        {
+          "heading": "Case B — 'A' Marker NOT Glowing or NOT Provided (Manual/Semi-Auto in D/L & S/L)",
+          "text": "Pass only by one of the following three methods (Note: Advance Pilot-in Memo T/369(1) is NOT issued in Auto Section):"
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "S.No.",
+            "Authority (When 'A' Marker Extinguished / Absent)",
+            "Maximum Speed",
+            "PHS Displayed From"
+          ],
+          "rows": [
+            [
+              "1",
+              "Calling-on Signal taken 'OFF'",
+              "Not exceeding 15/10 KMPH",
+              "Not required"
+            ],
+            [
+              "2",
+              "Private Number over Signal Post Telephone from SM",
+              "Not exceeding 15/10 KMPH",
+              "Station Platform or Cabin"
+            ],
+            [
+              "3",
+              "Written Authority T/369(3b)",
+              "Not exceeding 15/10 KMPH",
+              "Engine Footboard"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "part": "long",
+      "pages": "P.4, 14",
+      "title": "What is GDR Check? How do you release brake binding of BOXN (N-Box) and BMBS wagons?",
+      "points": [
+        {
+          "heading": "GDR Check (Guard-Driver Check)",
+          "text": "A joint inspection carried out by the Loco Pilot and Guard at a non-TXR point when a train is stabled >24 hrs, back-loaded, or has an invalid BPC, to ensure safe running and adequate brake power up to the next TXR point."
+        },
+        {
+          "heading": "Releasing Brake Binding in BOXN (Conventional Air-Braked Wagon)",
+          "text": "(1) Ensure BP is charged to 5.0 kg/cm² and FP to 6.0 kg/cm². (2) Pull the manual release valve (QRV) handle on the Distributor Valve (DV) momentarily to vent Auxiliary Reservoir (AR) / Brake Cylinder (BC) air. (3) If binding persists, isolate the DV by turning its isolating cock handle to horizontal/closed position, then pull the manual release handle continuously until all air drains and brake blocks release. (4) Check handbrake is fully released and slack adjuster/rigging is not jammed."
+        },
+        {
+          "heading": "Releasing Brake Binding in BMBS (Bogie Mounted Brake System) Wagon",
+          "text": "(1) Check BP pressure is 5.0 kg/cm². (2) Pull the DV manual release wire/handle momentarily. (3) If brake blocks remain pressed on one or both bogies, close the DV isolating cock and completely drain the AR and both bogie brake cylinders via the release valve. (4) Verify both bogie cylinders have retracted; if a bogie cylinder is mechanically jammed, isolate that specific bogie using the bogie isolating cock and check brake power % before proceeding."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 6,
+      "part": "long",
+      "pages": "P.4, 31",
+      "title": "On arriving at an IBS signal at Danger ('ON'), how will you pass it (with and without portable telephone)?",
+      "points": [
+        {
+          "heading": "Initial Action",
+          "text": "Stop the train short of the IBS signal. Contact the Station Master in rear using the Signal Post Telephone provided at the IBS post."
+        },
+        {
+          "heading": "Case 1 — Telephone Working & Block Section Ahead Clear",
+          "text": "Rear SM authorizes LP to pass IBS at 'ON' by giving a Private Number (and confirming Line Clear from advance station). LP passes IBS at 'ON' and proceeds at Normal speed."
+        },
+        {
+          "heading": "Case 2 — Telephone Working, Line Clear NOT Obtained (Axle Counter/Comm. Failure)",
+          "text": "Rear SM instructs LP to pass IBS at 'ON' with Private Number and proceed cautiously at 15 KMPH (day/clear view) / 8 KMPH (night/restricted view) up to the First Stop Signal of the advance station."
+        },
+        {
+          "heading": "Case 3 — Signal Post Telephone Defective (No Communication)",
+          "text": "Wait for 5 minutes at the IBS signal. If still unable to contact rear SM (even via portable telephone/CUG/emergency phone), LP shall pass the IBS at 'ON' on his own authority, blow whistle frequently, and proceed cautiously at speed not exceeding 15 KMPH (clear view) / 8 KMPH (restricted view) up to the First Stop Signal of the station ahead, reporting the failure to SM ahead."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 7,
+      "part": "long",
+      "pages": "P.4",
+      "title": "Write the duties of LP & ALP while the train is in motion to avoid SPAD (Signal Passing at Danger).",
+      "points": [
+        {
+          "heading": "Pre-Departure Vigilance",
+          "text": "Thoroughly check locomotive brakes, RS valve, BPC validity, and perform Continuity Test, Brake Feel Test (10–15 KMPH), and Brake Power Test in the first block section."
+        },
+        {
+          "heading": "Continuous Calling Out of Signals",
+          "text": "ALP and LP must continuously call out the aspect of every signal loudly with hand gestures as soon as it is sighted and confirm it pertains to their own line (especially at parallel signals/yards using arrow marks)."
+        },
+        {
+          "heading": "Speed Control on Caution / Attention",
+          "text": "Immediately regulate speed upon sighting Yellow/Double Yellow. Never rely solely on Regenerative/Rheostatic braking (RB/RG) when approaching a signal at 'ON'—always use train brakes (A9) in good time."
+        },
+        {
+          "heading": "Crawling Speed & Stoppage",
+          "text": "Bring the train down to crawling speed well short of a Red signal and stop safely before the signal post."
+        },
+        {
+          "heading": "Poor Visibility & Unseen Signals",
+          "text": "Treat any signal that is not visible or extinguished as 'RED' (Danger). Avoid over-speeding, over-confidence, and distractions (mobile phones prohibited)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 8,
+      "part": "long",
+      "pages": "P.5, 8, 36",
+      "title": "State the procedure to back a train from block section to rear station, and to back a train infringing the Backing Limit Board in an IB signalling section.",
+      "points": [
+        {
+          "heading": "General Rule (Backing from Block Section to Rear Station — GR 4.12)",
+          "text": "Normally prohibited except in emergencies (accident, obstruction, engine failure/stalling)."
+        },
+        {
+          "heading": "Step 1 — Permission & Protection",
+          "text": "Inform the rear Station Master via Walkie-Talkie/CUG/Control and obtain written authority (or Private Number in emergency). Protect the rear of the train as per GR 6.03 before moving."
+        },
+        {
+          "heading": "Step 2 — Guard's Position & Speed",
+          "text": "The Guard shall travel in the rear-most brake van (leading during backing), continuously exhibit Proceed Hand Signal, and keep watch on the track/LC gates. Speed must NOT exceed 25 KMPH (if BV is leading) or 8 KMPH (walking speed, if BV is not leading)."
+        },
+        {
+          "heading": "Step 3 — Reception at Rear Station",
+          "text": "Stop at the outermost signal/LSS of the rear station; enter station limits only when piloted in or authorized by SM."
+        },
+        {
+          "heading": "Backing Infringing Backing Limit Board in IB Section",
+          "text": "(1) Obtain permission from the rear SM over IBS telephone/VHF/CUG. (2) Rear SM must ensure no following train has been dispatched and block the IB section. (3) Guard must stand in the rear BV with hand signals and detonators, ensuring safe clearance over LC gates. (4) Back cautiously at not exceeding 8–10 KMPH (or walking speed) and stop before fouling the rear station's LSS unless piloted in."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 9,
+      "part": "long",
+      "pages": "P.8, 10, 18, 29, 31, 37",
+      "title": "State the duties of LP & ALP if they experience a heavy jerk, lurch, or bad riding on run due to track defect in different sections (Normal, IB, and Auto).",
+      "points": [
+        {
+          "heading": "Immediate Action (All Sections)",
+          "text": "Control the train immediately, switch ON the Flasher Light, note the exact KM post, OHE mast number, time, and block section. Look back on both sides and check BP gauge, OHE, track, and formation. If any abnormality/derailment is suspected, stop immediately and protect per GR 6.03."
+        },
+        {
+          "heading": "Normal Section (S/L or D/L without IB, or between IBS and Station Ahead)",
+          "text": "Inform the SM ahead via Walkie-Talkie/CUG not to allow any train into the affected block section. Whistle continuously while approaching the next station. Stop at the next block station WITHOUT clearing the block section (engine opposite station building/cabin). Hand over a written memo with exact KM location and nature of defect to SM under clear acknowledgement. In S/L Token system, do NOT surrender the token before handing over the written memo."
+        },
+        {
+          "heading": "On Double Line Between Station and IBS Ahead",
+          "text": "Stop the train at the IBS signal even if it is showing 'OFF'. Contact the rear SM via the IBS Signal Post Telephone (or CUG/emergency phone) and inform him of the defect. Proceed further only after satisfying yourself that the rear SM/Control has fully understood."
+        },
+        {
+          "heading": "In Automatic Block Territory",
+          "text": "Alert the crew of the following train immediately via Walkie-Talkie. Contact Control / SM at either end via CUG or emergency telephone tap. If unable to establish contact, do NOT proceed further so that the rear Auto Stop Signal remains at Danger, protecting the following train. Also record the report in the CMS/lobby register."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 10,
+      "part": "long",
+      "pages": "P.8, 14, 22, 37, 39",
+      "title": "State the working procedure on Double Line Automatic Section when one line is obstructed, but signals are operative and communication is available (TSL Working).",
+      "points": [
+        {
+          "heading": "Pre-Conditions",
+          "text": "The unobstructed line must be clear of all obstructions, crossovers must be available at both stations, communication must be available, and Sr.DOM/DOM order must be obtained."
+        },
+        {
+          "heading": "Authority Issued",
+          "text": "Every train (both Right Line and Wrong Line) receives Written Authority T/E 912 (which includes Line Clear Ticket, Authority to pass LSS/Auto signals at ON as applicable, and Caution Order)."
+        },
+        {
+          "heading": "Speed Limit",
+          "text": "First train on Wrong Line runs at 25 KMPH; subsequent trains on Wrong Line and all trains on Right Line run at Normal speed (or as restricted by Caution Order)."
+        },
+        {
+          "heading": "Duties of LP Running on Wrong Line",
+          "text": "Switch ON Flasher Light, blow whistle frequently, pass LC gates and Neutral Sections carefully as per rules, and alert Gangmen/Gatemen/Keymen about TSL working. Stop at the First Stop Signal of the right line or LSS of the wrong line (whichever comes first) at the advance station and enter only when piloted in on T/509."
+        },
+        {
+          "heading": "Duties of LP Running on Right Line",
+          "text": "Run on T/E 912 at Normal speed obeying Auto signals (if signals operative) and hand over T/E 912 to the SM at the advance station."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 11,
+      "part": "long",
+      "pages": "P.10, 22",
+      "title": "What is a Block Ticket? Under what circumstances is it issued, and what precautions will you take while working a train with a Block Ticket?",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A Block Ticket (Form T/A 602 in Absolute Block System; T/C 912 in Automatic Block System) is a written authority to proceed into an obstructed/occupied block section without Line Clear for relief engines/trains, material trains, or heavy engineering work."
+        },
+        {
+          "heading": "Contents of Block Ticket",
+          "text": "(1) Authority to proceed without Line Clear, (2) Authority to pass departure stop signal(s) at 'ON', (3) Caution Order specifying location of obstruction and speed."
+        },
+        {
+          "heading": "Circumstances of Issue",
+          "text": "(1) Sending Relief Engine/Train into an obstructed block section, (2) Sending a train in the right direction on the wrong line on D/L without introducing TSL, (3) Working a Material Train, (4) Heavy Engineering Work."
+        },
+        {
+          "heading": "Trains Prohibited",
+          "text": "Passenger-carrying / Coaching trains are strictly NOT permitted on a Block Ticket."
+        },
+        {
+          "heading": "Precautions by LP",
+          "text": "Strictly observe speed limit of 15 KMPH (day/clear view) / 10 KMPH (night/restricted view). Whistle frequently. Read and understand all instructions and details of any previously issued Block Ticket. On reaching the site, enter arrival time, date, and sign the Block Ticket before handing it over to the Site In-Charge. Protection if stalled: 250m–250m–10m–45m (RHS)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 12,
+      "part": "long",
+      "pages": "P.10",
+      "title": "According to Subsidiary Rules, under what conditions is a BPC considered Invalid? State minimum Brake Power % from a Non-TXR station.",
+      "points": [
+        {
+          "heading": "Conditions Rendering BPC Invalid",
+          "text": "(1) Train stabled at any station/yard for more than 24 hours. (2) Rake integrity disturbed by attaching or detaching more than 4 bogie wagons (10 four-wheeler units). (3) Validity period (days) or permitted Kilometres (e.g., 6000/7500 km for CC rake, 12+3 days for Premium rake) expired. (4) End-to-End rake unloaded and back-loaded without fresh examination. (5) BPC missing, torn, illegible, or lacking TXR/SM signature, train number, or date. (6) Train involved in an accident/derailment or major fire."
+        },
+        {
+          "heading": "Minimum Brake Power % from Non-TXR Station",
+          "text": "Minimum 85% (for standard End-to-End/enroute clearance via GDR check; 90% for CC rakes and Ghat sections) with at least 3 operative brake cylinders at the rear end."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 13,
+      "part": "long",
+      "pages": "P.12, 16",
+      "title": "Name the signals that can be used for shunting purposes. Write the procedure to pass a defective Starter signal at 'ON'.",
+      "points": [
+        {
+          "heading": "Signals Used for Shunting",
+          "text": "(1) Shunt Signals (disc/position-light type), (2) Starter Signal (other than Last Stop Signal), (3) Calling-on Signal, (4) Hand Signals (when authorized by T/806 or pointsman)."
+        },
+        {
+          "heading": "Signals NOT Used for Shunting",
+          "text": "Last Stop Signal (Advance Starter) and First Stop Signal (Home/Outer)."
+        },
+        {
+          "heading": "Passing a Defective Starter Signal at 'ON' (Absolute Block System)",
+          "text": "(1) Obtain Written Authority T/369(3b) along with Proceed Hand Signal (PHS) at the foot of the signal; speed not exceeding 15 KMPH over facing points. (2) Alternatively, if a Calling-on signal is provided below the Starter and taken 'OFF', proceed cautiously at speed not exceeding 15/10 KMPH."
+        },
+        {
+          "heading": "Passing Defective Starter at 'ON' (Automatic Block System)",
+          "text": "(1) If 'A' marker is glowing: pass per GR 9.02 (1 min day / 2 min night, 15/10 KMPH). (2) If 'A' marker is extinguished/absent: pass on Calling-on signal OR Written Authority T/369(3b) with PHS at speed not exceeding 15/10 KMPH."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 14,
+      "part": "long",
+      "pages": "P.12, 24",
+      "title": "What precautions will you take during attaching of a GM Saloon in a coaching train, and while attaching/detaching a loco on a VIP Special?",
+      "points": [
+        {
+          "heading": "Before Attaching Loco (EOT)",
+          "text": "Bring the locomotive to a complete stop 20 meters short of the coaching rake/saloon."
+        },
+        {
+          "heading": "Coupling Approach",
+          "text": "Move forward only on proper hand signal from the Shunting Master/Pointsman at dead slow speed (2–3 KMPH) to ensure completely jerk-free coupling without bumping."
+        },
+        {
+          "heading": "Saloon Position & Locking",
+          "text": "Ensure the GM Saloon / VIP coach is attached at the prescribed position (usually rear-most), vestibule/end doors are secured, and CBC/screw coupling + safety chains are properly tightened."
+        },
+        {
+          "heading": "Brake & Continuity Check",
+          "text": "Ensure handbrakes are applied on the formation before detaching, and released after attaching. Conduct full BP (5.0 kg/cm²) and FP (6.0 kg/cm²) continuity test jointly with Guard/TXR."
+        },
+        {
+          "heading": "Smooth Driving",
+          "text": "Exercise utmost care during starting, accelerating, and braking to ensure a smooth, jerk-free ride throughout the journey."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 15,
+      "part": "long",
+      "pages": "P.12, 16, 18, 20",
+      "title": "What is Brake Feel Test? How do you conduct Air Pressure (BP) Continuity Test? Write the different types of BPC for Goods Trains.",
+      "points": [
+        {
+          "heading": "Brake Feel Test",
+          "text": "Conducted by LP immediately after starting in the first block section at a speed of 10–15 KMPH (Goods) / 60–70 KMPH (Coaching) by making a slight A9 brake application (0.5–0.8 kg/cm² drop) to verify that the brakes are responding effectively, then releasing brakes."
+        },
+        {
+          "heading": "Air Pressure (BP) Continuity Test",
+          "text": "(1) Charge BP to 5.0 kg/cm² in loco and confirm minimum 4.8 kg/cm² (4.7 kg/cm² for >56 wagons) in Guard's Brake Van. (2) LP drops BP by 1.0 kg/cm² using A9; Guard confirms drop on BV gauge. (3) LP restores BP to 5.0 kg/cm²; Guard confirms restoration. (4) Guard drops BP by 1.0 kg/cm² using Guard's emergency brake valve; LP confirms drop on loco gauge and airflow indicator deflection. (5) Guard closes valve and LP restores BP to 5.0 kg/cm²."
+        },
+        {
+          "heading": "Types of BPC for Goods Trains",
+          "text": ""
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Type of BPC",
+            "Color of BPC",
+            "Originating BP %",
+            "Validity / Conditions"
+          ],
+          "rows": [
+            [
+              "End-to-End BPC",
+              "Green",
+              "90%",
+              "Valid from loading point to unloading destination (invalid if stabled >24 hrs)"
+            ],
+            [
+              "Close Circuit (CC) BPC",
+              "Yellow",
+              "100%",
+              "Valid for 6000/7500 km or 30/35 days (whichever is earlier); nominated circuit"
+            ],
+            [
+              "Premium End-to-End BPC",
+              "Green (Premium)",
+              "95%",
+              "Valid for 12 days (+ 3 days grace) for multiple loading/unloading"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "part": "long",
+      "pages": "P.14",
+      "title": "What are Bobbing, Flickering, and Conflicting Signals? How will you pass them?",
+      "points": [
+        {
+          "heading": "Flickering Signal",
+          "text": "Continuous glowing and extinguishing of ONE aspect of a colour light signal."
+        },
+        {
+          "heading": "Bobbing Signal",
+          "text": "Continuous glowing and extinguishing of MORE THAN ONE aspect of a colour light signal."
+        },
+        {
+          "heading": "Conflicting Signal",
+          "text": "A signal aspect that creates confusion during train running (e.g., Distant showing Green while Home shows Yellow with Lunar)."
+        },
+        {
+          "heading": "Passing Procedure in Absolute Block System",
+          "text": "Stop the train and treat the signal as showing its most restrictive aspect (Red). Observe for 60 seconds: if one aspect becomes steady for 60 seconds, obey that aspect; if not steady, treat as defective and pass only on proper authority (T/369(3b) / Calling-on / Pilot-in)."
+        },
+        {
+          "heading": "Passing Procedure in Automatic Block System",
+          "text": "Stop the train and observe for 60 seconds. If one aspect remains steady for 60 seconds, follow it; otherwise, follow the rules for passing an Automatic Stop Signal at 'ON' (GR 9.02: 1 min day / 2 min night, 15/10 KMPH)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 17,
+      "part": "long",
+      "pages": "P.16",
+      "title": "Explain Bay Line Shunting and Hump Shunting.",
+      "points": [
+        {
+          "heading": "Bay Line Shunting",
+          "text": "Shunting performed into a dead-end bay line (e.g., stabling a dead loco or coaching rake in a bay platform/shed bay). Precautions: (1) Stop 20 m short of buffer stop/rake, (2) Proceed at dead slow speed not exceeding 5 KMPH (3 KMPH for dead loco in shed bay), (3) Continuously follow shunting staff hand signals, (4) Ensure buffer stop is clear and apply handbrakes + wooden wedges after stopping."
+        },
+        {
+          "heading": "Hump Shunting",
+          "text": "A gravity-assisted marshalling yard shunting method where a shunting engine pushes uncoupled/loose-coupled wagons up an inclined hump so they roll down into designated classification sidings by gravity. Precautions: (1) Speed over hump must not exceed 5 KMPH (or 8 KMPH per yard SWR), (2) Prohibited for coaching stock, inflammable/explosive wagons, ODC, and dead locomotives, (3) Follow hump signal aspects strictly."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 18,
+      "part": "long",
+      "pages": "P.18, 20",
+      "title": "How will you secure a stabled load at a station, and what precautions will you take before making EOT (attaching engine) to avoid rolling down?",
+      "points": [
+        {
+          "heading": "Securing a Stabled Load",
+          "text": "(1) Apply full service brake (A9) and destroy BP completely before detaching engine. (2) Apply handbrakes of at least 6 wagons from both ends (or 10–12 wagons on falling gradient) plus Brake Van handbrake. (3) Place 4 standard wooden wedges/skids tightly under the wheels on the falling gradient side. (4) Secure with safety chains and padlocks (for >24 hrs or steep gradients). (5) Obtain SM's acknowledgement in the stabling register."
+        },
+        {
+          "heading": "Precautions Before EOT (Attaching Engine)",
+          "text": "(1) Verify all wooden wedges and handbrakes are intact BEFORE approaching so the load does not roll when bumped. (2) Stop the locomotive 20 meters short of the formation. (3) Approach gently at 2–3 KMPH on Pointsman's hand signal to avoid bumping. (4) Couple the locomotive, connect BP/FP pipes, charge BP to 5.0 kg/cm², and apply loco + train brakes. (5) Only AFTER train brakes are charged and applied should the staff remove safety chains, wooden wedges, and release wagon handbrakes."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 19,
+      "part": "long",
+      "pages": "P.20",
+      "title": "State the written authority, speed, and precautions in the following abnormal occurrences: (a) Main line Starter defective in D/L Auto section, (b) Home signal having 'No Light', (c) Dispatching a portion of train from mid-section.",
+      "points": [
+        {
+          "heading": "(a) Main Line Starter Defective in D/L Auto Section",
+          "text": "If 'A' marker glowing -> pass per GR 9.02 (15/10 KMPH). If 'A' marker extinguished/absent -> Authority: T/369(3b) (or Calling-on); Speed: 15/10 KMPH up to next Auto signal; Precaution: Verify points are set and locked, follow PHS."
+        },
+        {
+          "heading": "(b) Home Signal Having 'No Light'",
+          "text": "Rear SM issues Caution Order (T/409). LP must stop at the dark Home signal (treat as Red) and pass only on proper authority (Calling-on, T/369(3b) with PHS, or Private Number on SPT) at speed not exceeding 15 KMPH (15/10 KMPH in Auto)."
+        },
+        {
+          "heading": "(c) Dispatching a Portion of Train from Mid-Section",
+          "text": "Authority: Written Memo T/609 issued by Guard to LP. Precautions: Secure rear portion with handbrakes and wooden wedges, protect rear per GR 6.03, detach front portion, run cautiously to advance station, hand over T/609 to SM, and return with relief/same engine on T/A 602 (Abs) or T/C 912 (Auto) to clear the rear portion."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 20,
+      "part": "long",
+      "pages": "P.20, 36",
+      "title": "Distinguish between Temporary and Permanent Speed Restrictions. How will you negotiate (a) 30 KMPH at 1 in 100 Down gradient (loaded train), and (b) 20 KMPH at 1 in 100 Up gradient (to avoid stalling)?",
+      "points": [
+        {
+          "heading": "Permanent Speed Restriction (PSR)",
+          "text": "Long-term/permanent track restrictions (curves, bridges, turnouts) notified in the Working Time Table (WTT) and marked by permanent speed boards."
+        },
+        {
+          "heading": "Temporary Speed Restriction (TSR)",
+          "text": "Short-term restrictions due to track maintenance, rail fracture, or engineering works, notified through Caution Order (T/409) and temporary Engineering Indicators (C, Speed, T boards)."
+        },
+        {
+          "heading": "(a) Negotiating 30 KMPH on 1 in 100 Down Gradient (Loaded Train)",
+          "text": "Control speed well BEFORE entering the down gradient using Regenerative/Dynamic brake (RB) supplemented by A9 train brake (0.8–1.0 kg/cm² drop). Maintain speed around 22–25 KMPH (well below 30 KMPH). Never release A9 completely until speed is firmly under control and BP is fully recharged; avoid repeated 'fanning' of A9 which depletes AR pressure."
+        },
+        {
+          "heading": "(b) Negotiating 20 KMPH on 1 in 100 Up Gradient (To Avoid Stalling)",
+          "text": "Ensure brakes are fully released and BP is 5.0 kg/cm² before reaching the restriction. Enter the zone steadily at 18–20 KMPH with notch/tractive effort smoothly matched to prevent wheel slip (use sander if rails are wet/greasy). Avoid sudden acceleration or braking; gradually build up power only after the last vehicle clears the 'T/G' board."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 21,
+      "part": "long",
+      "pages": "P.20",
+      "title": "State the symptoms of a Hot Axle and the duties of LP after noticing a hot axle in mid-section.",
+      "points": [
+        {
+          "heading": "Symptoms of Hot Axle",
+          "text": "(1) Axle box becomes abnormally warm (felt on the face cover). (2) Strong smell of burning/heated oil, grease, or cotton waste. (3) Whistling, screeching, or metallic grinding sound. (4) Smoke and flames emanating from the axle box; axle journal glowing red-hot (imminent breakage)."
+        },
+        {
+          "heading": "Duties of LP in Mid-Section",
+          "text": "(1) Stop the train immediately in a controlled manner (avoid harsh emergency braking which may snap the journal). (2) Inspect the affected axle box jointly with Guard. (3) NEVER throw water on a hot axle (causes sudden quenching and brittle fracture). (4) If fire is present, extinguish using dry chemical powder (DCP) fire extinguisher or sand. (5) If safe to move, draw the train slowly at restricted speed (as judged safe by LP, typically 10–15 KMPH) to the nearest station with siding facility to detach the wagon. (6) Inform SM/Control so the train is received on the main line (if loop line is unavoidable, stop at FSS first and then draw in slowly)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 22,
+      "part": "long",
+      "pages": "P.22",
+      "title": "Write the procedure of working trains during Foggy Weather in both Absolute and Automatic Block Systems.",
+      "points": [
+        {
+          "heading": "Absolute Block System",
+          "text": "(1) Fog Signalman is posted at the Fog Signal Post (270 m in rear of FSS) with 2 detonators placed 10 m apart when FSS is at ON. (2) Maximum speed during fog: 60 KMPH (75 KMPH if Fog Safe Device is working). (3) On exploding detonators, LP must bring train under control and be prepared to stop at FSS. (4) Whistle frequently; if visibility is extremely poor, regulate speed according to LP's judgment."
+        },
+        {
+          "heading": "Automatic Block System",
+          "text": "(1) Maximum speed when signal is Green: 60 KMPH (75 KMPH with FSD). (2) After passing Double Yellow (Attention): max 30 KMPH. (3) After passing Single Yellow (Caution): be prepared to stop at next signal. (4) Passing Automatic Stop Signal at 'ON' during fog: stop for 1 min (day) / 2 min (night), blow whistle (0 — 0), and proceed at speed NOT exceeding 10 KMPH up to the next stop signal (even if view is clear)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 23,
+      "part": "long",
+      "pages": "P.24",
+      "title": "What are the types of Shunt Signals? Explain the working of a Position Light Type Shunt Signal.",
+      "points": [
+        {
+          "heading": "Types of Shunt Signals",
+          "text": "(1) Disc Type Shunt Signal (Mechanical), (2) Miniature Semaphore Arm Type Shunt Signal, (3) Position Light Type Shunt Signal (Colour Light / Electric)."
+        },
+        {
+          "heading": "Working of Position Light Shunt Signal",
+          "text": "(a) Independent (Self-Posted): At 'ON' (Stop) displays TWO WHITE LIGHTS HORIZONTALLY; at 'OFF' (Proceed slowly for shunting) displays TWO WHITE LIGHTS DIAGONALLY at 45°. (b) Placed Below a Stop Signal: At 'ON' displays NO LIGHT (dark); at 'OFF' displays TWO WHITE LIGHTS DIAGONALLY at 45° (while main stop signal remains Red)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 24,
+      "part": "long",
+      "pages": "P.24",
+      "title": "Write the difference between Facing Point and Trailing Point. What precautions should be observed by LP while passing a Non-Interlocked (NI) point?",
+      "points": [
+        {
+          "heading": "Facing Point",
+          "text": "A point where a single track diverges into two tracks in the direction of train movement. Train wheels face the tongue rail tips; improper setting can cause derailment or wrong-route entry."
+        },
+        {
+          "heading": "Trailing Point",
+          "text": "A point where two tracks converge into one track in the direction of train movement."
+        },
+        {
+          "heading": "Precautions While Passing Non-Interlocked (NI) Points",
+          "text": "(1) Verify Caution Order / NI working instructions. (2) Strictly observe maximum speed of 15 KMPH over facing points (or lower if restricted). (3) Ensure pointsman is present at the outermost facing point exhibiting Proceed Hand Signal (PHS). (4) Visually check point indicator/setting as far as possible and whistle continuously."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 25,
+      "part": "long",
+      "pages": "P.26, 31",
+      "title": "Write the procedure for reception of a train on an Obstructed Line.",
+      "points": [
+        {
+          "heading": "Stop at First Stop Signal",
+          "text": "The train must first be brought to a complete stop at the First Stop Signal (Home Signal)."
+        },
+        {
+          "heading": "Written Authority",
+          "text": "SM issues Written Authority T/509 (Authority to receive a train on an obstructed line) delivered to the LP at the foot of the Home signal."
+        },
+        {
+          "heading": "Piloting & Hand Signals",
+          "text": "A competent railway servant travels on the engine footboard piloting the train, while another staff stands at a safe distance (45 m short of the obstruction) exhibiting a Stop (Red) Hand Signal."
+        },
+        {
+          "heading": "Speed & Precautions",
+          "text": "Speed must NOT exceed 15 KMPH (or walking speed near the obstruction). LP must keep a sharp lookout and stop safely short of the Stop Hand Signal / obstruction."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 26,
+      "part": "long",
+      "pages": "P.26",
+      "title": "How will you pass a Gate Stop Signal at 'ON' in Automatic Block Section?",
+      "points": [
+        {
+          "heading": "Case 1 — Gate Signal at 'ON' and 'A' Marker GLOWING",
+          "text": "Indicates the LC gate is CLOSED and locked against road traffic, but the automatic section ahead is occupied. Follow GR 9.02: wait 1 min (day) / 2 min (night), whistle (0 — 0), and proceed cautiously at 15/10 KMPH."
+        },
+        {
+          "heading": "Case 2 — Gate Signal at 'ON' and 'A' Marker EXTINGUISHED (Not Glowing)",
+          "text": "Indicates the LC gate is OPEN to road traffic or not interlocked. LP must stop dead at the signal, wait 1 min (day) / 2 min (night), blow whistle continuously, and pass cautiously ONLY when the Gateman exhibits a Proceed Hand Signal (PHS) ensuring the gate is closed. If no Gateman is present, ALP must go ahead, ensure road traffic is stopped/gate closed, and hand-signal the train across the gate, after which LP proceeds at 15/10 KMPH up to the next stop signal."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 27,
+      "part": "long",
+      "pages": "P.26, 31, 36",
+      "title": "How is a train worked on Double Line Automatic Section during Total Interruption of Communication (All Auto Signals Failed & No Communication)?",
+      "points": [
+        {
+          "heading": "Authority Issued",
+          "text": "Every Loco Pilot receives Written Authority T/B 912, which includes: (1) Authority to proceed without Line Clear, (2) Authority to pass all Automatic/Semi-Automatic/Manual/Gate stop signals at 'ON', and (3) Caution Order."
+        },
+        {
+          "heading": "Time Interval",
+          "text": "SM maintains a minimum time interval of 25 minutes between two consecutive trains."
+        },
+        {
+          "heading": "Speed Limit",
+          "text": "Maximum speed is 15 KMPH (clear view) / 10 KMPH (restricted view/night/fog) for EVERY train."
+        },
+        {
+          "heading": "LP Duties",
+          "text": "Whistle frequently, ensure bridges and tunnels are clear before entering, ensure LC gates are closed (pass on Gateman's PHS), stop at the First Stop Signal of the advance station, sound a long whistle, enter only when piloted in on T/369(3b), and hand over T/B 912 to the advance SM."
+        },
+        {
+          "heading": "Protection",
+          "text": "If detained in section or at FSS for more than 5 minutes, protect in rear as per GR 6.03 (600m–600m–10m–10m–45m DHS)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 28,
+      "part": "long",
+      "pages": "P.29, 36",
+      "title": "In Single Line Absolute Block System, if there is Total Interruption of Communication (even if signals are operative), how will you work a train?",
+      "points": [
+        {
+          "heading": "Opening Communication (Form T/B 602)",
+          "text": "SM sends a Light Engine / Motor Trolley / Tower Wagon (or first train if none available) on T/B 602 (Authority for opening communication) along with T/E 602 (Line Clear Enquiry Message) at speed not exceeding 15 KMPH (day) / 10 KMPH (night/fog)."
+        },
+        {
+          "heading": "Protection & Precautions",
+          "text": "Whistle frequently, keep sharp lookout for any engine coming from the opposite direction (if two engines meet mid-section, the one nearer its station or lighter backs carefully), and deliver T/E 602 to the advance SM."
+        },
+        {
+          "heading": "Conditional Line Clear",
+          "text": "Advance SM sends back T/F 602 (Conditional Line Clear Reply Message) via the returning engine. Subsequent trains are then dispatched on Conditional Line Clear Tickets: T/G 602 (UP train) or T/H 602 (DN train) at 25/10 KMPH (1st train) and booked speed/as instructed thereafter until communication is restored."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 29,
+      "part": "long",
+      "pages": "P.26",
+      "title": "Write the differences between Goods Warning Board and Passenger Warning Board.",
+      "points": [],
+      "tables": [
+        {
+          "headers": [
+            "Feature",
+            "Passenger Warning Board",
+            "Goods Warning Board"
+          ],
+          "rows": [
+            [
+              "Distance in rear of FSS",
+              "1000 meters (1.0 KM)",
+              "1400 meters (1.4 KM)"
+            ],
+            [
+              "Applicable Trains",
+              "Passenger trains and high-speed Goods trains (>72 KMPH)",
+              "Goods trains (conventional speed)"
+            ],
+            [
+              "Visual Appearance",
+              "Black board with diagonal yellow/white stripes & yellow circle",
+              "Black board with horizontal yellow/white stripes"
+            ],
+            [
+              "Purpose",
+              "Alerts LP of approaching First Stop Signal for shorter braking distance",
+              "Alerts LP earlier due to longer braking distance of heavy freight trains"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "part": "long",
+      "pages": "P.20, 29, 39",
+      "title": "What is Train Parting? State the precautionary measures to prevent train parting and the action to be taken by LP/ALP in case of train parting.",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "Unintended separation of a running train into two or more portions due to coupler breakage, uncoupling, or jerk."
+        },
+        {
+          "heading": "Precautionary Measures",
+          "text": "(1) Start smoothly without sudden notching/jerks. (2) Avoid sudden/harsh brake applications, especially on undulating gradients. (3) Inspect CBC/couplings during stabling and GDR checks. (4) Do not release brakes prematurely while train is bunching."
+        },
+        {
+          "heading": "Action by LP/ALP During Parting",
+          "text": "(1) Sound the Train Parting whistle code (— 0 — 0) repeatedly. (2) DO NOT apply emergency brakes abruptly—keep the front portion moving slightly faster than the rear portion to prevent the rear portion from colliding with the front. (3) Once the rear portion stops (due to automatic BP drop), bring the front portion to a safe halt. (4) Protect the train/adjacent line per GR 6.03, inform SM/Control, inspect damage, and either re-couple safely or clear front portion on Guard's memo T/609."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 31,
+      "part": "long",
+      "pages": "P.36",
+      "title": "What will be the authority and action for working a train on Double Line Absolute Block System in the right direction on the wrong line without introducing TSL?",
+      "points": [
+        {
+          "heading": "Authority",
+          "text": "Block Ticket Form T/A 602 (which includes Authority to proceed without Line Clear, Authority to pass LSS at ON, and Caution Order). Coaching/passenger trains are NOT allowed."
+        },
+        {
+          "heading": "Speed",
+          "text": "Not exceeding 15 KMPH (day/clear view) / 10 KMPH (night/fog/restricted view)."
+        },
+        {
+          "heading": "LP Action",
+          "text": "Switch ON Flasher Light, whistle continuously, watch for LC gates (stop and ensure closure), stop short of the LSS of the wrong line / FSS of the right line at the advance station, and enter only when piloted in on T/510 (or T/509 if obstructed)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 32,
+      "part": "long",
+      "pages": "P.29, 37",
+      "title": "What will be your action in case of Cattle Run Over (CRO)?",
+      "points": [
+        {
+          "heading": "Immediate Stop & Check",
+          "text": "Stop the train immediately if safe, switch ON Flasher Light, and inspect the cattle guard, brake rigging, BP/FP pipes, and under-gear of the locomotive and coaches/wagons."
+        },
+        {
+          "heading": "Clear the Track",
+          "text": "If the carcass is fouling the track or adjacent line, remove it clear of the track with the help of ALP/Guard so no following train is endangered."
+        },
+        {
+          "heading": "Report",
+          "text": "Inform the next Station Master / Section Controller via Walkie-Talkie/CUG with exact KM post, time, and any damage to rolling stock (CRO is classified as Class 'R' accident). Make an entry in the loco logbook."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 33,
+      "part": "long",
+      "pages": "P.39",
+      "title": "What is a Station? How are stations classified, and how does each class differ from the others?",
+      "points": [
+        {
+          "heading": "Station (G&SR 1.02)",
+          "text": "Any place on a line of railway at which traffic is dealt with, or at which an authority to proceed is given under the system of working."
+        },
+        {
+          "heading": "Primary Classification",
+          "text": "(1) Block Stations (Class A, Class B, Class C) where LP must obtain Authority to Proceed, and (2) Non-Block Stations (Class D / Flag / Halt) situated between two block stations where no authority to proceed is given, plus Special Class stations."
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Station Class",
+            "Type",
+            "Key Distinguishing Feature",
+            "Minimum Signals (MACLS / TAST)"
+          ],
+          "rows": [
+            [
+              "Class 'A'",
+              "Block",
+              "Line must be clear up to Starter before granting Line Clear (found only in TAST)",
+              "TAST: Warner, Home, Starter"
+            ],
+            [
+              "Class 'B'",
+              "Block",
+              "Line Clear can be granted even if station section is occupied (up to FSS + Block Overlap)",
+              "MACLS: Distant, Home, Starter"
+            ],
+            [
+              "Class 'C'",
+              "Block",
+              "Block Hut (no train can be stabled/crossed; only splits long block sections)",
+              "MACLS: Distant, Home"
+            ],
+            [
+              "Class 'D'",
+              "Non-Block",
+              "Passenger Halt / Flag station; no block instruments or stop signals",
+              "PH (Passenger Halt) Board only"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "short_notes": [
+    {
+      "id": 1,
+      "part": "short",
+      "pages": "P.26, 37",
+      "title": "Difference Between Catch Siding & Slip Siding",
+      "points": [
+        {
+          "heading": "Catch Siding",
+          "text": "Provided on a falling gradient (steeper than 1 in 80) towards a station to protect the STATION SECTION from runaway rolling stock escaping from the block section. Normally set for the siding."
+        },
+        {
+          "heading": "Slip Siding",
+          "text": "Provided where the station yard slopes down (steeper than 1 in 100) towards the block section to protect the BLOCK SECTION from vehicles escaping from the station yard. Normally set for the siding."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 2,
+      "part": "short",
+      "pages": "P.26",
+      "title": "T/C 912",
+      "points": [
+        {
+          "heading": "Purpose",
+          "text": "Authority to proceed for a Relief Engine / Relief Train into an obstructed block section in Automatic Block System."
+        },
+        {
+          "heading": "Includes",
+          "text": "Authority to proceed without Line Clear, Authority to pass departure/auto signals at 'ON', and Caution Order."
+        },
+        {
+          "heading": "Speed & Protection",
+          "text": "Max speed 15/10 KMPH; rear protection if stalled is 90m–90m–10m–45m (RHS)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 3,
+      "part": "short",
+      "pages": "P.36",
+      "title": "T/A 912",
+      "points": [
+        {
+          "heading": "Purpose",
+          "text": "Written authority issued to LP to pass Automatic / Semi-Automatic Stop Signal(s) at 'ON' in Automatic Block territory during signal failure when communication is available (or as per SER SWR)."
+        },
+        {
+          "heading": "Speed",
+          "text": "Proceed cautiously at speed not exceeding 15 KMPH (clear view) / 10 KMPH (restricted view) up to the next stop signal."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 4,
+      "part": "short",
+      "pages": "P.31",
+      "title": "T/369(3b)",
+      "points": [
+        {
+          "heading": "Purpose",
+          "text": "Written authority delivered to LP at the foot of a defective Stop Signal (Home, Starter, or LSS) to pass it at 'ON', accompanied by a Proceed Hand Signal (PHS)."
+        },
+        {
+          "heading": "Speed",
+          "text": "Not exceeding 15 KMPH over facing points (15/10 KMPH in Auto section); Normal speed if LSS with no facing points."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 5,
+      "part": "short",
+      "pages": "P.39",
+      "title": "T/509",
+      "points": [
+        {
+          "heading": "Purpose",
+          "text": "Written authority to receive a train onto an OBSTRUCTED line (or from the wrong line in Automatic Block System)."
+        },
+        {
+          "heading": "Conditions",
+          "text": "Train must first stop at the First Stop Signal, be piloted in at speed not exceeding 15 KMPH, and stop short of the Stop Hand Signal exhibited 45 m before the obstruction."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 6,
+      "part": "short",
+      "pages": "P.26",
+      "title": "Non-Block Station (Class 'D' Station)",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A station situated between two consecutive block stations that does not form the boundary of any block section and does not issue an Authority to Proceed."
+        },
+        {
+          "heading": "Features",
+          "text": "Examples include Passenger Halts (DK) and Flag stations. Provided with a 'PH' (Passenger Halt) board; no stop signals or block instruments."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 7,
+      "part": "short",
+      "pages": "P.29, 31, 37",
+      "title": "Material Train",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A departmental train intended solely or mainly for carrying railway permanent way/engineering materials and labor for track maintenance."
+        },
+        {
+          "heading": "Working",
+          "text": "Works under a Traffic Block / Caution Order (or T/A 602 if returning to parent station). Speed: Normal when running through stations; max 25 KMPH when pushing with BV leading, and 8 KMPH (walking speed) when pushing without BV leading."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 8,
+      "part": "short",
+      "pages": "P.29, 36",
+      "title": "Repeating Signal",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A subsidiary signal placed in rear of a fixed stop signal whose visibility is obstructed by a curve, cutting, or overbridge, repeating the aspect of the main signal."
+        },
+        {
+          "heading": "Identification & Aspects",
+          "text": "Identified by letter 'R' (black on yellow disc or illuminated 'R'). Normal aspect in CLS is Yellow (Caution) when main signal is Red, and Green when main signal is 'OFF'."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 9,
+      "part": "short",
+      "pages": "P.29",
+      "title": "Interlocking",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "An arrangement of signals, points, and other appliances operated from a panel/lever frame, so interconnected by mechanical/electrical locking that their operation must take place in proper sequence to ensure safety."
+        },
+        {
+          "heading": "Standards",
+          "text": "Four standards — Standard I (up to 50 KMPH), Standard II (up to 110 KMPH), Standard III (up to 140 KMPH; main line isolation essential), and Standard IV (up to 160 KMPH)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 10,
+      "part": "short",
+      "pages": "P.31, 37",
+      "title": "SLB (Shunting Limit Board) & Demarcation of Block Section",
+      "points": [
+        {
+          "heading": "SLB",
+          "text": "Provided at 'B' class Single Line stations where no Advance Starter exists and shunting is required beyond the outermost facing point. Marks the boundary between Station Section and Block Section."
+        },
+        {
+          "heading": "Demarcation of Block Section",
+          "text": "The portion of running line between two block stations (from LSS/SLB/outermost facing point of rear station to FSS/BSLB of advance station) into which no train may enter without Authority to Proceed."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 11,
+      "part": "short",
+      "pages": "P.36",
+      "title": "Green Notice",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A special safety circular printed on green paper issued by the Operating Department (Sr.DOM/PCOM) to notify running staff about newly introduced/modified signals, permanent speed restrictions, interlocking changes, or important temporary operational rules."
+        },
+        {
+          "heading": "Compliance",
+          "text": "Must be read and signed by all LPs/ALPs/Guards in the lobby register before going on duty."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 12,
+      "part": "short",
+      "pages": "P.37",
+      "title": "ODC (Over-Dimensioned Consignment)",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "Any consignment whose length, width, or height infringes the Standard Moving Dimensions (SMD) at any point during its journey."
+        },
+        {
+          "heading": "Classification",
+          "text": "Class 'A' (clearance ≥ 22.86 cm / 9 in — Sectional speed, no night restriction, DRM/COM sanction); Class 'B' (15.24–22.86 cm / 6–9 in — 40 KMPH normal, 15 KMPH yard/turnouts, TXR escort, COM sanction); Class 'C' (10.16–15.24 cm / 4–6 in — 25 KMPH normal, 8 KMPH yard/turnouts, NIGHT PROHIBITED, CRS sanction, escorted by SE C&W/P-Way/TRD & TI)."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 13,
+      "part": "short",
+      "pages": "P.39",
+      "title": "'C' Board & 'S' Marker",
+      "points": [
+        {
+          "heading": "'C' Board (Caution Indicator)",
+          "text": "Temporary engineering board placed 1200 m (routes >100 KMPH) or 800 m (other routes) in rear of a speed restriction zone to warn LP to reduce speed."
+        },
+        {
+          "heading": "'S' Marker / 'S' Indicator",
+          "text": "Provided in rear of an outlying siding point located outside station limits (in mid-section) to alert the LP of the approaching siding point."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 14,
+      "part": "short",
+      "pages": "P.39",
+      "title": "Shunt Signal",
+      "points": [
+        {
+          "heading": "Definition",
+          "text": "A subsidiary signal provided to control shunting movements within station limits. May be placed on an independent post or below any stop signal EXCEPT the First Stop Signal."
+        },
+        {
+          "heading": "Defective Passing",
+          "text": "Passed at 'ON' or 'No Light' only on Written Authority T/806 (or T/369(3b)) with Proceed Hand Signal."
+        }
+      ],
+      "tables": []
+    },
+    {
+      "id": 15,
+      "part": "short",
+      "pages": "P.20",
+      "title": "Passing Automatic Signal at 'ON' During Foggy Weather",
+      "points": [
+        {
+          "heading": "Rule (G&SR 9.02 & 3.78)",
+          "text": "Stop dead short of the Automatic Stop Signal showing Red. Wait 1 minute by day / 2 minutes by night. Blow whistle code (0 — 0)."
+        },
+        {
+          "heading": "Speed Limit",
+          "text": "Proceed cautiously at speed NOT exceeding 10 KMPH (regardless of visibility) up to the next stop signal, keeping a sharp lookout for any train or obstruction ahead."
+        }
+      ],
+      "tables": []
+    }
+  ]
+}
